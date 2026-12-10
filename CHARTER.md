@@ -163,3 +163,25 @@ independent verifier and a judge in fresh context:
   comment route returns HTTP 403 (no Issues write permission
   for comments). Milestones are recorded in this run record
   and in the repo instead. Owner: the token's permissions.
+- Dec 10, 2026: scaffold pushed (remote main equals local
+  HEAD, verified by ls-remote) after Richardson's go-ahead of
+  Dec 10, 2026, 13:11 EST.
+- Dec 10, 2026: the blob store was listed in full (116,333
+  blobs) and the official Tables were fetched and parsed:
+  1,088 statute entries (545 repealed, 36 cross-reference
+  entries across both tables) and 1,789 regulation entries
+  (1,104 repealed) in src-data/tables.json, the catalogue
+  cross-check.
+- Dec 10, 2026: portal check repeated: publications.
+  saskatchewan.ca does not answer this network on any route
+  (synthetic DNS answer, empty TLS reply, direct connection
+  to the real address also fails). The catalogue is therefore
+  built from the blob store: a head-range scan reads each
+  PDF's /Title (the current King's Printer consolidations are
+  InDesign-produced and carry "<title>, <designation>" there),
+  and every candidate is then verified from its own cover
+  before it enters the corpus. The scan runs in the
+  background; the egress proxy caps it near 2 requests per
+  second to this host.
+- Dec 10, 2026: the full kernel (SkLaw/Basic.lean, the
+  federal position-based form) landed and builds clean.
