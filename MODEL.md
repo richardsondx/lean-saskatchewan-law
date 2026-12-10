@@ -104,7 +104,14 @@ fault lists are only as meaningful as these statements.
   (section, subsection, paragraph, clause, subclause,
   subparagraph, singular or plural) followed by a section
   label and any subdivision designators. Lists continue with
-  commas, "and", "or". A range "A to B" cites the labels from
+  commas, semicolons, "and", "or", and the designator word
+  may repeat or change inside one list ("sections 19 to 21,
+  clauses 22(1)(b) to (d), subsection 22(2), sections 23 and
+  24, ... section 240 of The Election Act" is one list, and
+  the attribution at its end governs every item). A
+  subdivision designator followed by "of section N" cites
+  section N, not the subdivision number ("paragraph 8 of
+  section 117" is a reference to section 117). A range "A to B" cites the labels from
   A to B in the citing instrument's own order when both are
   its labels; numerically for plain integers; by dotted prefix
   otherwise. References are recorded as (site, target) pairs:
@@ -130,7 +137,20 @@ fault lists are only as meaningful as these statements.
   with no name names no instrument and is not recorded;
   "of those regulations" or "of that regulation" takes the
   instrument named nearest before it in the same section,
-  and is not recorded when there is none.
+  and is not recorded when there is none. "Of the federal
+  Act" is external, kept as written; a list whose lead-in
+  names the federal Act ("the following provisions of the
+  federal Act: (a) section 49; ...") attributes every item
+  of the list to it. A captured instrument name that runs
+  past a comma into lowercase prose is not a name (the
+  attribution is read again without it, so "subsection
+  12(2) of the Act, the operator must submit ..." attributes
+  to the Act, not to a sentence-long name). A named
+  reference that resolves to the citing instrument itself is
+  recorded as external to itself; in transitional provisions
+  such a citation often means a predecessor of the same
+  name, and that misread class is stated in the README
+  limits.
   Test: golden corpus attribution cases; the precision sample
   hand-judges attributions.
 - A14. A reference "of Schedule A" (or Appendix) points into
@@ -140,7 +160,13 @@ fault lists are only as meaningful as these statements.
 - A15. Subdivision-only references ("subsection (2)",
   "paragraph (a)") point inside the current provision and are
   not recorded as references. Part and Division references
-  are not section references and are not recorded. Test:
+  are not section references and are not recorded. A
+  designator inside an amendment instruction ("in
+  subsection 22(1) by striking out ...", "section 5 is
+  amended by adding ...") instructs a change to another
+  Act's text and is not recorded: an amending Act's own
+  sections are instructions, not references in its own
+  voice. Test:
   stated here; the inverse measurement (A18) samples raw text
   for reference forms the extractor does not record, and this
   exclusion is one of the forms it will meet: the exclusion is
@@ -154,7 +180,9 @@ fault lists are only as meaningful as these statements.
 - A17. References inside a table are a separate class: from a
   line that is a TABLE heading inside a section to the end of
   that section, references go to results/table-refs.csv and
-  never into the Lean data. Tables set in other forms (fee
+  never into the Lean data. A citation of the form "section
+  N of Table K" cites a table item and is classed with the
+  table references, not as a reference to section N. Tables set in other forms (fee
   schedules without a TABLE heading) are the known weak spot
   of this rule; the model audit samples schedule sections for
   them. Test: golden corpus table case.

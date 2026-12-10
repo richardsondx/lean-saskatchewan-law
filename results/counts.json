@@ -4,25 +4,25 @@
     "acts": 481,
     "regulations": 644
   },
-  "sections": 47606,
-  "subdivisions": 230850,
-  "internalRefs": 27836,
-  "externalRefs": 5722,
+  "sections": 47199,
+  "subdivisions": 230916,
+  "internalRefs": 26172,
+  "externalRefs": 5750,
   "defRefs": 244,
   "tableRefs": {
-    "internal": 26,
-    "external": 5,
+    "internal": 30,
+    "external": 8,
     "defRefs": 0,
-    "total": 31
+    "total": 38
   },
   "faults": {
-    "internal": 1317,
-    "external": 1107,
-    "defRefs": 53,
-    "duplicates": 269,
+    "internal": 463,
+    "external": 1063,
+    "defRefs": 50,
+    "duplicates": 29,
     "externalBreakdown": {
-      "notInIndex": 109,
-      "citedDocuments": 998
+      "notInIndex": 114,
+      "citedDocuments": 949
     }
   },
   "excluded": [],

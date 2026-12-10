@@ -19,7 +19,7 @@ it is never a substitute for this list's own composition.
 import csv, os, random
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
-SEED = 20270302
+SEED = 20270312
 N = 200
 
 def main():

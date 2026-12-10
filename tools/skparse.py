@@ -67,6 +67,8 @@ ROMAN = {"i": 1, "ii": 2, "iii": 3, "iv": 4, "v": 5, "vi": 6,
          "xviii": 18, "xix": 19, "xx": 20}
 PART_RE = re.compile(r"^\s*(PART|Part)\s+([IVX]+|\d+)\s*$")
 DIV_RE = re.compile(r"^\s*(DIVISION|Division)\s+(\d+|[IVX]+)\s*$")
+ART_RE = re.compile(r"^\s*Article\s+\d+\s*$")
+TABLE_LINE_RE = re.compile(r"^\s*TABLE\s+\d+\b")
 SCHED_RE = re.compile(r"^\s*(SCHEDULE|Schedule|APPENDIX|Appendix|FORM|Form)\b\s*(\S.*)?$")
 SOURCE_LINE_RE = re.compile(
     r"^\s{16,}\S.*\.\s*$")
@@ -93,6 +95,27 @@ def is_source_line(line):
     if not SOURCE_LINE_RE.match(line):
         return False
     return bool(SOURCE_HINT_RE.search(body))
+
+def is_sched_heading(m, line):
+    """A schedule heading is a heading, not a sentence that
+    starts with the same word. "Form" opens a context only as
+    a form label ("FORM A"); "Form of award" is a marginal
+    heading. A Schedule or Appendix heading is the keyword
+    alone, or the keyword plus an identifier, or the keyword
+    plus a capitalized title; a wrapped body line ("Schedule
+    to this Act;") starts with lowercase prose and ends with
+    punctuation, and is not a heading."""
+    kw = m.group(1).lower()
+    rest = (m.group(2) or "").strip()
+    if kw == "form":
+        return re.fullmatch(r"[A-Z0-9]{1,3}", rest) is not None
+    if rest == "":
+        return True
+    if re.fullmatch(r"[A-Z0-9]{1,3}", rest):
+        return True
+    if line.rstrip().endswith((";", ",")):
+        return False
+    return rest[0].isupper() or rest[0].isdigit()
 
 # ---------------- structure parse ----------------
 
@@ -155,22 +178,60 @@ def parse_instrument(path, designation):
     seen_labels = {}
 
     ctx_first = {}
+    break_flag = False
+    pending_part = None
+    part_seq = 0
+    part_names = []
+    body_labels = set()
+    ctx_count = 0
 
     def new_section(label):
-        nonlocal cur
+        nonlocal cur, break_flag, pending_part, ctx_count
         cur = Section(ctx, label)
         cur.heading = pending_heading
         sections.append(cur)
         seen_labels.setdefault((ctx, label), 0)
         seen_labels[(ctx, label)] += 1
         ctx_first.setdefault(ctx, label)
+        if ctx == "body" or ctx.startswith("part:"):
+            body_labels.add(label)
+        if len(sections) >= 2 and sections[-2].ctx == ctx:
+            ctx_count += 1
+        else:
+            ctx_count = 1
+        break_flag = False
+        pending_part = None
+
+    def bad_label(label):
+        # a pure number longer than four digits at a line start
+        # is survey fabric or a plan number, not a section label
+        return label.isdigit() and len(label) > 4
+
+    def is_dup_item(label):
+        # a numbered line inside a section whose label is
+        # already used in this context, with no Part, Division,
+        # schedule or table break since the last section, is a
+        # numbered paragraph of the open section (the old-style
+        # Acts set their paragraphs this way), not a new section
+        return cur is not None and (ctx, label) in seen_labels \
+            and not break_flag and label != ctx_first.get(ctx)
 
     def open_section(label):
         """Open a section, splitting a schedule context when its
         numbering restarts (an appendix that holds several
-        documents, each numbered from its first label)."""
-        nonlocal ctx, sched_count
-        if ctx != "body" and ctx_first.get(ctx) == label \
+        documents, each numbered from its first label), and
+        opening a part context when a Part's numbering restarts
+        in the body (A-35: decimal numbering restarts per Part,
+        so the Part is part of the section identity there)."""
+        nonlocal ctx, sched_count, part_seq
+        if pending_part is not None \
+                and (ctx == "body" or ctx.startswith("part:")) \
+                and label in body_labels:
+            part_seq += 1
+            ctx = f"part:{part_seq}"
+            part_names.append((ctx, pending_part))
+        if ctx != "body" and not ctx.startswith("part:") \
+                and ctx_first.get(ctx) == label \
                 and (ctx, label) in seen_labels:
             sched_count += 1
             ctx = f"sch{sched_count}"
@@ -191,6 +252,13 @@ def parse_instrument(path, designation):
             if li <= 2 and designation.split()[0] in s and len(s) < 90 \
                     and not SECTION_RE.match(line):
                 continue
+            if li <= 2 and len(s) < 90 and s == s.upper() \
+                    and any(c.isalpha() for c in s) \
+                    and not SCHED_RE.match(line) \
+                    and not PART_RE.match(line):
+                # the running header in capitals (the short
+                # title); not body text
+                continue
             flat.append(line)
     para_indent = None
     sp_state = None  # (indent, last roman value) of an open sp run
@@ -198,8 +266,18 @@ def parse_instrument(path, designation):
     def opens_section(idx):
         """True when the next content line opens a section."""
         j = idx + 1
-        while j < len(flat) and not flat[j].strip():
-            j += 1
+        while j < len(flat):
+            t = flat[j].strip()
+            if not t:
+                j += 1
+                continue
+            if len(t) < 90 and t == t.upper() \
+                    and any(c.isalpha() for c in t):
+                # a running header line between a marginal
+                # heading and its section (page break)
+                j += 1
+                continue
+            break
         if j >= len(flat):
             return False
         return bool(SUBSEC_RE.match(flat[j]) or
@@ -215,18 +293,49 @@ def parse_instrument(path, designation):
             source_lines += 1
             continue
         m = SCHED_RE.match(line)
-        if m and (m.group(2) is None or len(m.group(2)) < 40) \
+        if m and is_sched_heading(m, line) \
+                and (m.group(2) is None or len(m.group(2)) < 40) \
                 and not SECTION_RE.match(line):
-            sched_count += 1
-            ctx = f"sch{sched_count}"
-            sched_names.append((ctx, s))
+            if ctx != "body" and ctx_count == 0 and sched_names \
+                    and sched_names[-1][0] == ctx:
+                # an empty schedule context (an Appendix that
+                # only holds Schedules) is renamed by the first
+                # heading that actually holds sections, not
+                # stacked under a new context number
+                sched_names[-1] = (ctx, s)
+            else:
+                sched_count += 1
+                ctx = f"sch{sched_count}"
+                sched_names.append((ctx, s))
+            break_flag = True
             pending_heading = ""
             cur = None
             para_indent, sp_state = None, None
             continue
-        if PART_RE.match(line) or DIV_RE.match(line):
+        pm = PART_RE.match(line)
+        dm = DIV_RE.match(line)
+        if pm or dm:
             pending_heading = ""
             want_part_title = True
+            break_flag = True
+            pending_part = pm.group(2) if pm else \
+                f"Division {dm.group(2)}"
+            continue
+        if TABLE_LINE_RE.match(line):
+            # a new table restarts its item numbering; the line
+            # itself stays in the open section's text, where
+            # the extractor's table split reads it
+            break_flag = True
+            if cur is not None:
+                cur.text.append(s)
+                continue
+            continue
+        if ART_RE.match(line):
+            # a convention Article heading inside a schedule:
+            # its numbered paragraphs restart, so the next
+            # first label may split the context; the heading
+            # itself is not a section
+            break_flag = True
             continue
         if want_part_title:
             want_part_title = False
@@ -244,7 +353,8 @@ def parse_instrument(path, designation):
             pending_heading = s
             continue
         m = SUBSEC_RE.match(line)
-        if m:
+        if m and not bad_label(m.group(2)) \
+                and not is_dup_item(m.group(2)):
             label, sub = m.group(2), m.group(3)
             if cur is None or cur.label != label or ctx != cur.ctx:
                 open_section(label)
@@ -253,7 +363,8 @@ def parse_instrument(path, designation):
             para_indent, sp_state = None, None
             continue
         m = SUBSEC_COL_RE.match(line)
-        if m:
+        if m and not bad_label(m.group(2)) \
+                and not is_dup_item(m.group(2)):
             label, sub = m.group(2), m.group(3)
             if cur is None or cur.label != label or ctx != cur.ctx:
                 open_section(label)
@@ -263,7 +374,9 @@ def parse_instrument(path, designation):
             para_indent, sp_state = None, None
             continue
         m = SECTION_RE.match(line)
-        if m and not BARE_SUBSEC_RE.match(line):
+        if m and not BARE_SUBSEC_RE.match(line) \
+                and not bad_label(m.group(2)) \
+                and not is_dup_item(m.group(2)):
             label = m.group(2)
             open_section(label)
             cur.text.append(s)
@@ -271,7 +384,8 @@ def parse_instrument(path, designation):
             para_indent, sp_state = None, None
             continue
         m = SECTION_COL_RE.match(line)
-        if m:
+        if m and not bad_label(m.group(2)) \
+                and not is_dup_item(m.group(2)):
             label = m.group(2)
             open_section(label)
             cur.heading = m.group(1).strip()
@@ -336,6 +450,18 @@ def parse_instrument(path, designation):
             # quoted phrase, not a definition
             line_start = joined.rfind("\n", 0, start) + 1
             prefix = joined[line_start:start].strip()
+            # the section's own label opens its first line
+            # ("2 In this Act “heir” means ...")
+            prefix = re.sub(
+                r"^\d+(?:\.\d+)*(?:-\d+(?:\.\d+)*)?\s*", "",
+                prefix).strip()
+            if prefix in ("In this Act", "In these regulations",
+                          "In this regulation", "In this section"):
+                # the comma-less old-style form: 'In this Act
+                # "heir" means ...' is a definition, stated in
+                # MODEL.md; the prefix is the whole clause
+                # opener, so the clause test passes it
+                prefix = ""
             if prefix and not re.fullmatch(r"\([^)]*\)", prefix) \
                     and not prefix.endswith((":", ";")) \
                     and not (prefix.endswith(",")
@@ -362,6 +488,7 @@ def parse_instrument(path, designation):
         "notes": {"sourceLinesStripped": source_lines,
                   "schedules": sched_count,
                   "scheduleNames": sched_names,
+                  "partNames": part_names,
                   "duplicateLabels": dups},
     }
     return record, anomalies

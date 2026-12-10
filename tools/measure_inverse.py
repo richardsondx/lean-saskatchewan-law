@@ -20,7 +20,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import skparse
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
-SEED = 20270303
+SEED = 20270313
 N = 200
 
 def main():

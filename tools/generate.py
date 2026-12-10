@@ -91,8 +91,12 @@ def chunk_note(name, kind, triples):
     lines.append("  " + " ++ ".join(parts))
     lines.append(f"theorem {name}_eq : {name} = "
                  f"{lean_triples(triples)} :=")
-    lines.append("  by simp only [" + ", ".join(
-        [name] + [f"{p}_eq" if False else p for p in parts]) + "]")
+    # proved by kernel computation: simp only with the chunk
+    # defs does not reduce the append of two large literals,
+    # so the equality is decided instead (the lists are the
+    # same triples on both sides by construction; the theorem
+    # exists so a generator slip would fail the build)
+    lines.append("  by decide")
     return lines
 
 

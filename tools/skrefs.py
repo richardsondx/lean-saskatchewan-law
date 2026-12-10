@@ -39,8 +39,15 @@ DESIG = (r"(?:section|sections|subsection|subsections|paragraph|"
          r"subparagraph|subparagraphs)")
 LABEL = r"\d+(?:\.\d+)*(?:-\d+(?:\.\d+)*)?"
 SUBS = r"(?:\s*\((?:\d+(?:\.\d+)*|[a-z](?:\.\d+)?|[ivx]+|[A-Z])\))?"
-HEAD_RE = re.compile(rf"\b{DESIG}\s+({LABEL})({SUBS}(?:{SUBS}){{0,3}})")
-CONT_RE = re.compile(rf"^\s*(?:,|and|or)\s+({LABEL})({SUBS}(?:{SUBS}){{0,3}})")
+HEAD_RE = re.compile(rf"\b({DESIG})\s+({LABEL})({SUBS}(?:{SUBS}){{0,3}})")
+CONT_RE = re.compile(rf"^\s*(?:,|;|and|or)\s+(?:{DESIG}\s+)?({LABEL})({SUBS}(?:{SUBS}){{0,3}})")
+OF_SECTION_RE = re.compile(rf"^\s*of\s+(?:section|subsection)\s+({LABEL})")
+AMEND_INSTR_RE = re.compile(
+    r"by striking out|by adding|by substituting|by repealing|"
+    r"\bis amended\b|\bare amended\b")
+AMEND_BEFORE_RE = re.compile(
+    r"added after|added following|by striking out|"
+    r"by substituting|is amended by|are amended by")
 BARE_CONT_RE = re.compile(
     r"^\s*(?:,|and|or)\s+\((?:\d+(?:\.\d+)*|[a-z](?:\.\d+)?|[ivx]+|[A-Z])\)")
 RANGE_RE = re.compile(rf"^\s+to\s+({LABEL})")
@@ -50,6 +57,24 @@ ATTR_NAME_RE = re.compile(
     r"^\s*of\s+(the|that|this|The|That|This)\s+([A-Z][^.;]{2,90}?" +
     NAME_TAIL + r"(?:,? \d{4})?(?:\s*\(Canada\))?)")
 ATTR_ACT_RE = re.compile(r"^\s*of\s+(the|that)\s+Act\b")
+ATTR_FEDERAL_RE = re.compile(r"^\s*of\s+the\s+federal\s+Act\b")
+ATTR_TABLE_RE = re.compile(r"^\s*of\s+(Table\s+\d+|the\s+Table)\b")
+ATTR_CHARTER_RE = re.compile(
+    r"^\s*of\s+the\s+Canadian\s+Charter\s+of\s+Rights\s+and\s+"
+    r"Freedoms\b")
+ATTR_DOC_RE = re.compile(
+    r"^\s*of\s+(the\s+[\w' -]{0,50}?(?:agreement|contract|"
+    r"treaty|convention|document))\b")
+ATTR_GUIDE_RE = re.compile(
+    r"^\s*of\s+(the\s+Guidelines[^,;]{0,50})")
+
+def name_is_clean(name):
+    """A captured instrument name is prose, not a name, when it
+    runs past a comma into lowercase text or carries a verb of
+    the sentence ("of the Act, the operator must submit ...
+    of the Act" is two attributions, not one long name)."""
+    return not re.search(r",\s+[a-z(]", name) and not re.search(
+        r"\b(does|must|shall|required|pursuant|means)\b", name)
 ATTR_SELF_RE = re.compile(
     r"^\s*of\s+(this|these|the said)\s+(Act|regulations|regulation|"
     r"Regulations|Regulation)\b")
@@ -130,16 +155,28 @@ def extract(record, kind, parent_desig, name_index, own_defs_text):
         if m:
             key = m.group(1).lower()
             return ("sched", sched_map.get(key), last_ext)
-        m = ATTR_SELF_RE.match(tail)
+        m = ATTR_TABLE_RE.match(tail)
         if m:
-            return ("internal", None, last_ext)
-        m = ATTR_NAME_RE.match(tail)
-        if m and m.group(1).lower() in ("the", "that"):
-            name = (m.group(1) + " " + m.group(2)).strip()
-            d = resolve_named(name, name_index)
-            if d:
-                return ("external", d, d)
-            return ("external", name, last_ext)
+            return ("tableword", m.group(1), last_ext)
+        if ATTR_FEDERAL_RE.match(tail):
+            return ("external", "the federal Act", last_ext)
+        if ATTR_CHARTER_RE.match(tail):
+            return ("external",
+                    "the Canadian Charter of Rights and Freedoms",
+                    last_ext)
+        m = ATTR_GUIDE_RE.match(tail)
+        if m:
+            # "clauses 4.1.2 to 4.1.6 of the Guidelines for
+            # the Safe Use of Ultrasound ..." cites a document
+            # this instrument incorporates, not its own
+            # sections
+            return ("external", m.group(1).strip(), last_ext)
+        m = ATTR_DOC_RE.match(tail)
+        if m:
+            # "subsection 4.9(e) of the sponsorship agreement"
+            # cites a clause of a named document, not a section
+            # of this instrument
+            return ("external", m.group(1).strip(), last_ext)
         m = ATTR_ACT_RE.match(tail)
         if m:
             if kind == "reg":
@@ -147,6 +184,17 @@ def extract(record, kind, parent_desig, name_index, own_defs_text):
                     return ("external", act_target, act_target)
                 return ("external", "the Act", last_ext)
             return ("internal", None, last_ext)
+        m = ATTR_SELF_RE.match(tail)
+        if m:
+            return ("internal", None, last_ext)
+        m = ATTR_NAME_RE.match(tail)
+        if m and m.group(1).lower() in ("the", "that") \
+                and name_is_clean(m.group(2)):
+            name = (m.group(1) + " " + m.group(2)).strip()
+            d = resolve_named(name, name_index)
+            if d:
+                return ("external", d, d)
+            return ("external", name, last_ext)
         if ATTR_THOSE_REGS_RE.match(tail):
             if last_named:
                 return ("external", last_named, last_named)
@@ -177,22 +225,61 @@ def extract(record, kind, parent_desig, name_index, own_defs_text):
             text = re.sub(r"\s+", " ", "\n".join(seg_lines))
             mentions = []
             for mm in NAME_MENTION_RE.finditer(text):
+                if not name_is_clean(mm.group(2)):
+                    continue
                 name = f"{mm.group(1)} {mm.group(2)}".strip()
                 mentions.append((mm.start(),
                                  resolve_named(name, name_index)
                                  or name))
             pos = 0
+            pending_ext = None
             while True:
                 m = HEAD_RE.search(text, pos)
                 if not m:
                     break
+                gap = text[pos:m.start()]
+                # a lead-in that names another instrument
+                # ("the following provisions of the federal
+                # Act: (a) section 49; ...", "provisions of
+                # the Criminal Code, including ...") governs
+                # the list items that follow it, until a new
+                # sentence starts without one
+                if "of the federal Act" in gap:
+                    pending_ext = "the federal Act"
+                elif "Canadian Charter of Rights and Freedoms" \
+                        in gap:
+                    pending_ext = ("the Canadian Charter of "
+                                   "Rights and Freedoms")
+                elif "Criminal Code" in gap and (
+                        "provisions of" in gap
+                        or "pursuant to" in gap
+                        or "of the Criminal Code" in gap):
+                    pending_ext = "the Criminal Code"
+                else:
+                    for mm in NAME_MENTION_RE.finditer(gap):
+                        if "provisions of" in \
+                                gap[max(0, mm.start() - 16):
+                                    mm.start()] \
+                                and name_is_clean(mm.group(2)):
+                            nm = (f"{mm.group(1)} "
+                                  f"{mm.group(2)}").strip()
+                            pending_ext = resolve_named(
+                                nm, name_index) or nm
+                            break
+                    else:
+                        # a short gap is list furniture (a
+                        # repealed item, a marker); the lead-in
+                        # still governs. A long new sentence
+                        # ends its govern.
+                        if ". " in gap and len(gap) > 80:
+                            pending_ext = None
                 last_named = None
                 for mpos, mtarget in mentions:
                     if mpos < m.start():
                         last_named = mtarget
                     else:
                         break
-                labels = [m.group(1)]
+                labels = [m.group(2)]
                 end = m.end()
                 while True:
                     cm = CONT_RE.match(text[end:end + 40])
@@ -215,10 +302,46 @@ def extract(record, kind, parent_desig, name_index, own_defs_text):
                         end += rm.end()
                         continue
                     break
+                if m.group(1).lower().startswith(
+                        ("paragraph", "clause", "subclause",
+                         "subparagraph")):
+                    # "paragraph 8 of section 117 of that Act":
+                    # the reference is to section 117, not to a
+                    # paragraph numbered 8
+                    om = OF_SECTION_RE.match(text[end:end + 40])
+                    if om:
+                        labels = [om.group(1)]
+                        end += om.end()
+                if AMEND_INSTR_RE.search(text[m.start():end + 120]) \
+                        or AMEND_BEFORE_RE.search(
+                            text[max(0, m.start() - 45):m.start()]):
+                    # a designator inside an amendment
+                    # instruction ("in subsection 22(1) by
+                    # striking out ...") instructs a change to
+                    # another Act's text; it is not a reference
+                    # in this instrument's own voice
+                    pos = end
+                    continue
+                if "in Township" in text[end:end + 90] or \
+                        "quarter of" in \
+                        text[max(0, m.start() - 25):m.start()]:
+                    # a land description ("the northwest
+                    # quarter of section 29, in Township 53")
+                    # names a survey section, not a provision
+                    pos = end
+                    continue
                 tail = text[end:end + 110]
                 cls, target, last_ext = attribute(tail, site, last_ext,
                                                   last_named)
+                if cls == "internal" and pending_ext:
+                    cls, target = "external", pending_ext
                 for lab in labels:
+                    if cls == "tableword":
+                        # "section 4 of Table 2 of the Appendix"
+                        # cites a table item, not section 4
+                        table.append((site, "internal",
+                                      f"{lab} of {target}"))
+                        continue
                     if "-" in lab and "." not in lab and not hyphenated \
                             and lab not in all_labels:
                         parts = lab.split("-")
