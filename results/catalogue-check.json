@@ -1,0 +1,3905 @@
+{
+ "missingFromStore": [
+  {
+   "designation": "A-1.1",
+   "title": "Aboriginal Courtworkers Commission Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "A-31",
+   "title": "Association Of School Business Officials",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "A-32",
+   "title": "Attachment Of Debts Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "1",
+   "title": "Battleford-Cut Knife Constituency By-Election Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists no consolidation date; may be unproclaimed or spent)"
+  },
+  {
+   "designation": "c6",
+   "title": "Building Schools Faster Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "6",
+   "title": "Business Corporations Act, 2021",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "2",
+   "title": "Canadian Wheat Board (Additional Powers, Saskatchewan) Act, 1922",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists no consolidation date; may be unproclaimed or spent)"
+  },
+  {
+   "designation": "C-2.11",
+   "title": "Cancer Foundation (Maintenance Of Operations) Act -",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "C-2.2",
+   "title": "Capitol Theatre Protection Act - Effete",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists no consolidation date; may be unproclaimed or spent)"
+  },
+  {
+   "designation": "16",
+   "title": "Carrot River Valley Constituency By-Election Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists no consolidation date; may be unproclaimed or spent)"
+  },
+  {
+   "designation": "C-4.2",
+   "title": "Certified Nursing Assistants Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists no consolidation date; may be unproclaimed or spent)"
+  },
+  {
+   "designation": "8",
+   "title": "Chartered Professionals In Human Resources Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "c9",
+   "title": "Compassionate Intervention Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "9",
+   "title": "Construction Codes Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "86",
+   "title": "Co-Operative Fisheries Act, 1959",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists no consolidation date; may be unproclaimed or spent)"
+  },
+  {
+   "designation": "c10",
+   "title": "Co-Operatives Act, 2026/",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "C-44",
+   "title": "Credit Reporting Agencies Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "C-46",
+   "title": "Creditors\u2019 Relief Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "35",
+   "title": "Criminal Code References Amendment Act, 1991",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "C-47.1",
+   "title": "Critical Wildlife Habitat Protection Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "D-1.3",
+   "title": "Data Matching Agreements Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "c15",
+   "title": "Defamation Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "D-8",
+   "title": "Department Of Agriculture, Food And Rural",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists no consolidation date; may be unproclaimed or spent)"
+  },
+  {
+   "designation": "D-11",
+   "title": "Department Of Co-Operation And Co-Operative",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "D-12.1",
+   "title": "Department Of Economic Development Act, 1993",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "D-15.1",
+   "title": "Department Of Finance Act, 1983",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists no consolidation date; may be unproclaimed or spent)"
+  },
+  {
+   "designation": "D-17",
+   "title": "Department Of Health Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "D-18.2",
+   "title": "Department Of Justice Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "D-22.01",
+   "title": "Department Of Parks And Renewable Resources Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "D-22.2",
+   "title": "Department Of Rural Development Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "D-23",
+   "title": "Department Of Social Services Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "D-24.01",
+   "title": "Department Of Tourism And Small Business Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "D-25.01",
+   "title": "Dependant\u2019S Relief Act, 1996/ Loi De 1996 Sur L\u2019Aide Aux Personnes \u00c0 Charge",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "E-4",
+   "title": "Education Of Soldiers\u2019 Dependent Children Act -",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "E-9.100001",
+   "title": "Energy Export Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "E-9.121",
+   "title": "Enforcement Of Foreign Judgments Act/ Loi Sur L\u2019Ex\u00e9cution Des Jugements \u00c9trangers",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "E-12",
+   "title": "*Transitional Application: re: Rule 663 of The Queen\u2019s Bench Rules to The Recording of Evidence by Sound Recording Machine Act, see SS. 2006, EXECUTIONS ACT",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "E-14",
+   "title": "Exemptions Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "c. 2",
+   "title": "Film Control Information Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "62",
+   "title": "Flin Flon Extension Of Boundaries Act, 1952",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists no consolidation date; may be unproclaimed or spent)"
+  },
+  {
+   "designation": "F-18",
+   "title": "Foreign Judgments Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "c.13",
+   "title": "Franchise Disclosure Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "c.9",
+   "title": "Health Research Foundation HEALTH SHARED SERVICES SASKATCHEWAN (3SHEALTH) ACT",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "H-10",
+   "title": "Hospital Standards Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "H-13",
+   "title": "Housing And Special-Care Homes Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "c.14",
+   "title": "Imperial Debtors Act Of 1869, An Act Respecting The Immigration Services Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "I-10.21",
+   "title": "International Protection Of Adults (Hague Convention",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "I-10.4",
+   "title": "Interpersonal Violence Disclosure Protocol (Clare\u2019S Law) Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "c.58",
+   "title": "Jean-Louis L\u00e9gar\u00e9 Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "c.28",
+   "title": "King\u2019S Bench Act/Loi Sur La Cour Du Banc Du Roi",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "c.29",
+   "title": "King\u2019S Counsel Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "c.30",
+   "title": "King\u2019S Printer Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "L-0.11",
+   "title": "Labour Market Commission Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "c.16",
+   "title": "Labour Mobility And Fair Registration Practices Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists no consolidation date; may be unproclaimed or spent)"
+  },
+  {
+   "designation": "E-9.11",
+   "title": "L\u2019Ex\u00e9cution Des Sentences Arbitrales \u00c9trang\u00e8res",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "c.21",
+   "title": "Life Leases Act*",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists no consolidation date; may be unproclaimed or spent)"
+  },
+  {
+   "designation": "c.34",
+   "title": "Lotteries And Gaming Saskatchewan Corporation*",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "M-1.2",
+   "title": "MAINTENANCE OF SASKATCHEWAN POWER CORPORATION\u2019S OPERATIONS ACT, 1998 - Expired",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "M-4.1",
+   "title": "Marriage Act, 1995/Loi De 1995 Sur Le Mariage",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "c.16",
+   "title": "6, 2010. Marriage Act, 2021/Loi De 2021 Sur Le Mariage",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "c.18",
+   "title": "Massage Therapy Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "M-6.11",
+   "title": "Matrimonial Property Act, 1997/",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists no consolidation date; may be unproclaimed or spent)"
+  },
+  {
+   "designation": "M-12",
+   "title": "Members Of The Legislative Assembly Superannuation",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "M-14.01",
+   "title": "M\u00e9tis Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "M-15.1",
+   "title": "Milk Control Act, 1992",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "M-37",
+   "title": "*Transitional Applications: re: continuation of existing municipalities, MUNICIPALITIES RELIEF AND ACRICULTURAL AID ACT -",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "N-3.11",
+   "title": "Naturopathic Medicine Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "c.25",
+   "title": "Non-Profit Corporations Act, 2022/Loi De 2022 Sur Le Soci\u00e9t\u00e9s Sans But Lucratif",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists no consolidation date; may be unproclaimed or spent)"
+  },
+  {
+   "designation": "c.32",
+   "title": "Opioid Damagages And Health Care Costs Recovery Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "P-7",
+   "title": "2000, c.21, s.12 to 15^ 2013, c.O-4.2, s.2, e\ufb00 ective May 30/2013. PEST CONTROL ACT",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "c.16",
+   "title": "Plant Health Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists no consolidation date; may be unproclaimed or spent)"
+  },
+  {
+   "designation": "c.28",
+   "title": "Training Act. The chapter number and title of this Act were changed by S.S. 2004, c.55. POST-SECONDARY EDUCATION AND SKILLS TRAINING ACT, 2022",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists no consolidation date; may be unproclaimed or spent)"
+  },
+  {
+   "designation": "c.23",
+   "title": "Protection From Human Trafficking Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "c.7",
+   "title": "PROVINCIAL PROTECTIVE SERVICES ACT PROVINCIAL SALES TAX ACT@ (formerly Education and Health Tax Act)",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "c.39",
+   "title": "Public Pension And Benefits Administration Corporation Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists no consolidation date; may be unproclaimed or spent)"
+  },
+  {
+   "designation": "c.25",
+   "title": "Publicly-Funded Health Entity Public Interest",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists no consolidation date; may be unproclaimed or spent)"
+  },
+  {
+   "designation": "c.1",
+   "title": "Constituencies By-Election Act Regina Elphinstone Constituency By-Election Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "52",
+   "title": "REGULATORY REFORM ACT 1983-84 (No. 1)",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "21",
+   "title": "REGULATORY REFORM ACT 1984-85-86 (No. 2) REGULATORY REFORM ACT, 1988",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "11",
+   "title": "Regulatory Reform Act, 1992",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "c12",
+   "title": "Regulated Health Professions Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists no consolidation date; may be unproclaimed or spent)"
+  },
+  {
+   "designation": "R-20.4",
+   "title": "Representation Act, 2002",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "c.48",
+   "title": "Representation Act, 2022",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "c.34",
+   "title": "Government Organization Consequential Amendment Act, 1988 Tax Act came into force. That Act came into force as follows: s.1 to ss.5(1), REVIEWABLE TRANSACTIONS ACT*",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "c.14",
+   "title": "Safe Public Spaces (Street Weapons) Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "c.35",
+   "title": "Saskatchewan Chemical Fertilizer Incentive Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "c.8",
+   "title": "Saskatchewan Firearms Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "c.9",
+   "title": "Saskatchewan First Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "S-20",
+   "title": "Saskatchewan Grain Marketing Control Act -",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "c.64",
+   "title": "Saskatchewan Property Management Corporation",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "c.47",
+   "title": "Saskatchewan Remembrance Observance Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "c.41",
+   "title": "Saskatchewan Revenue Agency Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists no consolidation date; may be unproclaimed or spent)"
+  },
+  {
+   "designation": "c.1",
+   "title": "Saskatchewan Strategy For Suicide Prevention Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "S-35.03",
+   "title": "Saskatchewan Watershed Authority Act, 2005",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "c.2",
+   "title": "Saskatoon Riversdale Constituency By-Election Act Saskenergy Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "c18",
+   "title": "Sikh Heritage Month Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists no consolidation date; may be unproclaimed or spent)"
+  },
+  {
+   "designation": "c19",
+   "title": "Small And Medium Enterprise (Sme) Investment Tax",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists no consolidation date; may be unproclaimed or spent)"
+  },
+  {
+   "designation": "c.117",
+   "title": "Statute Law Amendment Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "c.2",
+   "title": "See Gazette of March 19, 1999 for notice of registration. 2004, c.30, ss.19(1) see S.S. 2004, c.30, s.18. SUPPORTING SASKATCHEWAN RESTAURANTS ACT",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "U-7.1",
+   "title": "University Of Saskatchewan (Resumption Of Instruction,",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "c.33",
+   "title": "Vapour Products Tax Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "c.44",
+   "title": "Warrant Compliance Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "W-15.1",
+   "title": "WOMEN\u2019S AFFAIRS ACT* (formerly Women\u2019s Secretariat Act*)",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "c.66",
+   "title": "Wood River Constituency By-Election Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "W-17.11",
+   "title": "See Gazette of March 19, 1999 for notice of registration. WORKERS\u2019 COMPENSATION ACT, 2013",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "W-17.2",
+   "title": "Workers\u2019 Compensation Board Pension Implementation Act",
+   "kind": "act",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 108/2023",
+   "title": "Accessible Saskatchewan Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 71/2021",
+   "title": "Active Families Benefi t Regulations, 2021",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "A-8.1 Reg 1",
+   "title": "Agricultural Credit Corporation of Saskatchewan Regulations -",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "A-15.21 Reg 5",
+   "title": "Beekeepers Development Plan Regulations - Repealed Beekeepers Development Plan Regulations, 2017 Broiler Hatching Egg Marketing Plan Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "A-18.011 Reg 1",
+   "title": "Alcohol Control Regulations, 2002/R\u00e8glement de 2002 portant",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "A-18.011 Reg 6",
+   "title": "Alcohol Control Regulations, 2013/R\u00e8glement de 2013 portant Alcohol Control Regulations, 2016/R\u00e8glement de 2016 portant",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "A-18.011 Reg 2",
+   "title": "Gaming Regulations, 2002/R\u00e8glement de 2002 sur les jeux de",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "A-18.2 Reg 1",
+   "title": "Amusement Ride Safety Regulations - Repealed Amusement Ride Safety Regulations, 2017",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 45/2024",
+   "title": "Animal Production Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "A-22.3 Reg 1",
+   "title": "Apprenticeship and Trade Certifi cation Commission Regulations,",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "B-5.1 Reg 1",
+   "title": "Boiler and Pressure Vessel Regulations - Repealed Boiler and Pressure Vessel Regulations, 2017",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "B-7.1 Reg 1",
+   "title": "Builders\u2019 Lien Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 91/2022",
+   "title": "Business Corporations Regulations, 2022",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "C-3.1 Reg 1",
+   "title": "Cattle Marketing Deductions Regulations, 1998",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 9/2021",
+   "title": "Children\u2019s Law Regulations, 2021/R\u00e8glement de 2021 sur le",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 124/2021",
+   "title": "Building Code Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 125/2021",
+   "title": "Energy Code Regulations Plumbing Code Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "C-42.1 Reg 1",
+   "title": "Court of Appeal Fees Regulations, 2000/Regl\u00e8ments de 2000 sur",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "C-50.2 Reg 16",
+   "title": "Crown Mineral Lands Transfer Regulations, 1999 (No.2) -",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "C-50.2 Reg 18",
+   "title": "Oil and Gas Disposition Credit Regulations, 2000",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "C-50.2 Reg 19",
+   "title": "Oil and Gas Disposition Credit Regulations, 2000 (No.2)",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "C-50.2 Reg 21",
+   "title": "Oil and Gas Disposition Credit Regulations, 2000 (No.3)",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 62/2026",
+   "title": "Defamation Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "D-17 Reg 6",
+   "title": "Provincial Laboratories Charges Regulations, 1986 - Repealed Saskatchewan Aids to Independent Living Regulations, 1976",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "D-25.01 Reg 1",
+   "title": "Dependants\u2019 Relief Trust Fund Regulations, 1997/ R\u00e8glement de 1997 sur les fonds en fi ducie des personnes \u00e0 charge",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "E-0.01 Reg 3",
+   "title": "Qu\u2019Appelle Coulee Provincial Ecological Reserve Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "E-0.001 Reg 1",
+   "title": "Tourism Marketing Assistance Program Regulations - Repealed Winter Works Employment Program Regulations - Repealed *Note: The chapter number of these regulations was changed by",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "E-0.1 Reg 7",
+   "title": "Independent Schools Registration (Interim) Regulations - E\ufb00 ete",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "E-0.1 Reg 7",
+   "title": "Independent Schools Registration (Interim) Regulations - E\ufb00 ete",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "E-0.2 Reg 22",
+   "title": "Reg 1, s.25. Home-based Education Program Regulations - Repealed Home-based Education Program Regulations, 2015 Reg 23, s.24. Registered Independent Schools Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "E-0.2 Reg 11",
+   "title": "Gazett was amended by a Correcting Notice published in the November 6, 2015 Gazette, cancelling the regulation number E-0.1 Reg 25 and 19, 2015. Teacher Certifi cation and Classifi cation Regulations, 2002/ R\u00e8glement de 2002 sur l\u2019attribution des brevets aux enseignants",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "E-7.2 Reg 2",
+   "title": "Electrical Licensing Fees Regulations - Repealed Electrical Licensing Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "E-9.10001 Reg 2",
+   "title": "Fuel Oil and Propane Grants Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "E-9.21 Reg 1",
+   "title": "Enforcement of Maintenance Orders Regulations, 1998/ R\u00e8glement",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "E-10.2 Reg 5",
+   "title": "Mineral Industry Environmental Protection Regulations - Repealed Mineral Industry Environmental Protection Regulations, 1996",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "E-13.1 Reg 32",
+   "title": "First-time Homebuyers\u2019 Tax Credit Transition Program Grant",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists no consolidation date; may be unproclaimed or spent)"
+  },
+  {
+   "designation": "F-6.1 Reg 1",
+   "title": "Family Maintenance (Provincial Court Applications) Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "F-8.001 Reg 24",
+   "title": "Canada Saskatchewan BSE Recovery Program Regulations -",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "F-8.001 Reg 4",
+   "title": "Canada-Saskatchewan Crop Assistance Program Regulations -",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "F-8.001 Reg 40",
+   "title": "Repealed Canada-Saskatchewan Pasture Recovery Initiative Regulations- Expired",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "F-8.001 Reg 42",
+   "title": "Excess Moisture Program Regulations - Expired",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "F-8.001 Reg 45",
+   "title": "Excess Moisture Program Regulations, 2011 - Expired",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "F-8.001 Reg 35",
+   "title": "Farm and Ranch Water Infrastructure Program Regulations - Expired",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "F-8.001 Reg 36",
+   "title": "Gopher Control Rebate Regulationsm - Expired",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "F-8.001 Reg 43",
+   "title": "Intensive Livestock Operation Environmental Rehabilitation Program Regulations - Expired",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "F-8.001 Reg 50",
+   "title": "Livestock Set Aside Program Regulations - Expired",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "F-8.001 Reg 38",
+   "title": "2009 Farm and Ranch Water Infrastructure Program Regulations - Expired",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "F-8.001 Reg 46",
+   "title": "2011 Saskatchewan Feed and Forage Program Regulations - Expired",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "F-8.001 Reg 47",
+   "title": "2013 Farm and Ranch Water Infrastructure Program Regulations - Expired",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "F-8.001 Reg 48",
+   "title": "2018 Farm and Ranch Water Infrastructure Program Regulations 2021 Canada-Saskatchewan Drought Response Initiative Program Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "F-8.001 Reg 54",
+   "title": "2021-22 Bee Agri-Recovery Program Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "F-8.001 Reg 53",
+   "title": "2023 Canada-Saskatchewan Feed Program Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "F-8.001 Reg 44",
+   "title": "Saskatchewan Feed and Forage Program Regulations - Expired",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "F-9.1 Reg 4",
+   "title": "Farmers\u2019 Counselling and Assistance Extension Regulations, 1989 - Expired",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 12/2026",
+   "title": "Film Content Information Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "F-13.4 Reg 47",
+   "title": "Drilling Rig (Provincial Sales Tax - Geothermal Drilling)",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "F-13.4 Reg 48",
+   "title": "Remission Regulations Drilling Rig (Provincial Sales Tax \u2013 Related Equipment)",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "F-13.4 Reg 46",
+   "title": "Farm Produce (Provincial Sales Tax - Storage Buildings, Related",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "F-13.4 Reg 28",
+   "title": "Insurance Premiums Tax (Mutual Insurance Companies - Farm",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "F-13.4 Reg 38",
+   "title": "Property) Exemption and Remission Regulations Insurance Premiums Tax (Mutual Insurance Companies Non-farm Property) Exemption and Remission Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "F-13.4 Reg 54",
+   "title": "On-Reserve Cannabis Refund Program Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists no consolidation date; may be unproclaimed or spent)"
+  },
+  {
+   "designation": "F-13.4 Reg 35",
+   "title": "Seniors\u2019 Angling Licence Fee Remission Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 120/2020",
+   "title": "Financial Planners and Financial Advisors (Fees and Regulation Procedure) Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 15/1981",
+   "title": "Withdrawal of land from forests: Historical interest; Indian treaty obligations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 30/1981",
+   "title": "Historical interest; Indian treaty obligations Appendix is available from the Registrar.",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 29/2025",
+   "title": "Franchise Disclosure Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "F-22.1 Reg 1",
+   "title": "Freehold Oil and Gas Production Tax Regulations, 1995",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "G-5.1 Reg 32",
+   "title": "Department of Human Resources, Labour and Employment",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "G-5.1 Reg 107",
+   "title": "Ethanol Fuel (Grants) Regulations - Expired",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 120/2007",
+   "title": "Government Organization (Miscellaneous Regulations) Repeal",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "G-5.1 Reg 44",
+   "title": "Regulations, 2007 Great Sand Hills Crown Disposition Assistance Regulations -",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "H-1 Reg 2",
+   "title": "Public Health Services Grants (Regina and Saskatoon) Regulations - Repealed Health services and/or related services: Chronic Endstage Renal Disease Regulations, 1973 Disabled Children\u2019s Prosthetic Appliances Regulations - Repealed Paraplegia Saskatchewan Assistance Plan Supplementary Health Benefi ts Regulations Gazette. They were republished in the Gazette of Jly 28, 2000 with a",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 85/2022",
+   "title": "Health Shared Services Saskatchewan (3sHealth) Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "H-2.1 Reg 1",
+   "title": "Oil Production Revenue Designation Regulations - Repealed Potash Resource Payment Agreement, source of non-renewable",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 59/2026",
+   "title": "Heritage Recognition (Japanese Heritage Month) Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 58/2026",
+   "title": "Heritage Recognition (Ukrainian Heritage Month) Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "H-3 Reg 3",
+   "title": "Wollaston Lake Barge Operation Regulations - Repealed Reg 1, e\ufb00 ective Nov 3/82. Regulations made after that date are published",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "H-10 Reg 1",
+   "title": "Hospital Comprehensive Purchasing Regulations - Repealed Hospital Standards Regulations, 1980",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "H-13 Reg 2",
+   "title": "Special-care Homes Rates Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 70/2024",
+   "title": "Immigration Services Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "I-2 Reg 4",
+   "title": "Corporate Tax Reduction for New Small Businesses Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "I-2 Reg 1",
+   "title": "Saskatchewan Capital Gains Tax Rebate Regulations, 1981 -",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "I-7 Reg 2",
+   "title": "Temporary Oilfi eld Servicing Support Program Regulations (TOSS) - E\ufb00 ete",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "I-10.4 Reg 1",
+   "title": "Interpersonal Violence Disclosure Protocal (Clare\u2019s Law) Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 100/2023",
+   "title": "King\u2019s Bench Regulations/R\u00e8glement sur la Cour du Banc du Roi",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 39/2026",
+   "title": "King\u2019s Printer (Fees) Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 88/2022",
+   "title": "Labour Mobility and Fair Registration Practices Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "L-11.1 Reg 4",
+   "title": "Members of the Executive Council Expense Regulations, 1984 -",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "L-22 Reg 1",
+   "title": "Litter Control Designation of Enforcement O\ufb03 cers Regulations -",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 188/1973",
+   "title": "Litter Control Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 44/2023",
+   "title": "Lotteries and Gaming Saskatchewan Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "M-2.01 Reg 2",
+   "title": "Management and Reduction of Greenhouse Gases (Reporting",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "M-2.01 Reg 3",
+   "title": "Management and Reduction of Greenhouse Gases (Standards",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 54/2022",
+   "title": "Marriage Regulations, 2022/R\u00e8glements de 2022 sur le mariage*",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "M-16.1 Reg 3",
+   "title": "Mineral Exploration Tax Credit Regulations - Expired",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 2/1985",
+   "title": "Sedimentary Basin Geophysical Exploration Regulations, 1985 -",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 39/1984",
+   "title": "Freehold Coal Production Tax Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "M-21.2 Reg 3",
+   "title": "MOTOR CARRIER ACT - Repealed Highway Tra\ufb03 c Board Fees Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "M-26 Reg 1",
+   "title": "Municipal Employees\u2019 Pension Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "N-4.2 Reg 1",
+   "title": "Non-profi t Corporations Regulations, 1997/R\u00e8glements de 1997",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 92/2022",
+   "title": "Non-profi t Corporations Regulations, 2022/R\u00e8glements de 2022",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "O-1.1 Reg 2",
+   "title": "OCCUPATIONAL HEALTH AND SAFETY ACT, 1993 - Repealed Mines Regulations, 2003 -Repealed Occupational Health and Safety Regulations, 1996",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "O-2 Reg 1",
+   "title": "Oil and Gas Conservation Regulations, 1985 - Repealed Oil and Gas Conservation Regulations, 2012",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "P-4 Reg 2",
+   "title": "Passenger and Freight Elevator Regulations, 2003 - Repealed Passenger and Freight Elevator Regulations, 2017",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 53/2024",
+   "title": "Plant Health Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 43/2022",
+   "title": "Post-Secondary Education and Skills Training Regulations, 2022",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 74/2024",
+   "title": "Training Programs Regulations, 2024",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 84/2021",
+   "title": "Protection From Human Tra\ufb03 cking Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "P-34.1 Reg 1",
+   "title": "Provincial Sales Tax Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "P-35 Reg 1",
+   "title": "Provincial Secretary\u2019s Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "R-4.2 Reg 1",
+   "title": "RECIPROCAL ENFORCEMENT OF MAINTENANCE ORDERS ACT, 1996/LOI Reciprocal Enforcement of Maintenance Orders Regulations,1997/ R\u00e8glement de 1997 sur l\u2019ex\u00e9cution r\u00e9ciproques",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "R-8.2 Reg 10",
+   "title": "Critical Incident Regulations, 2016",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 40/1998",
+   "title": "Regulations Act Repeal Regulations, 1998",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 92/1998",
+   "title": "Regulations Act Repeal Regulations, 1998(No.2)",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 93/2000",
+   "title": "Regulations Act Repeal Regulations, 2000",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 265/1972",
+   "title": "Saskatchewan Rehabilitation (Mentally Retarded Persons) Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "R-21.2 Reg 2",
+   "title": "RESIDENTIAL SERVICES ACT - Repealed Private-service Homes Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "R-21.2 Reg 1",
+   "title": "Residential-service Facilities Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 62/2025",
+   "title": "Safe Public Spaces (Street Weapons) Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 83/2020",
+   "title": "Saskatchewan Chemical Fertilizer Incentive Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "S-15.1 Reg 4",
+   "title": "Labour Relations (Supervisory Employees) Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 98/2023",
+   "title": "Saskatchewan Firearms Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 91/2023",
+   "title": "Saskatchewan First Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 16/2022",
+   "title": "Saskatchewan Indigenous Investment Finance Corporation Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "S-34 Reg 2",
+   "title": "Cellular Mobile Radio System Network Access Regulations -",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "S-42.2 Reg 3",
+   "title": "Securities Commission (Adoption of National Instruments) Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "S-42.2 Reg 4",
+   "title": "Securities Commission (National Instrument 33-106 Emergency Adoption) Regulations - Expired",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "S-50.11 Reg 1",
+   "title": "SMALL CLAIMS ACT, 1997/LOI DE 1997 SUR LES PETITES CR\u00c9ANCES Small Claims Regulations, 1997/ R\u00e8glement de 1998 sur les",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 89/2025",
+   "title": "Small and Medium Enterprise Investment Tax Credit Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 46/2021",
+   "title": "Supporting Saskatchewan Restaurants Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "T-8 Reg 2",
+   "title": "Teachers\u2019 Life Insurance Regulations, 2015",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "T-9.1 Reg 1",
+   "title": "Teachers\u2019 Superannuation and Disability Benefi ts Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "T-19.1 Reg 1",
+   "title": "Tra\ufb03 c Safety Court of Saskatchewan Regulations/ R\u00e8glement sur",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "W-1.2 Reg 1",
+   "title": "WANUSKEWIN HERITAGE PARK ACT - Repealed Wanuskewin Heritage Park Corporation Appointment of Members",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists no consolidation date; may be unproclaimed or spent)"
+  },
+  {
+   "designation": "SR 103/2023",
+   "title": "Warrant Compliance Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "W-4.1 Reg 2",
+   "title": "Water Corporation Transfer of Assets Regulations",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "SR 906/1968",
+   "title": "Regulations governing the administration of provincial water",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "W-6 Reg 4",
+   "title": "Water Power Rental Regulations, 2018 - Repealed Water Power Regulations \u201cinterim licence\u201d. See c.W-6 Reg 3, s.16.",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "W-14.1 Reg 2",
+   "title": "Wills Regulations, 2024",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "W-17.1 Reg 1",
+   "title": "Workers\u2019 Compensation General Regulations, 1985",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  },
+  {
+   "designation": "W-17.11 Reg 1",
+   "title": "Workers\u2019 Compensation Miscellaneous Regulations* Compensation Act Exclusion Regulations, 2014.",
+   "kind": "reg",
+   "reason": "no consolidation served in the store scan (the Table lists a consolidation)"
+  }
+ ],
+ "servedNotInTables": [
+  "A-15.01",
+  "A-15.21 Reg 13",
+  "A-15.21 Reg 16",
+  "A-15.21 Reg 17",
+  "A-15.21 Reg 18",
+  "A-15.21 Reg 19",
+  "A-15.21 Reg 20",
+  "A-15.21 Reg 21",
+  "A-15.21 Reg 22",
+  "A-18.011",
+  "A-18.011 Reg 7",
+  "A-18.2 Reg 2",
+  "A-20.01",
+  "A-20.1 Reg 1",
+  "A-20.2 Reg 11",
+  "A-20.2 Reg 13",
+  "A-20.2 Reg 15",
+  "A-20.2 Reg 16",
+  "A-20.2 Reg 17",
+  "A-20.2 Reg 18",
+  "A-21.2",
+  "A-22.3",
+  "A-22.3 Reg 3",
+  "A-25.1",
+  "A-26.11 Reg 1",
+  "A-28.001",
+  "A-28.01",
+  "A-35 Reg 4",
+  "A-5.2",
+  "A-5.3",
+  "B-5.1",
+  "B-5.1 Reg 2",
+  "C-10.2",
+  "C-11.1 Reg 2",
+  "C-12.01",
+  "C-26.1",
+  "C-37.3",
+  "C-38.01",
+  "C-4.01",
+  "C-4.12",
+  "C-50.11 Reg 1",
+  "C-50.2 Reg 27",
+  "C-50.2 Reg 28",
+  "C-50.2 Reg 31",
+  "C-51.01",
+  "C-6.2",
+  "C-7.31 Reg 1",
+  "D-1.2",
+  "D-18.2 Reg 1",
+  "D-23 Reg 3",
+  "D-23 Reg 4",
+  "D-4.1",
+  "E-0.2 Reg 23",
+  "E-0.2 Reg 25",
+  "E-0.2 Reg 27",
+  "E-0.2 Reg 6",
+  "E-10.2 Reg 7",
+  "E-10.21 Reg 5",
+  "E-10.22 Reg 4",
+  "E-10.22 Reg 5",
+  "E-10.22 Reg 7",
+  "E-10.22 Reg 8",
+  "E-13.1 Reg 13",
+  "E-13.1 Reg 15",
+  "E-17",
+  "E-3 Reg 1",
+  "E-6.01",
+  "E-7.2 Reg 4",
+  "E-8.1 Reg 2",
+  "E-8.1 Reg 4",
+  "E-9.21",
+  "F-13.3 Reg 2",
+  "F-13.3 Reg 3",
+  "F-13.3 Reg 6",
+  "F-13.3 Reg 7",
+  "F-13.3 Reg 8",
+  "F-13.4",
+  "F-13.4 Reg 1",
+  "F-13.4 Reg 13",
+  "F-13.4 Reg 14",
+  "F-13.4 Reg 15",
+  "F-13.4 Reg 16",
+  "F-13.4 Reg 27",
+  "F-13.4 Reg 3",
+  "F-13.4 Reg 34",
+  "F-13.4 Reg 6",
+  "F-13.4 Reg 7",
+  "F-13.4 Reg 9",
+  "F-13.5",
+  "F-15.11",
+  "F-18.1 Reg 1",
+  "F-19.1",
+  "F-22.11 Reg 1",
+  "F-22.11 Reg 2",
+  "F-23.21",
+  "F-23.3",
+  "F-6.2",
+  "F-6.3",
+  "G-3.2",
+  "G-5.1 Reg 65",
+  "G-5.1 Reg 83",
+  "G-5.1 Reg 85",
+  "H-0.0001",
+  "H-0.021",
+  "H-0.03 Reg 2",
+  "H-13 Reg 1",
+  "H-2.01",
+  "H-3.01",
+  "H-3.3 Reg 1",
+  "I-12 Reg 2",
+  "I-12.1",
+  "I-2.01",
+  "I-2.01 Reg 7",
+  "I-9.02",
+  "I-9.11 Reg 1",
+  "L-1 Reg 8",
+  "L-10.1 Reg 1",
+  "L-14.2",
+  "L-3.01",
+  "L-33.1",
+  "L-5.1",
+  "L-5.1 Reg 3",
+  "L-5.1 Reg 4",
+  "M-32.01",
+  "M-9.2",
+  "O-1.1 Reg 1",
+  "O-1.11",
+  "O-2 Reg 6",
+  "P-11.11",
+  "P-12.1",
+  "P-13.2 Reg 1",
+  "P-13.2 Reg 2",
+  "P-14.1",
+  "P-20.3",
+  "P-26.01",
+  "P-30.11",
+  "P-31 Reg 14",
+  "P-31.1",
+  "P-31.1 Reg 1",
+  "P-31.1 Reg 3",
+  "P-34.1",
+  "P-36.01",
+  "P-37.1 Reg 14",
+  "P-37.1 Reg 3",
+  "P-39.2",
+  "P-4 Reg 3",
+  "P-4.11",
+  "P-42.1",
+  "P-6.001",
+  "P-6.2",
+  "P-9.1",
+  "R-11.1",
+  "R-13.1",
+  "R-15.1",
+  "R-16.1 Reg 4",
+  "R-16.2 Reg 1",
+  "R-19.01 Reg 4",
+  "R-21.3 Reg 1",
+  "R-8.1",
+  "R-9.11 Reg 1",
+  "S-10.1",
+  "S-15.1 Reg 10",
+  "S-15.1 Reg 11",
+  "S-15.1 Reg 2",
+  "S-25.11",
+  "S-35.001",
+  "S-35.01",
+  "S-35.1",
+  "S-46.002 Reg 1",
+  "S-50.12",
+  "S-6.01",
+  "S-63.1 Reg 3",
+  "S-64 Reg 6",
+  "S-67.1",
+  "S-8 Reg 7",
+  "T-12",
+  "T-14.2",
+  "T-18.1 Reg 8",
+  "T-2",
+  "T-20.1",
+  "T-20.2",
+  "T-22.2",
+  "U-1",
+  "U-6.1",
+  "W-1.3",
+  "W-6 Reg 3",
+  "W-8.1 Reg 1",
+  "Y-1.1",
+  "c 1 (2021)",
+  "c 1 (2022)",
+  "c 13 (2024)",
+  "c 14 (2024)",
+  "c 14 (2025)",
+  "c 15 (2026)",
+  "c 16 (2021)",
+  "c 16 (2022)",
+  "c 16 (2023)",
+  "c 18 (2025)",
+  "c 19 (2025)",
+  "c 2 (2024)",
+  "c 23 (2020)",
+  "c 23 (2021)",
+  "c 25 (2022)",
+  "c 28 (2022)",
+  "c 28 (2023)",
+  "c 29 (2026)",
+  "c 32 (2020)",
+  "c 33 (2021)",
+  "c 34 (2023)",
+  "c 35 (2020)",
+  "c 38 (2022)",
+  "c 39 (2023)",
+  "c 44 (2023)",
+  "c 47 (2023)",
+  "c 48 (2022)",
+  "c 6 (2020)",
+  "c 6 (2021)",
+  "c 66 (2000)",
+  "c 7 (2023)",
+  "c 8 (2021)",
+  "c 8 (2023)",
+  "c 9 (2021)",
+  "c 9 (2022)",
+  "c 9 (2023)"
+ ],
+ "titleBridged": [
+  {
+   "tableChapter": "C-21",
+   "servedAs": "C-21.1",
+   "title": "Community Planning Profession Act"
+  },
+  {
+   "tableChapter": "C-43.1",
+   "servedAs": "C-43.101",
+   "title": "Court Officials Act, 1984"
+  },
+  {
+   "tableChapter": "P-49",
+   "servedAs": "P-49.1",
+   "title": "Purchasing Act"
+  }
+ ],
+ "duplicatesResolved": [
+  {
+   "designation": "A-10 Reg 2",
+   "kept": "110197/A10-r2.pdf",
+   "dropped": "110197/A10r2.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "A-12.1 Reg 1",
+   "kept": "1537/A12-1r1.pdf",
+   "dropped": "1537/A12-1R1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "A-15.21 Reg 1",
+   "kept": "14305/A15-21r1.pdf",
+   "dropped": "14305/A15-21R1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "A-15.21 Reg 10",
+   "kept": "36134/A15-21r10.pdf",
+   "dropped": "36134/A15-21R10.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "A-15.21 Reg 11",
+   "kept": "36798/A15-21r11.pdf",
+   "dropped": "36798/A15-21R11.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "A-15.21 Reg 13",
+   "kept": "39873/A15-21r13.pdf",
+   "dropped": "39873/A15-21R13.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "A-15.21 Reg 14",
+   "kept": "74964/A15-21r14.pdf",
+   "dropped": "74964/A15-21R14.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "A-15.21 Reg 15",
+   "kept": "74966/A15-21R15.pdf",
+   "dropped": "74966/A15-21r15.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "A-15.21 Reg 16",
+   "kept": "77253/A15-21r16.pdf",
+   "dropped": "77253/A15-21R16.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "A-15.21 Reg 17",
+   "kept": "77226/A15-21r17.pdf",
+   "dropped": "77226/A15-21R17.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "A-15.21 Reg 18",
+   "kept": "77228/A15-21r18.pdf",
+   "dropped": "77228/A15-21R18.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "A-15.21 Reg 2",
+   "kept": "14444/A15-21r2.pdf",
+   "dropped": "14444/A15-21R2.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "A-15.21 Reg 21",
+   "kept": "104145/A15-21r21.pdf",
+   "dropped": "104145/A15-21R21.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "A-15.21 Reg 22",
+   "kept": "84676/A15-21r22.pdf",
+   "dropped": "84676/A15-21R22.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "A-15.21 Reg 3",
+   "kept": "15494/A15-21r3.pdf",
+   "dropped": "15494/A15-21R3.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "A-15.21 Reg 6",
+   "kept": "17651/A15-21r6.pdf",
+   "dropped": "17651/A15-21R6.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "A-15.21 Reg 8",
+   "kept": "34353/A15-21r8.pdf",
+   "dropped": "34353/A15-21R8.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "A-15.21 Reg 9",
+   "kept": "34596/A15-21r9.pdf",
+   "dropped": "34596/A15-21R9.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "A-18.011 Reg 4",
+   "kept": "1563/a18-011r4.pdf",
+   "dropped": "1563/A18-011r4.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "A-18.02 Reg 1",
+   "kept": "1565/A18-02r1.pdf",
+   "dropped": "1565/A18-02R1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "A-18.02 Reg 2",
+   "kept": "1567/A18-02r2.pdf",
+   "dropped": "1567/A18-02R2.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "A-18.2 Reg 2",
+   "kept": "105194/A18-2r2.pdf",
+   "dropped": "105194/A18-2R2.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "A-21.2 Reg 1",
+   "kept": "108945/A21-2r1.pdf",
+   "dropped": "108945/A21-2R1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "A-26.11 Reg 1",
+   "kept": "83004/A26-11r1.pdf",
+   "dropped": "83004/A26-11R1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "A-28.001 Reg 1",
+   "kept": "1595/A28-001r1.pdf",
+   "dropped": "1595/A28001R1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "A-28.01 Reg 1",
+   "kept": "1597/A28-01r1.pdf",
+   "dropped": "1597/a28-01r1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "A-28.1 Reg 1",
+   "kept": "1599/A28-1R1.pdf",
+   "dropped": "1599/A28-1r1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "A-30 Reg 1",
+   "kept": "1601/A30r1.pdf",
+   "dropped": "1601/A30R1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "A-31.1 Reg 1",
+   "kept": "81095/A31-1R1.pdf",
+   "dropped": "81095/A31-1r1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "A-34 Reg 2",
+   "kept": "1603/A34r2.pdf",
+   "dropped": "1603/A34R2.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "A-35 Reg 1",
+   "kept": "1605/A35r1.pdf",
+   "dropped": "1605/A35R1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "A-35 Reg 3",
+   "kept": "1607/A35r3.pdf",
+   "dropped": "1607/A35R3.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "A-35 Reg 4",
+   "kept": "1609/A35r4.pdf",
+   "dropped": "1609/a35r4.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "A-35 Reg 5",
+   "kept": "1611/A35r5.pdf",
+   "dropped": "1611/a35r5.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "A-5.2 Reg 1",
+   "kept": "1615/A5-2r1.pdf",
+   "dropped": "1615/a5-2r1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "A-5.3 Reg 1",
+   "kept": "1617/A5-3R1.pdf",
+   "dropped": "1617/A5-3r1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "A-8.1 Reg 2",
+   "kept": "1619/A8-1r2.pdf",
+   "dropped": "1619/A8-1R2.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "A-8.1 Reg 4",
+   "kept": "1621/A8-1r4.pdf",
+   "dropped": "1621/a8-1r4.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "A-8.1 Reg 6",
+   "kept": "31342/A8-1r6.pdf",
+   "dropped": "31342/a8-1r6.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "B-5.1 Reg 2",
+   "kept": "105198/B5-1r2.pdf",
+   "dropped": "105198/B5-1R2.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "C-11.1",
+   "kept": "457/C11-1.pdf",
+   "dropped": "125539/c11-1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "C-11.1",
+   "kept": "457/C11-1.pdf",
+   "dropped": "114691/c11-1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "C-11.1",
+   "kept": "457/C11-1.pdf",
+   "dropped": "457/c11-1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "C-11.1",
+   "kept": "457/C11-1.pdf",
+   "dropped": "deleted/125540/c11-1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "C-11.1",
+   "kept": "457/C11-1.pdf",
+   "dropped": "deleted/125605/c11-1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "C-11.1 Reg 2",
+   "kept": "1635/C11-1r2.pdf",
+   "dropped": "1635/c11-1r2.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "C-11.1 Reg 3",
+   "kept": "12061/c11-1r3.pdf",
+   "dropped": "12061/C11-1r3.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "C-12.01 Reg 1",
+   "kept": "81229/C12-01r1.pdf",
+   "dropped": "81229/C12-01R1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "C-15 Reg 1",
+   "kept": "1639/C15r1.pdf",
+   "dropped": "1639/C15R1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "C-15.1 Reg 1",
+   "kept": "1641/c15-1r1.pdf",
+   "dropped": "1641/C15-1r1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "C-16.001 Reg 1",
+   "kept": "73765/C16-001r1.pdf",
+   "dropped": "73765/C16-001R1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "C-16.1 Reg 1",
+   "kept": "1645/C16-1r1.pdf",
+   "dropped": "1645/C16-1R1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "C-27.01 Reg 1",
+   "kept": "1649/C27-01r1.pdf",
+   "dropped": "1649/C27-01R1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "C-30.2 Reg 1",
+   "kept": "79510/C30-2r1.pdf",
+   "dropped": "79510/C30-2R1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "C-38.01 Reg 1",
+   "kept": "1657/C38-01r1.pdf",
+   "dropped": "1657/C38-01R1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "C-39.1 Reg 1",
+   "kept": "1661/C39-1R1.pdf",
+   "dropped": "1661/C39-1r1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "C-39.2 Reg 1",
+   "kept": "75448/C39-2r1.pdf",
+   "dropped": "75448/C39-2R1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "C-41.01 Reg 1",
+   "kept": "18608/C41-01R1.pdf",
+   "dropped": "18608/C41-01r1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "C-43.101 Reg 1",
+   "kept": "77110/C43-101r1.pdf",
+   "dropped": "77110/C43-101R1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "C-43.2 Reg 1",
+   "kept": "14582/C43-2r1.pdf",
+   "dropped": "14582/C43-2R1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "C-45.1 Reg 2",
+   "kept": "93093/C45-1R2.pdf",
+   "dropped": "93093/C45-1r2.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "C-45.2 Reg 1",
+   "kept": "1675/C45-2r1.pdf",
+   "dropped": "1675/C45-2R1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "C-45.2 Reg 2",
+   "kept": "1677/C45-2R2.pdf",
+   "dropped": "1677/C45-2r2.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "C-45.3 Reg 1",
+   "kept": "98497/C45-3R1.pdf",
+   "dropped": "98497/C45-3r1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "C-50.12 Reg 1",
+   "kept": "1685/C50-12R1.pdf",
+   "dropped": "1685/C50-12r1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "C-50.2 Reg 13",
+   "kept": "1689/C50-2R13.pdf",
+   "dropped": "1689/C50-2r13.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "C-50.2 Reg 26",
+   "kept": "70928/C50-2R26.pdf",
+   "dropped": "70928/C50-2r26.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "C-50.2 Reg 29",
+   "kept": "77230/C50-2r29.pdf",
+   "dropped": "77230/C50-2R29.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "C-50.2 Reg 30",
+   "kept": "81163/C50-2r30.pdf",
+   "dropped": "81163/C50-2R30.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "C-50.2 Reg 38",
+   "kept": "147897/C50-2r38.pdf",
+   "dropped": "deleted/147820/C50-2r38.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "C-50.2 Reg 5",
+   "kept": "1701/C50-2r5.pdf",
+   "dropped": "1701/C50-2R5.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "C-6.2 Reg 1",
+   "kept": "1709/C6-2r1.pdf",
+   "dropped": "1709/c6-2r1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "C-7.2 Reg 1",
+   "kept": "1711/C7-2R1.pdf",
+   "dropped": "1711/C7-2r1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "C-7.31 Reg 1",
+   "kept": "150051/4.%2BThe%2BChild%2BCare%2BRegulations%2C%2B2015.pdf",
+   "dropped": "82271/C7-31r1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "D-12.11 Reg 1",
+   "kept": "1719/D12-11r1.pdf",
+   "dropped": "1719/D12-11R1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "D-12.11 Reg 2",
+   "kept": "1721/D12-11R2.pdf",
+   "dropped": "1721/D12-11r2.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "D-17 Reg 10",
+   "kept": "1729/D17R10.pdf",
+   "dropped": "1729/D17r10.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "D-17 Reg 7",
+   "kept": "1735/D17r7.pdf",
+   "dropped": "1735/D17R7.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "D-18.2 Reg 1",
+   "kept": "1737/D18-2r1.pdf",
+   "dropped": "1737/D18-2R1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "D-28 Reg 2",
+   "kept": "1753/D28r2.pdf",
+   "dropped": "1753/d28r2.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "D-31 Reg 1",
+   "kept": "940/D31R1.pdf",
+   "dropped": "940/D31r1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "D-7.1 Reg 5",
+   "kept": "946/D7-1r5.pdf",
+   "dropped": "946/D7-1R5.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "E-0.01 Reg 1",
+   "kept": "952/E0-01r1.pdf",
+   "dropped": "952/E0-01R1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "E-0.01 Reg 4",
+   "kept": "956/E0-01R4.pdf",
+   "dropped": "956/E0-01r4.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "E-0.01 Reg 5",
+   "kept": "958/E0-01r5.pdf",
+   "dropped": "958/E0-01R5.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "E-0.01 Reg 7",
+   "kept": "960/E0-01r7.pdf",
+   "dropped": "960/E0-01R7.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "E-0.011 Reg 1",
+   "kept": "18507/E0-011R1.pdf",
+   "dropped": "18507/E0-011r1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "E-0.1 Reg 18",
+   "kept": "968/E0-1r18.pdf",
+   "dropped": "968/E0-1R18.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "E-0.2 Reg 27",
+   "kept": "107986/E0-2r27.pdf",
+   "dropped": "107986/E0-2R27.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "E-0.2 Reg 4",
+   "kept": "976/E0-2r4.pdf",
+   "dropped": "976/E0-2R4.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "E-0.2 Reg 6",
+   "kept": "978/E0-2R6.pdf",
+   "dropped": "978/E0-2r6.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "E-10.2 Reg 3",
+   "kept": "982/E10-2r3.pdf",
+   "dropped": "982/E10-2R3.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "E-10.2 Reg 6",
+   "kept": "1755/E10-2r6.pdf",
+   "dropped": "1755/E10-2R6.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "E-10.2 Reg 7",
+   "kept": "1757/E10-2r7.pdf",
+   "dropped": "1757/E10-2R7.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "E-10.21 Reg 3",
+   "kept": "16712/E10-21r3.pdf",
+   "dropped": "16712/E10-21R3.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "E-10.22 Reg 4",
+   "kept": "93749/E10-22r4.pdf",
+   "dropped": "93749/E10-22R4.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "E-10.22 Reg 7",
+   "kept": "105202/E10-22r7.pdf",
+   "dropped": "105202/E10-22R7.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "E-13.1 Reg 1",
+   "kept": "93926/E13-1r1.pdf",
+   "dropped": "93926/E13-1R1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "E-13.1 Reg 10",
+   "kept": "105948/E13-1r10.pdf",
+   "dropped": "105948/E13-1R10.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "E-13.1 Reg 9",
+   "kept": "105647/E13-1r9.pdf",
+   "dropped": "105647/E13-1R9.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "E-16 Reg 1",
+   "kept": "1767/E16R1.pdf",
+   "dropped": "1767/E16r1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "E-4.01 Reg 1",
+   "kept": "105211/E4-01r1.pdf",
+   "dropped": "105211/E4-01R1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "E-7.2 Reg 4",
+   "kept": "107347/E7-2r4.pdf",
+   "dropped": "107347/E7-2R4.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "E-7.3",
+   "kept": "644/E7-3.pdf",
+   "dropped": "deleted/139936/The%2BEmergency%2B911%2BSystem%2BAct.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "E-7.3 Reg 2",
+   "kept": "39879/E7-3r2.pdf",
+   "dropped": "39879/E7-3R2.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "E-7.3 Reg 2",
+   "kept": "39879/E7-3r2.pdf",
+   "dropped": "deleted/139941/The%2BPublic%2BSafety%2BAnswering%2BPoint%2BRegulations%2B2011.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "E-8.1",
+   "kept": "648/E8-1.pdf",
+   "dropped": "deleted/139937/The%2BEmergency%2BPlanning%2BAct.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "E-8.2 Reg 1",
+   "kept": "1795/E8-2r1.pdf",
+   "dropped": "1795/e8-2r1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "E-9.10001 Reg 3",
+   "kept": "109028/E9-10001r3.pdf",
+   "dropped": "109028/E9-10001R3.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "F-13.11 Reg 1",
+   "kept": "1799/F13-11r1.pdf",
+   "dropped": "1799/F13-11R1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "F-13.21 Reg 1",
+   "kept": "107295/F13-21R1.pdf",
+   "dropped": "107295/F13-21r1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "F-13.4 Reg 17",
+   "kept": "1827/F13-4r17.pdf",
+   "dropped": "1827/F13-4R17.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "F-13.4 Reg 18",
+   "kept": "1829/F13-4r18.pdf",
+   "dropped": "1829/F13-4R18.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "F-13.4 Reg 19",
+   "kept": "1831/F13-4R19.pdf",
+   "dropped": "1831/F13-4r19.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "F-13.4 Reg 20",
+   "kept": "1835/F13-4r20.pdf",
+   "dropped": "1835/F13-4R20.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "F-13.4 Reg 22",
+   "kept": "1837/F13-4R22.pdf",
+   "dropped": "1837/F13-4r22.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "F-13.4 Reg 23",
+   "kept": "1839/F13-4r23.pdf",
+   "dropped": "1839/F13-4R23.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "F-13.4 Reg 25",
+   "kept": "1843/F13-4r25.pdf",
+   "dropped": "1843/f13-4r25.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "F-13.4 Reg 26",
+   "kept": "1845/F13-4r26.pdf",
+   "dropped": "1845/f13-4r26.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "F-13.4 Reg 31",
+   "kept": "34163/f13-4r31.pdf",
+   "dropped": "34163/F13-4r31.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "F-13.4 Reg 33",
+   "kept": "15525/f13-4r33.pdf",
+   "dropped": "15525/F13-4r33.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "F-13.4 Reg 34",
+   "kept": "17244/f13-4r34.pdf",
+   "dropped": "17244/F13-4r34.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "F-13.4 Reg 37",
+   "kept": "31964/F13-4R37.pdf",
+   "dropped": "31964/F13-4r37.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "F-13.4 Reg 39",
+   "kept": "76978/F13-4r39.pdf",
+   "dropped": "76978/F13-4R39.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "F-13.4 Reg 7",
+   "kept": "1859/F13-4R7.pdf",
+   "dropped": "deleted/1859/F13-4r7.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "F-13.4 Reg 8",
+   "kept": "1861/F13-4R8.pdf",
+   "dropped": "1861/F13-4r8.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "F-15.11",
+   "kept": "85690/F15-11.pdf",
+   "dropped": "deleted/139939/The%2BFire%2BSafety%2BAct.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "F-15.11 Reg 1",
+   "kept": "86157/F15-11r1.pdf",
+   "dropped": "deleted/139940/The%2BFire%2BSafety%2BRegulations.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "F-19.1 Reg 5",
+   "kept": "14558/F19-1r5.pdf",
+   "dropped": "14558/f19-1r5.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "F-22.1 Reg 2",
+   "kept": "1897/F22-1R2.pdf",
+   "dropped": "1897/F22-1r2.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "F-22.1 Reg 4",
+   "kept": "70858/F22-1R4.pdf",
+   "dropped": "70858/F22-1r4.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "F-23.3 Reg 1",
+   "kept": "1903/f23-3r1.pdf",
+   "dropped": "1903/F23-3r1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "F-8.001 Reg 16",
+   "kept": "1921/F8-001r16.pdf",
+   "dropped": "1921/F8-001R16.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "F-8.001 Reg 18",
+   "kept": "1925/f8-001r18.pdf",
+   "dropped": "1925/F8-001r18.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "G-5.1 Reg 108",
+   "kept": "13807/g5-1r108.pdf",
+   "dropped": "13807/G5-1r108.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "G-5.1 Reg 11",
+   "kept": "1969/G5-1R11.pdf",
+   "dropped": "1969/G5-1r11.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "G-5.1 Reg 130",
+   "kept": "31110/G5-1r130.pdf",
+   "dropped": "31110/g5-1r130.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "G-5.1 Reg 132",
+   "kept": "31106/G5-1r132.pdf",
+   "dropped": "31106/g5-1r132.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "G-5.1 Reg 135",
+   "kept": "31100/g5-1r135.pdf",
+   "dropped": "31100/G5-1r135.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "G-5.1 Reg 136",
+   "kept": "31098/g5-1r136.pdf",
+   "dropped": "31098/G5-1r136.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "G-5.1 Reg 145",
+   "kept": "31078/G5-1r145.pdf",
+   "dropped": "31078/g5-1r145.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "G-5.1 Reg 151",
+   "kept": "37494/G5-1r151.pdf",
+   "dropped": "37494/g5-1r151.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "G-5.1 Reg 40",
+   "kept": "1973/G5-1r40.pdf",
+   "dropped": "1973/G5-1R40.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "G-5.1 Reg 65",
+   "kept": "1979/G5-1R65.pdf",
+   "dropped": "1979/G5-1r65.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "G-5.1 Reg 82",
+   "kept": "1985/G5-1r82.pdf",
+   "dropped": "1985/G5-1R82.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "G-5.1 Reg 82",
+   "kept": "1985/G5-1r82.pdf",
+   "dropped": "deleted/139938/The%2BEmergency%2BServices%2BTelecommunication%2BProgram%2BRegulations.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "G-5.1 Reg 95",
+   "kept": "1995/G5-1R95.pdf",
+   "dropped": "1995/G5-1r95.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "G-5.1 Reg 96",
+   "kept": "1997/G5-1r96.pdf",
+   "dropped": "1997/g5-1r96.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "G-5.11 Reg 1",
+   "kept": "34106/G5-11r1.pdf",
+   "dropped": "34106/g5-11r1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "G-8.1 Reg 1",
+   "kept": "35640/G8-1r1.pdf",
+   "dropped": "35640/G8-1R1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "G-9.1 Reg 1",
+   "kept": "30418/g9-1r1.pdf",
+   "dropped": "30418/G9-1r1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "H-0.002 Reg 1",
+   "kept": "97898/H0-002R1.pdf",
+   "dropped": "97898/H0-002r1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "H-0.02 Reg 1",
+   "kept": "2023/H0-02R1.pdf",
+   "dropped": "2023/H0-02r1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "H-0.03 Reg 1",
+   "kept": "2025/H0-03r1.pdf",
+   "dropped": "2025/H0-03R1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "H-13 Reg 1",
+   "kept": "2031/H13r1.pdf",
+   "dropped": "2031/H13R1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "H-15.1 Reg 1",
+   "kept": "107594/H15-1R1.pdf",
+   "dropped": "107594/H15-1r1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "H-2.01 Reg 1",
+   "kept": "17300/H2-01r1.pdf",
+   "dropped": "17300/H2-01R1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "H-2.2 Reg 1",
+   "kept": "94444/H2-2r1.pdf",
+   "dropped": "94444/H2-2R1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "H-3 Reg 17",
+   "kept": "2037/H3R17.pdf",
+   "dropped": "2037/H3r17.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "H-3 Reg 7",
+   "kept": "2041/H3R7.pdf",
+   "dropped": "2041/H3r7.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "H-3.01 Reg 1",
+   "kept": "2043/H3-01r1.pdf",
+   "dropped": "2043/H3-01R1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "H-3.01 Reg 10",
+   "kept": "71362/H3-01r10.pdf",
+   "dropped": "71362/H3-01R10.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "H-3.01 Reg 11",
+   "kept": "74445/H3-01r11.pdf",
+   "dropped": "74445/H3-01R11.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "H-3.01 Reg 6",
+   "kept": "74443/H3-01r6.pdf",
+   "dropped": "74443/H3-01R6.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "H-3.1 Reg 12",
+   "kept": "2051/H3-1r12.pdf",
+   "dropped": "2051/H3-1R12.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "H-3.1 Reg 15",
+   "kept": "2053/H3-1R15.pdf",
+   "dropped": "2053/H3-1r15.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "H-3.1 Reg 2",
+   "kept": "2061/H3-1r2.pdf",
+   "dropped": "2061/H3-1R2.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "H-3.1 Reg 20",
+   "kept": "2063/H3-1r20.pdf",
+   "dropped": "2063/h3-1r20.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "H-3.1 Reg 22",
+   "kept": "11903/H3-1r22.pdf",
+   "dropped": "11903/H3-1R22.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "H-3.1 Reg 5",
+   "kept": "2071/H3-1r5.pdf",
+   "dropped": "2071/H3-1R5.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "H-5.1 Reg 1",
+   "kept": "2077/H5-1r1.pdf",
+   "dropped": "2077/H5-1R1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "H-6 Reg 1",
+   "kept": "2079/H6r1.pdf",
+   "dropped": "2079/H6R1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "I-10.03",
+   "kept": "786/I10-03.pdf",
+   "dropped": "786/i10-03.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "I-10.03 Reg 1",
+   "kept": "2083/I10-03r1.pdf",
+   "dropped": "2083/i10-03r1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "I-12.1 Reg 1",
+   "kept": "2087/I12-1r1.pdf",
+   "dropped": "2087/I12-1R1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "I-2 Reg 2",
+   "kept": "2091/I2r2.pdf",
+   "dropped": "2091/I2R2.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "I-2 Reg 3",
+   "kept": "2093/I2R3.pdf",
+   "dropped": "2093/I2r3.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "I-2.01 Reg 2",
+   "kept": "2097/I2-01r2.pdf",
+   "dropped": "2097/i2-01r2.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "I-2.01 Reg 3",
+   "kept": "14416/I2-01R3.pdf",
+   "dropped": "14416/I2-01r3.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "I-2.01 Reg 4",
+   "kept": "29484/I2-01r4.pdf",
+   "dropped": "29484/I2-01R4.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "I-2.01 Reg 5",
+   "kept": "80549/I2-01r5.pdf",
+   "dropped": "80549/I2-01R5.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "I-9.0001 Reg 1",
+   "kept": "80674/I9-0001R1.pdf",
+   "dropped": "80674/I9-0001r1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "I-9.001 Reg 1",
+   "kept": "74970/I9-001r1.pdf",
+   "dropped": "74970/I9-001R1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "J-3 Reg 1",
+   "kept": "2101/J3r1.pdf",
+   "dropped": "2101/J3R1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "L-11.1 Reg 2",
+   "kept": "2113/L11-1R2.pdf",
+   "dropped": "2113/L11-1r2.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "L-14.01 Reg 1",
+   "kept": "2115/L14-01R1.pdf",
+   "dropped": "2115/L14-01r1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "L-19.1 Reg 2",
+   "kept": "2117/L19-1r2.pdf",
+   "dropped": "2117/L19-1R2.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "L-27.01 Reg 1",
+   "kept": "93826/L27-01r1.pdf",
+   "dropped": "93826/l27-01r1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "L-30.11 Reg 1",
+   "kept": "87346/L30-11r1.pdf",
+   "dropped": "87346/L30-11R1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "L-33.1 Reg 1",
+   "kept": "2127/L33-1r1.pdf",
+   "dropped": "2127/L33-1R1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "L-4.1 Reg 1",
+   "kept": "2129/L4-1r1.pdf",
+   "dropped": "2129/L4-1R1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "L-4.1 Reg 2",
+   "kept": "2131/L4-1R2.pdf",
+   "dropped": "2131/L4-1r2.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "L-5.1 Reg 2",
+   "kept": "2135/L5-1r2.pdf",
+   "dropped": "2135/L5-1R2.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "L-5.1 Reg 3",
+   "kept": "2137/L5-1r3.pdf",
+   "dropped": "2137/l5-1r3.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "L-5.1 Reg 4",
+   "kept": "2139/L5-1r4.pdf",
+   "dropped": "2139/L5-1R4.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "L-9.001 Reg 1",
+   "kept": "2141/L9-001R1.pdf",
+   "dropped": "2141/L9-001r1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "L-9.1 Reg 2",
+   "kept": "2143/L9-1r2.pdf",
+   "dropped": "2143/L9-1R2.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "M-11.12",
+   "kept": "890/M11-12.pdf",
+   "dropped": "890/m11-12.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "M-13.1",
+   "kept": "142925/M13-1.pdf",
+   "dropped": "deleted/892/M13-1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "N-3.1 Reg 1",
+   "kept": "2203/N3-1r1.pdf",
+   "dropped": "2203/N3-1R1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "P-1.1 Reg 6",
+   "kept": "2253/P1-1r6.pdf",
+   "dropped": "deleted/inactivated/114613/P1-1r6.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "P-36.3",
+   "kept": "1206/P36-3.pdf",
+   "dropped": "1206/p36-3.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "P-37",
+   "kept": "1208/P37.pdf",
+   "dropped": "1208/p37.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "R-13.01",
+   "kept": "1269/R13-01.pdf",
+   "dropped": "1269/r13-01.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "S-21.1",
+   "kept": "1335/S21-1.pdf",
+   "dropped": "1335/s21-1.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "S-29 Reg 13",
+   "kept": "2503/S29r13.pdf",
+   "dropped": "2503/S29r16.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "S-32.4",
+   "kept": "112426/S32-4.pdf",
+   "dropped": "deleted/139942/The%2BSaskatchewan%2BPublic%2BSafety%2BAct%2B2019.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "S-35.001",
+   "kept": "108642/S35-001.pdf",
+   "dropped": "108642/s35-001.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "T-18.1 Reg 15",
+   "kept": "78845/T18-1r15.pdf",
+   "dropped": "78845/T18-1R15.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "T-18.1 Reg 18",
+   "kept": "78841/T18-1r18.pdf",
+   "dropped": "78841/T18-1R18.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "T-18.1 Reg 3",
+   "kept": "18345/T18-1r3.pdf",
+   "dropped": "18345/T18-1R3.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "W-13.01",
+   "kept": "81151/W13-01.pdf",
+   "dropped": "deleted/139943/The%2BWildfire%2BAct.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "W-13.01 Reg 1",
+   "kept": "81156/W13-01R1.pdf",
+   "dropped": "deleted/139944/The%2BWildfire%2BRegulations%2BReporting%2BResponsibility.pdf",
+   "rule": "latest amendment year on the cover, then larger file"
+  },
+  {
+   "designation": "C-1",
+   "kept": "451/C1.pdf",
+   "dropped": "451/C1.pdf",
+   "rule": "filename route; latest amendment year on the cover"
+  }
+ ],
+ "coverMismatches": [
+  {
+   "metadata": "E-10.21 Reg 9",
+   "cover": "E-10.22 Reg 9",
+   "blob": "139477/E10-22r9.pdf"
+  },
+  {
+   "metadata": "S-29 Reg 13",
+   "cover": "S-29 Reg 16",
+   "blob": "2503/S29r16.pdf"
+  }
+ ],
+ "rejectedCandidates": [
+  {
+   "blob": "110721/A18-011f.pdf",
+   "metaTitle": "Alcohol and Gaming Regulation Act, 1997, A-18.011",
+   "size": 1117797,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "111011/A18-011r3F.pdf",
+   "metaTitle": "Saskatchewan Gaming Corporation Casino Regulations, 2002, A-18.011 Reg 3",
+   "size": 298197,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "111012/A18-011r4F.pdf",
+   "metaTitle": "Liquor and Gaming Authority Employee Code of Conduct Regulations, A-18.011 Reg 4",
+   "size": 158256,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "111013/A18-011r5F.pdf",
+   "metaTitle": "Gaming Regulations, 2007, A-18.011 Reg 5",
+   "size": 435873,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "110723/A28-002F.pdf",
+   "metaTitle": "Arts Professions Act, A-28.002",
+   "size": 209317,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "110717/A4-1f.pdf",
+   "metaTitle": "Administration of Estates Act, A-4.1",
+   "size": 326993,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "123574/A4-1r2F.pdf",
+   "metaTitle": "Administration of Estates Regulations, 2020, A-4.1 Reg 2",
+   "size": 278291,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "110719/A5-2f.pdf",
+   "metaTitle": "Adoption Act, 1998, A-5.2",
+   "size": 322816,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "111010/A5-2r1F.pdf",
+   "metaTitle": "Adoption Regulations, 2003, A-5.2 Reg 1",
+   "size": 463464,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "110732/C10-2F.pdf",
+   "metaTitle": "Choice of Court Agreements (Hague Convention Implementation) Act, C-10.2",
+   "size": 253939,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "110734/C12-01f.pdf",
+   "metaTitle": "Class Actions Act, C-12.01",
+   "size": 307780,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "120220/C12-01r1F.pdf",
+   "metaTitle": "Class Actions Regulations, C-12.01 Reg 1",
+   "size": 164650,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "110736/C15-1f.pdf",
+   "metaTitle": "Commercial Liens Act, C-15.1",
+   "size": 288457,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "120222/C15-1r1F.pdf",
+   "metaTitle": "Commercial Liens Regulations, C-15.1 Reg 1",
+   "size": 164247,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "110738/C29-01f.pdf",
+   "metaTitle": "Constitutional Questions Act, 2012, C-29.01",
+   "size": 354956,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "71714/C29-01f.pdf",
+   "metaTitle": "Questions constitutionnelles, Loi de 2012 sur les, C-29.01",
+   "size": 354971,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "125432/C29-01r1F.pdf",
+   "metaTitle": "Constitutional Questions Regulations, C-29.01 Reg 1",
+   "size": 229303,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "110740/C37-3f.pdf",
+   "metaTitle": "Co-operatives Act, 1996, C-37.3",
+   "size": 934148,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "111031/C37-3r1F.pdf",
+   "metaTitle": "Co-operatives Regulations, 1998, C-37.3 Reg 1",
+   "size": 321657,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "110742/C41-1f.pdf",
+   "metaTitle": "Court Jurisdiction and Proceedings Transfer Act, C-41.1",
+   "size": 238959,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "110743/C42-1f.pdf",
+   "metaTitle": "Court of Appeal Act, 2000, C-42.1",
+   "size": 320747,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "110662/C42-1r2F.pdf",
+   "metaTitle": "Court of Appeal Fees Regulations, 2019, C-42.1 Reg 2",
+   "size": 178255,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "110746/C43-101f.pdf",
+   "metaTitle": "Court Officials Act, 2012, C-43.101",
+   "size": 317805,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "111033/C43-101r1F.pdf",
+   "metaTitle": "Court Officials Regulations, 2013, C-43.101 Reg 1",
+   "size": 194682,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "110725/C6-1f.pdf",
+   "metaTitle": "Change of Name Act, 1995, C-6.1",
+   "size": 286322,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "115887/C6-1r1F.pdf",
+   "metaTitle": "Change of Name Regulations, 1996, C-6.1 Reg 1",
+   "size": 3986692,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "110727/C7-31f.pdf",
+   "metaTitle": "Child Care Act, 2014, C-7.31",
+   "size": 497785,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "114658/C7-31r1F.pdf",
+   "metaTitle": "Child Care Regulations, 2015, C-7.31 Reg 1",
+   "size": 686149,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "110750/E0-2f.pdf",
+   "metaTitle": "Education Act, 1995, E-0.2",
+   "size": 1012088,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "111043/E0-2r23F.pdf",
+   "metaTitle": "Home-based Education Program Regulations, 2015, E-0.2 Reg 23",
+   "size": 257541,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "111040/E0-2r25F.pdf",
+   "metaTitle": "Teacher Salary Classification Regulations, E-0.2 Reg 25",
+   "size": 267870,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "111047/E0-2r27F.pdf",
+   "metaTitle": "Registered Independent Schools Regulations, E-0.2 Reg 27",
+   "size": 705734,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "111045/E0-2r28F.pdf",
+   "metaTitle": "Education Funding Regulations, 2018, E-0.2 Reg 28",
+   "size": 248446,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "114262/E0-2r29F.pdf",
+   "metaTitle": "Education Regulations, 2019, E-0.2 Reg 29",
+   "size": 642981,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "111037/E0-2r4F.pdf",
+   "metaTitle": "Conseil scolaire fransaskois Election Regulations, E-0.2 Reg 4",
+   "size": 538467,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "111039/E0-2r6F.pdf",
+   "metaTitle": "Electronic Meeting Procedures Regulations, E-0.2 Reg 6",
+   "size": 176081,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "110762/E11-2f.pdf",
+   "metaTitle": "Evidence Act, E-11.2",
+   "size": 416209,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "123586/E11-2r1F.pdf",
+   "metaTitle": "Evidence Regulations, E-11.2 Reg 1",
+   "size": 217622,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "110752/E7-201f.pdf",
+   "metaTitle": "Electronic Communications Convention Implementation Act, E-7.201",
+   "size": 343562,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "110754/E9-1001f.pdf",
+   "metaTitle": "Enforcement of Canadian Judgments Act, 2002, E-9.1001",
+   "size": 311166,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "110756/E9-12f.pdf",
+   "metaTitle": "Enforcement of Foreign Arbitral Awards Act, 1996, E-9.12",
+   "size": 214614,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "110760/E9-121f.pdf",
+   "metaTitle": "Enforcement of Foreign Judgments Act, E-9.121",
+   "size": 228010,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "17653/E9-121.pdf",
+   "metaTitle": "Enforcement of Foreign Judgments Act, E-9.121",
+   "size": 184350,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "110758/E9-21f.pdf",
+   "metaTitle": "Enforcement of Maintenance Orders Act, 1997, E-9.21",
+   "size": 474727,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "111049/E9-21r2f.pdf",
+   "metaTitle": "Enforcement of Maintenance Orders Regulations, 2009, E-9.21 Reg 2",
+   "size": 423221,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "146352/F6-2f.pdf",
+   "metaTitle": "Prestations alimentaires familiales, Loi de 1997 sur les, F-6.2",
+   "size": 486963,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "110764/F6-2f.pdf",
+   "metaTitle": "Family Maintenance Act, 1997, F-6.2",
+   "size": 486935,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "111051/F6-2r1f.pdf",
+   "metaTitle": "Family Maintenance Regulations, 1998, F-6.2 Reg 1",
+   "size": 596705,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "110766/F6-3f.pdf",
+   "metaTitle": "Family Property Act, F-6.3",
+   "size": 352091,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "110768/H0-002f.pdf",
+   "metaTitle": "Health Care Directives and Substitute Health Care Decision Makers Act, 2015, H-0.002",
+   "size": 319377,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "deleted/inactivated/126776/This%2Blink%2Bis%2Bnot%2Bvalid.pdf",
+   "metaTitle": "Health Care Directives and Substitute Health Care Decision Makers Act,2015, H-0.002",
+   "size": 26482,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "111099/H0-002r1f.pdf",
+   "metaTitle": "Health Care Directives and Substitute Health Care Decision Makers Regulations, 2017, H-0.002 Reg 1",
+   "size": 186111,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "110770/I10-03f.pdf",
+   "metaTitle": "Inter-jurisdictional Support Orders Act, I-10.03",
+   "size": 868508,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "4520/I10-03f.pdf",
+   "metaTitle": "Ordonnances alimentaires interterritoriales, Loi sur les , I-10.03",
+   "size": 868526,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "111101/I10-03r1F.pdf",
+   "metaTitle": "Inter-jurisdictional Support Orders Regulations, I-10.03 Reg 1",
+   "size": 310121,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "110772/I10-11f.pdf",
+   "metaTitle": "International Child Abduction Act, 1996, I-10.11",
+   "size": 349555,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "110774/I10-201f.pdf",
+   "metaTitle": "International Interests in Mobile Aircraft Equipment Act, I-10.201",
+   "size": 436885,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "113954/I13-2F.pdf",
+   "metaTitle": "Intestate Succession Act, 2019, I-13.2",
+   "size": 214488,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "113969/I13-2F.pdf",
+   "metaTitle": "Successions non testamentaires, Loi de 2019 sur les, I-13.2",
+   "size": 214509,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "113973/I13-2r1F.pdf",
+   "metaTitle": "Intestate Succession Regulations, I-13.2 Reg 1",
+   "size": 125384,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "110782/J4-2f.pdf",
+   "metaTitle": "Jury Act, 1998, J-4.2",
+   "size": 398905,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "4528/J4-2f.pdf",
+   "metaTitle": "Jury, Loi de 1998 sur le, J-4.2",
+   "size": 398915,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "111103/J4-2r1f.pdf",
+   "metaTitle": "Jury Regulations, 2000, J-4.2 Reg 1",
+   "size": 175526,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "110784/J5-1f.pdf",
+   "metaTitle": "Justices of the Peace Act, 1988, J-5.1",
+   "size": 318439,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "4530/J5-1f.pdf",
+   "metaTitle": "Juges de paix, Loi de 1988 sur les, J-5.1",
+   "size": 318442,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "111105/J5-1r1f.pdf",
+   "metaTitle": "Justices of the Peace Regulations, 1989, J-5.1 Reg 1",
+   "size": 246700,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "112678/L10-2f.pdf",
+   "metaTitle": "Legislation Act, L-10.2",
+   "size": 565321,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "126735/L10-2r3F.pdf",
+   "metaTitle": "Legislation Act (Part 4) Regulations, L-10.2 Reg 3",
+   "size": 258990,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "110840/L11-3f.pdf",
+   "metaTitle": "Legislative Assembly Act, 2007, L-11.3",
+   "size": 630299,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "111107/L5-1r4F.pdf",
+   "metaTitle": "Land Titles Consequential Amendment Regulations, 2001 (No. 2), L-5.1 Reg 4",
+   "size": 206619,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "110838/L6-1f.pdf",
+   "metaTitle": "Language Act, L-6.1",
+   "size": 205665,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "110846/P20-3f.pdf",
+   "metaTitle": "Powers of Attorney Act, 2002, P-20.3",
+   "size": 278210,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "4538/P20-3f.pdf",
+   "metaTitle": "Procurations, Loi de 2002 sur les, P-20.3",
+   "size": 278215,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "111113/P20-3r1F.pdf",
+   "metaTitle": "Powers of Attorney Regulations, P-20.3 Reg 1",
+   "size": 588456,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "112696/P27-01f.pdf",
+   "metaTitle": "Poursuites contre la Couronne, Loi de 2019 sur les, P-27.01",
+   "size": 355785,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "112694/P27-01f.pdf",
+   "metaTitle": "Proceedings Against the Crown Act, 2019, P-27.01",
+   "size": 355774,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "110848/P38-01f.pdf",
+   "metaTitle": "Public Inquiries Act, 2013, P-38.01",
+   "size": 439025,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "110862/R13-01F.pdf",
+   "metaTitle": "Registered Plan (Retirement Income) Exemption Act, R-13.01",
+   "size": 190264,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "30531/Schedule%2B1%2BStandard%2BConditions%2Bof%2Ba%2BTenancy%2BAgreement.pdf",
+   "metaTitle": "Residential Tenancies Regulations, 2007, R-22.0001 Reg 1",
+   "size": 142537,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "110860/R3-1F.pdf",
+   "metaTitle": "Reciprocal Enforcement of Judgments Act, 1996, R-3.1",
+   "size": 210145,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "111117/R3-1r2F.pdf",
+   "metaTitle": "Reciprocal Enforcement of Judgments Regulations, 1999, R-3.1 Reg 2",
+   "size": 147731,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "deleted/153835/Placeholder%2BPDF%2B-%2BOKP.pdf",
+   "metaTitle": "Saskatchewan Employment Act, S-15.1",
+   "size": 98062,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "13322/S17-1R1-C.pdf",
+   "metaTitle": "Saskatchewan Farm Security Regulations, S-17.1 Reg 1",
+   "size": 128028,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "13320/S17-1R1-B.pdf",
+   "metaTitle": "Saskatchewan Farm Security Regulations, S-17.1 Reg 1",
+   "size": 109991,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "108913/S24-2F.pdf",
+   "metaTitle": "Code des droits de la personne de la Saskatchewan de 2018, S-24.2",
+   "size": 313284,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "110865/S24-2F.pdf",
+   "metaTitle": "Saskatchewan Human Rights Code, 2018, S-24.2",
+   "size": 313263,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "111121/S24-2r1F.pdf",
+   "metaTitle": "Saskatchewan Human Rights Regulations, 2018, S-24.2 Reg 1",
+   "size": 224501,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "150421/s46-002r1-A.1.pdf",
+   "metaTitle": "Seizure of Criminal Property Regulations, 2009, S-46.002 Reg 1",
+   "size": 338157,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "84442/s46-002r1-A.pdf",
+   "metaTitle": "Seizure of Criminal Property Regulations, 2009, S-46.002 Reg 1",
+   "size": 213618,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "110867/S47-2f.pdf",
+   "metaTitle": "Settlement of International Investment Disputes Act, S-47.2",
+   "size": 429195,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "110889/S50-12f.pdf",
+   "metaTitle": "Small Claims Act, 2016, S-50.12",
+   "size": 475156,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "111123/S50-12r1F.pdf",
+   "metaTitle": "Small Claims Regulations, 2017, S-50.12 Reg 1",
+   "size": 274771,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "142158/SR-103-2023-W.pdf",
+   "metaTitle": "Warrant Compliance Regulations, SR 103/2023",
+   "size": 187278,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "142330/SR-108-2023-A.pdf",
+   "metaTitle": "Accessible Saskatchewan Regulations, SR 108/2023",
+   "size": 168666,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "154029/SR-12-2026-F.pdf",
+   "metaTitle": "Film Content Information Regulations, SR 12/2026",
+   "size": 242093,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "123456/SR120-2020-F.pdf",
+   "metaTitle": "Financial Planners and Financial Advisors (Fees and Regulation Procedures) Regulations, SR 120/2020",
+   "size": 165031,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "131604/SR-124-2021-B.pdf",
+   "metaTitle": "Building Code Regulations, SR 124/2021",
+   "size": 781248,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "131608/SR-125-2021-E.pdf",
+   "metaTitle": "Energy Code Regulations, SR 125/2021",
+   "size": 188649,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "131606/SR-126-2021-P.pdf",
+   "metaTitle": "Plumbing Code Regulations, SR 126/2021",
+   "size": 359494,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "136761/SR-16-2022-S.pdf",
+   "metaTitle": "Saskatchewan Indigenous Investment Finance Corporation Regulations, SR 16/2022",
+   "size": 153555,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "155585/SR-29-2025-F.pdf",
+   "metaTitle": "Franchise Disclosure Regulations, SR 29/2025",
+   "size": 370005,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "136144/SR-43-2022-P.pdf",
+   "metaTitle": "Post-Secondary Education and Skills Training Regulations, 2022, SR 43/2022",
+   "size": 165161,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "140562/SR-44-2023-L.pdf",
+   "metaTitle": "Lotteries and Gaming Saskatchewan Regulations, SR 44/2023",
+   "size": 233390,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "144371/SR-45-2024-A.pdf",
+   "metaTitle": "Animal Production Regulations, SR 45/2024",
+   "size": 1937956,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "145363/SR-53-2024-P.pdf",
+   "metaTitle": "Plant Health Regulations, SR 53/2024",
+   "size": 381570,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "136243/SR-54-2022-M-eng.pdf",
+   "metaTitle": "Marriage Regulations, 2022, SR 54/2022",
+   "size": 172845,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "136244/SR-54-2022-M-fre.pdf",
+   "metaTitle": "Marriage Regulations, 2022, SR 54/2022",
+   "size": 198274,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "157063/SR-58-2026-H.pdf",
+   "metaTitle": "The Heritage Recognition (Ukrainian Heritage Month) Regulations, SR 58/2026",
+   "size": 235813,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "157066/SR-59-2026-H.pdf",
+   "metaTitle": "The Heritage Recognition (Japanese Heritage Month) Regulations, SR 59/2026",
+   "size": 229725,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "149095/SR-62-2025-S.pdf",
+   "metaTitle": "Safe Public Spaces (Street Weapons) Regulations, SR 62/2025",
+   "size": 183707,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "157676/SR-62-2026-D.pdf",
+   "metaTitle": "Defamation Regulations, SR 62/2026",
+   "size": 263013,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "157737/SR-69-2026-H.pdf",
+   "metaTitle": "Heritage Recognition (German Heritage Month) Regulations, SR 69/2026",
+   "size": 226909,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "145602/SR-70-2024-I.pdf",
+   "metaTitle": "Immigration Services Regulations, SR 70/2024",
+   "size": 449445,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "157739/SR-70-2026-H.pdf",
+   "metaTitle": "Heritage Recognition (Hispanic and Latin American Heritage Month) Regulations, SR 70/2026",
+   "size": 231385,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "127223/SR-71-2021-A.pdf",
+   "metaTitle": "Active Families Benefit Regulations, 2021, SR 71/2021",
+   "size": 204497,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "157890/SR-71-2026-H.pdf",
+   "metaTitle": "Heritage Recognition (Islamic Heritage Month) Regulations, SR 71/2026",
+   "size": 227554,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "157742/SR-72-2026-H.pdf",
+   "metaTitle": "Heritage Recognition (Korean Heritage Month) Regulations, SR 72/2026",
+   "size": 227003,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "145739/SR-74-2024-T.pdf",
+   "metaTitle": "Training Programs Regulations, 2024, SR 74/2024",
+   "size": 202093,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "120048/SR-83-2020-S.pdf",
+   "metaTitle": "Saskatchewan Chemical Fertilizer Incentive Regulations, SR 83/2020",
+   "size": 274428,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "135127/SR-84-2021-P.pdf",
+   "metaTitle": "Protection From Human Trafficking Regulations, SR 84/2021",
+   "size": 218179,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "139496/SR-85-2022-H.pdf",
+   "metaTitle": "Health Shared Services Saskatchewan (3sHealth) Regulations, SR 85/2022",
+   "size": 173765,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "138344/SR-88-2022-L.pdf",
+   "metaTitle": "Labour Mobility and Fair Registration Practices Regulations, SR 88/2022",
+   "size": 198091,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "153088/SR89-2025-S.pdf",
+   "metaTitle": "Small and Medium Enterprise Investment Tax Credit Regulations, SR 89/2025",
+   "size": 316503,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "139026/SR-91-2022-B.pdf",
+   "metaTitle": "Business Corporations Regulations, 2022, SR 91/2022",
+   "size": 571988,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "141596/SR-91-2023-S.pdf",
+   "metaTitle": "Saskatchewan First Regulations, SR 91/2023",
+   "size": 191258,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "139108/SR-92-2022-N.pdf",
+   "metaTitle": "Non-profit Corporations Regulations, 2022, SR 92/2022",
+   "size": 654462,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "139109/SR-92-2022-N-F.pdf",
+   "metaTitle": "Non-profit Corporations Regulations, 2022, SR 92/2022",
+   "size": 446125,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "141877/SR-98-2023-S.pdf",
+   "metaTitle": "Saskatchewan Firearms Regulations, SR 98/2023",
+   "size": 323882,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "deleted/153258/Placeholder%2BPDF%2B-%2BOKP.pdf",
+   "metaTitle": "Tartan Day Act, T-1.2",
+   "size": 98048,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "deleted/154002/Placeholder.Document.Test.Periods.pdf",
+   "metaTitle": "Tartan Day Act, T-1.2",
+   "size": 98048,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "deleted/154003/Placeholder%2BDocument%2BTest%2BSpaces.pdf",
+   "metaTitle": "Tartan Day Act, T-1.2",
+   "size": 98048,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "deleted/154004/Placeholder.Document%2BTest%2BSpaces.and%2BPeriods..pdf",
+   "metaTitle": "Tartan Day Act, T-1.2",
+   "size": 98048,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "110891/V6-011f.pdf",
+   "metaTitle": "Victims of Crime Act, 1995, V-6.011",
+   "size": 250164,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "111127/V6-011r1F.pdf",
+   "metaTitle": "Victims of Crime Regulations, 1997, V-6.011 Reg 1",
+   "size": 228089,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "110893/V6-1f.pdf",
+   "metaTitle": "Victims of Workplace Injuries Day of Mourning Act, V-6.1",
+   "size": 154526,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "111129/V7-21r1F.pdf",
+   "metaTitle": "Vital Statistics Regulations, 2010, V-7.21 Reg 1",
+   "size": 606822,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "4562/W13-12f.pdf",
+   "metaTitle": "Faune, Loi de 1998 sur la, W-13.12",
+   "size": 402090,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "110897/W13-12f.pdf",
+   "metaTitle": "Wildlife Act, 1998, W-13.12",
+   "size": 402083,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "110899/W14-1f.pdf",
+   "metaTitle": "Wills Act, 1996, W-14.1",
+   "size": 311622,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "111131/W14-1r1F.pdf",
+   "metaTitle": "International Wills Regulations, 1997, W-14.1 Reg 1",
+   "size": 214588,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "30327/Chap-1-2007-M.pdf",
+   "metaTitle": "Martensville Constituency By-election Act, SS 2007, c 1",
+   "size": 222208,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "136255/Chap-16F-2021-M.pdf",
+   "metaTitle": "Marriage Act, 2021, SS 2021, c 16",
+   "size": 427839,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "157151/Chap-19F-2026-H.pdf",
+   "metaTitle": "Heritage Recognition (From Many Peoples, Strength) Act,  SS 2026, c 19",
+   "size": 238032,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "139100/Chap-25F-2022-N.pdf",
+   "metaTitle": "Non-profit Corporations Act, 2022, SS 2022, c 25",
+   "size": 1292162,
+   "reason": "cover check failed (no consolidation NOTE or no 'being Chapter' line)"
+  },
+  {
+   "blob": "140986/Chap-28F-2023-K.pdf",
+   "metaTitle": "King's Bench Act, SS 2023, c 28",
+   "size": 851605,
+   "reason": "French-language version; out of scope (English only)"
+  },
+  {
+   "blob": "119178/Chap-6F-2020-F.pdf",
+   "metaTitle": "Fiduciaries Access to Digital Information Act, SS 2020, c 6",
+   "size": 234920,
+   "reason": "French-language version; out of scope (English only)"
+  }
+ ]
+}

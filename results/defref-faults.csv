@@ -1,0 +1,54 @@
+instrument,site,target
+c 2 (2022),body:13-8,protected animal
+C-15.1,body:30,garage keeper
+I-10.201,sch1:8,internal transaction
+L-10.2,body:6-1,law
+L-10.2,body:6-6,receipt of public assistance
+R-21.3,body:40,personal care facility
+S-32.4,body:8-3,fire chief
+S-32.4,body:8-3,ministry
+E-4.01 Reg 1,body:3,property class
+E-13.1 Reg 25,body:2,eligibility period
+F-13.21 Reg 1,body:12,permitted age
+F-15.11 Reg 1,body:2,private dwelling
+F-15.11 Reg 1,sch1:2,Building
+F-19.1 Reg 1,sch5:150922212,forest lands
+I-14.2 Reg 1,body:3,intensive irrigator
+I-14.2 Reg 1,body:5,water rights licence
+L-10.2 Reg 3,body:9,regulation
+O-2 Reg 8,sch1:4-1,LLR
+O-2 Reg 8,sch1:12-1,ART
+O-2 Reg 7,sch1:7,PTE
+P-4.11 Reg 1,body:19,critical incident
+P-15.01 Reg 3,body:11,approved screening device
+P-16.101 Reg 1,body:4,employee
+P-16.101 Reg 1,body:6,entity
+P-16.101 Reg 1,sch9:2,common-law partner
+P-30.3 Reg 1,body:2,health services
+P-30.3 Reg 1,body:3,practitioner staff
+P-30.3 Reg 1,body:6,health care organization
+P-30.3 Reg 1,body:9,affiliate
+P-30.3 Reg 1,body:10,designated health care organization
+S-15.1 Reg 14,body:2,approved
+S-32.4 Reg 1,body:3,public safety Act or regulations
+V-6.011 Reg 1,body:2,victim
+W-13.1 Reg 1,body:2,wildlife
+A-18.011 Reg 7,body:16,reviewable endorsement
+A-18.011 Reg 7,body:44,reviewable endorsement
+A-26.11 Reg 1,body:3,ministerial record
+A-26.11 Reg 1,body:3,public record
+I-2.01,body:19.2,qualifying home
+I-2.01,body:64.1,mineral resource
+I-9.11 Reg 1,body:1-2,financial institution
+I-9.11 Reg 1,body:1-2,senior official
+I-9.11 Reg 1,body:3-6,commercial loan
+L-10.1 Reg 1,body:3,government institution
+S-15.1 Reg 10,sch2:3-26,health care facilities
+S-15.1 Reg 10,sch3:1,class B qualification
+S-15.1 Reg 10,sch4:2,class B qualification
+S-15.1 Reg 10,sch12:4,competent worker
+c 16 (2021),body:11-4,family law proceeding
+c 25 (2022),sch2:22-3,First Nation gaming licensing authority
+c 28 (2023),body:17-9,Court of Queen’s Bench
+c 28 (2023),body:17-9,Governor General in Council
+c 6 (2021),sch2:22-26,solicit

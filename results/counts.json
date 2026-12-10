@@ -1,0 +1,30 @@
+{
+  "instruments": {
+    "total": 1125,
+    "acts": 481,
+    "regulations": 644
+  },
+  "sections": 47606,
+  "subdivisions": 230850,
+  "internalRefs": 27836,
+  "externalRefs": 5722,
+  "defRefs": 244,
+  "tableRefs": {
+    "internal": 26,
+    "external": 5,
+    "defRefs": 0,
+    "total": 31
+  },
+  "faults": {
+    "internal": 1317,
+    "external": 1107,
+    "defRefs": 53,
+    "duplicates": 269,
+    "externalBreakdown": {
+      "notInIndex": 109,
+      "citedDocuments": 998
+    }
+  },
+  "excluded": [],
+  "shards": 21
+}

@@ -51,6 +51,14 @@ SECTION_RE = re.compile(
     r"^(\s{0,10})(\d+(?:\.\d+)*(?:-\d+(?:\.\d+)*)?)\s{1,6}(?=\S)")
 SUBSEC_RE = re.compile(
     r"^(\s{0,10})(\d+(?:\.\d+)*(?:-\d+(?:\.\d+)*)?)\((\d+(?:\.\d+)*)\)\s{1,6}(?=\S)")
+# the margin-heading layout (newer sessional chapters and some
+# regulations): the marginal heading sits in a left column and
+# the section label opens the text column on the same line
+SECTION_COL_RE = re.compile(
+    r"^(\S.{1,43}?)\s{2,}(\d+(?:\.\d+)*(?:-\d+(?:\.\d+)*)?)\s{1,4}(?=[A-Z(“\"'])")
+SUBSEC_COL_RE = re.compile(
+    r"^(\S.{1,43}?)\s{2,}(\d+(?:\.\d+)*(?:-\d+(?:\.\d+)*)?)"
+    r"\((\d+(?:\.\d+)*)\)\s{1,4}(?=[A-Z(“\"'])")
 BARE_SUBSEC_RE = re.compile(r"^\s{0,12}\((\d+(?:\.\d+)*)\)\s{1,6}(?=\S)")
 MARKER_RE = re.compile(r"^(\s*)\(([A-Za-z](?:\.\d+)?|[ivx]+)\)\s{1,6}(?=\S)")
 ROMAN = {"i": 1, "ii": 2, "iii": 3, "iv": 4, "v": 5, "vi": 6,
@@ -69,12 +77,20 @@ DEF_RE = re.compile(
 DEF_PAIR_RE = re.compile(
     r"“([^”]{1,80})”\s+and\s+“([^”]{1,80})”\s+mean\b")
 
+WRAPPED_SOURCE_RE = re.compile(
+    r"^\d{1,2}\s+(Jne|Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|"
+    r"Dec)\s+\d{4}\b")
+
 def is_source_line(line):
-    """Right-aligned amendment source citation after a section."""
-    if not SOURCE_LINE_RE.match(line):
-        return False
+    """Amendment source citation after a section: right-aligned,
+    or a wrapped fragment of one (a line starting with a date
+    and carrying a citation)."""
     body = line.strip()
     if len(body) > 110:
+        return False
+    if WRAPPED_SOURCE_RE.match(body) and SOURCE_HINT_RE.search(body):
+        return True
+    if not SOURCE_LINE_RE.match(line):
         return False
     return bool(SOURCE_HINT_RE.search(body))
 
@@ -109,11 +125,21 @@ def parse_instrument(path, designation):
     chap_re = re.compile(r"^\s*CHAPTER\s+" +
                          re.escape(designation).replace(r"\ ", r"\s+") +
                          r"\s*$", re.M | re.I)
+    # the LAST page with a standalone CHAPTER line: a cover set
+    # in stacked type can break "being / Chapter 2 / of ..." onto
+    # its own line, and a Table of Contents can follow the cover;
+    # the body's own chapter page comes after both. A sessional
+    # chapter's body page reads just "CHAPTER <n>".
+    sess = re.match(r"c\s+(\d+)\s*\(\d{4}\)$", designation)
+    if sess:
+        chap_re = re.compile(r"^\s*CHAPTER\s+" +
+                             re.escape(designation).replace(r"\ ", r"\s+") +
+                             r"\s*$|^\s*CHAPTER\s+" + sess.group(1) +
+                             r"\s*$", re.M | re.I)
     start = None
     for i, pg in enumerate(pages):
         if chap_re.search(pg):
             start = i
-            break
     anomalies = []
     if start is None:
         start = 0
@@ -128,6 +154,8 @@ def parse_instrument(path, designation):
     source_lines = 0
     seen_labels = {}
 
+    ctx_first = {}
+
     def new_section(label):
         nonlocal cur
         cur = Section(ctx, label)
@@ -135,6 +163,19 @@ def parse_instrument(path, designation):
         sections.append(cur)
         seen_labels.setdefault((ctx, label), 0)
         seen_labels[(ctx, label)] += 1
+        ctx_first.setdefault(ctx, label)
+
+    def open_section(label):
+        """Open a section, splitting a schedule context when its
+        numbering restarts (an appendix that holds several
+        documents, each numbered from its first label)."""
+        nonlocal ctx, sched_count
+        if ctx != "body" and ctx_first.get(ctx) == label \
+                and (ctx, label) in seen_labels:
+            sched_count += 1
+            ctx = f"sch{sched_count}"
+            sched_names.append((ctx, "(numbering restart)"))
+        new_section(label)
 
     # flatten the body pages, stripping page furniture per page
     flat = []
@@ -162,6 +203,8 @@ def parse_instrument(path, designation):
         if j >= len(flat):
             return False
         return bool(SUBSEC_RE.match(flat[j]) or
+                    SUBSEC_COL_RE.match(flat[j]) or
+                    SECTION_COL_RE.match(flat[j]) or
                     (SECTION_RE.match(flat[j]) and
                      not BARE_SUBSEC_RE.match(flat[j])))
 
@@ -204,7 +247,17 @@ def parse_instrument(path, designation):
         if m:
             label, sub = m.group(2), m.group(3)
             if cur is None or cur.label != label or ctx != cur.ctx:
-                new_section(label)
+                open_section(label)
+            cur.add_sub(f"ss:({sub})")
+            cur.text.append(s)
+            para_indent, sp_state = None, None
+            continue
+        m = SUBSEC_COL_RE.match(line)
+        if m:
+            label, sub = m.group(2), m.group(3)
+            if cur is None or cur.label != label or ctx != cur.ctx:
+                open_section(label)
+                cur.heading = m.group(1).strip()
             cur.add_sub(f"ss:({sub})")
             cur.text.append(s)
             para_indent, sp_state = None, None
@@ -212,7 +265,16 @@ def parse_instrument(path, designation):
         m = SECTION_RE.match(line)
         if m and not BARE_SUBSEC_RE.match(line):
             label = m.group(2)
-            new_section(label)
+            open_section(label)
+            cur.text.append(s)
+            pending_heading = ""
+            para_indent, sp_state = None, None
+            continue
+        m = SECTION_COL_RE.match(line)
+        if m:
+            label = m.group(2)
+            open_section(label)
+            cur.heading = m.group(1).strip()
             cur.text.append(s)
             pending_heading = ""
             para_indent, sp_state = None, None

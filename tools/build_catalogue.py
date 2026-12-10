@@ -36,17 +36,40 @@ DOCS = os.path.join(SRC, "docs")
 BASE = "https://pubsaskdev.blob.core.windows.net/pubsask-prod/"
 DESIG_TAIL = re.compile(
     r",\s*([A-Z]-\d+(?:\.\d+)*(?:\s+Reg\s+\d+)?|SR\s+\d+/\d{4})\s*$")
+SESSIONAL_TAIL = re.compile(r",\s*SS\s+(\d{4}),\s*c\s*(\d+)\s*$")
 COVER_DESIG = re.compile(
     r"being\s+Chapter\s+([A-Z]-\d+(?:\.\d+)*)\s+Reg\s+(\d+)\b|"
     r"being\s+Chapter\s+([A-Z]-\d+(?:\.\d+)*)\b|"
-    r"being\s+(?:Saskatchewan\s+)?Regulations?\s+(SR\s+\d+/\d{4})\b",
+    r"being\s+(?:Saskatchewan\s+)?Regulations?\s+(SR\s+\d+/\d{4})\b|"
+    r"being\s+Chapter\s+(\d+)\s+of\s+The\s+Statutes\s+of\s+"
+    r"Saskatchewan,\s*(\d{4})\b",
     re.I)
+
+def norm_table_chapter(ch):
+    """The Tables print a statute's chapter with its year
+    ("A-1.1 (1995)"); the designation drops the year. A
+    sessional chapter ("c 19 (2023)") keeps its year: it is
+    the designation."""
+    if re.match(r"c\s+\d+\s*\(\d{4}\)$", ch):
+        return re.sub(r"\s+", " ", ch).strip()
+    return re.sub(r"\s*\(\d{4}[^)]*\)\s*$", "", ch).strip()
 
 def slug(designation):
     return designation.replace(" ", "-").replace("/", "-") + ".pdf"
 
+def tmp_name(blob):
+    return os.path.join(
+        DOCS, ".tmp-" + blob.replace("/", "_").replace("%", "_"))
+
+CACHE = os.path.join(SRC, "cache")
+
 def fetch(blob, dest):
     if os.path.exists(dest) and os.path.getsize(dest) > 0:
+        return True
+    cached = os.path.join(CACHE, os.path.basename(dest))
+    if os.path.exists(cached) and os.path.getsize(cached) > 0:
+        import shutil
+        shutil.copyfile(cached, dest)
         return True
     url = BASE + urllib.parse.quote(blob, safe="/")
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
@@ -75,10 +98,23 @@ def cover_info(path):
         desig = f"{m.group(1)} Reg {m.group(2)}"
     elif m.group(3):
         desig = m.group(3)
+    elif m.group(5):
+        desig = f"c {m.group(5)} ({m.group(6)})"
     else:
         desig = m.group(4)
     years = [int(y) for y in re.findall(r"\b(19|20)\d{2}\b", text)]
     return {"designation": desig, "latestYear": max(years) if years else 0}
+
+def park(path):
+    """Move a downloaded file to the cache instead of deleting
+    it, so a rerun of this script does not fetch it again. One
+    blob can be a candidate for two designations (a sessional
+    chapter and its later permanent chapter are the same file);
+    the first pass consumes it, later passes find it gone."""
+    if not os.path.exists(path):
+        return
+    os.makedirs(CACHE, exist_ok=True)
+    os.replace(path, os.path.join(CACHE, os.path.basename(path)))
 
 def main():
     os.makedirs(DOCS, exist_ok=True)
@@ -98,6 +134,12 @@ def main():
         if m:
             candidates.setdefault(m.group(1), []).append(
                 {"blob": name, "metaTitle": title, "size": r["size"]})
+            continue
+        m = SESSIONAL_TAIL.search(title)
+        if m:
+            desig = f"c {m.group(2)} ({m.group(1)})"
+            candidates.setdefault(desig, []).append(
+                {"blob": name, "metaTitle": title, "size": r["size"]})
     print(f"{len(candidates)} candidate designations from "
           f"{sum(len(v) for v in candidates.values())} files")
 
@@ -105,27 +147,43 @@ def main():
     stat_by_ch = {}
     for e in tables["statutes"]:
         if e.get("chapter"):
-            stat_by_ch.setdefault(e["chapter"], e)
+            stat_by_ch.setdefault(norm_table_chapter(e["chapter"]), e)
     reg_by_num = {}
     for e in tables["regulations"]:
         if e.get("number"):
             reg_by_num.setdefault(e["number"], e)
 
+    # download every candidate copy first, in parallel; the
+    # cover verification below is then local and fast
+    from concurrent.futures import ThreadPoolExecutor
+    jobs = [c for copies in candidates.values() for c in copies]
+    print(f"downloading {len(jobs)} candidate files", flush=True)
+    with ThreadPoolExecutor(max_workers=10) as ex:
+        list(ex.map(lambda c: fetch(c["blob"], tmp_name(c["blob"])),
+                    jobs))
+    print("downloads done", flush=True)
+
     verified, duplicates, mismatches, rejected = {}, [], [], []
     for desig, copies in sorted(candidates.items()):
         good = []
         for c in copies:
-            dest = os.path.join(DOCS, slug(desig) + "." +
-                                str(abs(hash(c["blob"])) % 99999) + ".tmp")
-            if not fetch(c["blob"], dest):
+            dest = tmp_name(c["blob"])
+            if not (os.path.exists(dest) and os.path.getsize(dest) > 0):
                 rejected.append({**c, "reason": "download failed"})
                 continue
             info = cover_info(dest)
             if info is None:
-                rejected.append({**c, "reason": "cover check failed "
-                                 "(no consolidation NOTE or no "
-                                 "'being Chapter' line)"})
-                os.unlink(dest)
+                out = subprocess.run(
+                    ["pdftotext", "-layout", "-f", "1", "-l", "3",
+                     dest, "-"], capture_output=True, text=True)
+                if "officielle" in out.stdout:
+                    reason = ("French-language version; out of "
+                              "scope (English only)")
+                else:
+                    reason = ("cover check failed (no consolidation "
+                              "NOTE or no 'being Chapter' line)")
+                rejected.append({**c, "reason": reason})
+                park(dest)
                 continue
             if info["designation"] != desig:
                 mismatches.append({"metadata": desig,
@@ -139,7 +197,7 @@ def main():
         final = os.path.join(DOCS, slug(keep["designation"]))
         os.replace(keep["tmp"], final)
         for g in good[1:]:
-            os.unlink(g["tmp"])
+            park(g["tmp"])
             duplicates.append({"designation": keep["designation"],
                                "kept": keep["blob"],
                                "dropped": g["blob"],
@@ -150,10 +208,83 @@ def main():
         verified[d] = {"designation": d, "metaTitle": title,
                        "blob": keep["blob"], "file": slug(d)}
 
+    # filename route: designations the title route missed (the
+    # bilingual Acts' files, whose metadata titles end with the
+    # French title) are looked up by the King's Printer's own
+    # file naming, then cover-verified like every candidate
+    listing = json.load(open(os.path.join(SRC, "blob-listing.json")))
+    active = [b["name"] for b in listing
+              if not b["name"].startswith(("inactivated/", "archived/"))]
+
+    def file_keys(d):
+        compact = re.sub(r"[^A-Za-z0-9]", "", d).lower()
+        kp = d.replace(".", "").replace(" Reg ", "r").replace(" ", "")
+        kp2 = d.replace(".", "").replace(" Reg ", "R").replace(" ", "")
+        return {compact, kp.lower(), kp2.lower()}
+
+    wanted = []
+    for e in tables["statutes"]:
+        if e.get("chapter") and not e["repealed"] and not e["xref"]:
+            wanted.append(norm_table_chapter(e["chapter"]))
+    for e in tables["regulations"]:
+        if e.get("number") and not e["repealed"] and not e["xref"]:
+            wanted.append(e["number"])
+    fallback_jobs = []
+    for d in wanted:
+        if d in verified:
+            continue
+        keys = file_keys(d)
+        for name in active:
+            base = name.split("/")[-1].lower()
+            if not base.endswith(".pdf"):
+                continue
+            stem = re.sub(r"-\d{4}-\d{2}-\d{2}$", "", base[:-4])
+            if stem in keys:
+                fallback_jobs.append((d, name))
+    if fallback_jobs:
+        print(f"filename route: {len(fallback_jobs)} files for "
+              f"unmatched designations", flush=True)
+        with ThreadPoolExecutor(max_workers=10) as ex:
+            list(ex.map(lambda j: fetch(j[1], tmp_name(j[1])),
+                        fallback_jobs))
+        by_desig = {}
+        for d, name in fallback_jobs:
+            by_desig.setdefault(d, []).append(name)
+        for d, names in by_desig.items():
+            good = []
+            for name in names:
+                dest = tmp_name(name)
+                if not (os.path.exists(dest)
+                        and os.path.getsize(dest) > 0):
+                    continue
+                info = cover_info(dest)
+                if info is None:
+                    park(dest)
+                    continue
+                good.append({"blob": name, "tmp": dest, **info,
+                             "metaTitle": d})
+            if not good:
+                continue
+            good.sort(key=lambda g: (-g["latestYear"],))
+            keep = good[0]
+            final = os.path.join(DOCS, slug(keep["designation"]))
+            os.replace(keep["tmp"], final)
+            for g in good[1:]:
+                park(g["tmp"])
+                duplicates.append({"designation": keep["designation"],
+                                   "kept": keep["blob"],
+                                   "dropped": g["blob"],
+                                   "rule": "filename route; latest "
+                                           "amendment year on the cover"})
+            verified[keep["designation"]] = {
+                "designation": keep["designation"],
+                "metaTitle": keep["designation"],
+                "blob": keep["blob"], "file": slug(keep["designation"])}
+
     instruments, not_in_tables = [], []
     used = set()
     for e in tables["statutes"]:
-        ch = e.get("chapter")
+        ch = norm_table_chapter(e["chapter"]) if e.get("chapter") else None
         if not ch or e["repealed"] or e["xref"]:
             continue
         if ch in verified:
@@ -186,10 +317,40 @@ def main():
                 "blob": v["blob"], "aliases": []})
             not_in_tables.append(d)
 
+    # title bridge for Acts: a Table entry whose chapter the
+    # store does not use, but whose title is a served Act's
+    # title, is that Act under a renumbered chapter
+    import sys as _sys
+    _sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import skrefs as _skrefs
+    served_titles = {}
+    for d, v in verified.items():
+        if " Reg " not in d and not d.startswith("SR "):
+            served_titles.setdefault(
+                _skrefs.norm_name(v["metaTitle"]), d)
+    bridged = []
+    for e in tables["statutes"]:
+        if not e.get("chapter") or e["repealed"] or e["xref"]:
+            continue
+        ch = norm_table_chapter(e["chapter"])
+        if ch in verified:
+            continue
+        d = served_titles.get(_skrefs.norm_name(clean_title(e["title"])))
+        if d:
+            bridged.append({"tableChapter": ch,
+                            "servedAs": d,
+                            "title": clean_title(e["title"])})
+            used.add(d)
+    not_in_tables = [d for d in not_in_tables
+                     if d not in {b["servedAs"] for b in bridged}]
+
     missing = []
     for e in tables["statutes"]:
-        ch = e.get("chapter")
-        if ch and not e["repealed"] and not e["xref"] and ch not in verified:
+        ch = norm_table_chapter(e["chapter"]) if e.get("chapter") else None
+        if "repealed" in e["title"].lower():
+            continue  # a predecessor Act listed for reference
+        if ch and not e["repealed"] and not e["xref"] and ch not in verified \
+                and ch not in {b["tableChapter"] for b in bridged}:
             missing.append({
                 "designation": ch, "title": clean_title(e["title"]),
                 "kind": "act",
@@ -215,6 +376,7 @@ def main():
         json.dump({"instruments": instruments}, f, indent=1)
     check = {"missingFromStore": missing,
              "servedNotInTables": not_in_tables,
+             "titleBridged": bridged,
              "duplicatesResolved": duplicates,
              "coverMismatches": mismatches,
              "rejectedCandidates": rejected}

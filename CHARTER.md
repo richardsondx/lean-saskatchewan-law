@@ -185,3 +185,29 @@ independent verifier and a judge in fresh context:
   second to this host.
 - Dec 10, 2026: the full kernel (SkLaw/Basic.lean, the
   federal position-based form) landed and builds clean.
+- Dec 10, 2026: the store was listed in full (116,333 blobs)
+  and every PDF in the active tree was title-scanned (82,382
+  files). The catalogue was built from the official Tables
+  plus the scan, every candidate verified from its own cover:
+  1,125 instruments (481 Acts, 644 regulations). The two-way
+  check (results/catalogue-check.json) names 247 Table entries
+  with no served consolidation, 224 served designations the
+  Tables as parsed do not list, 214 duplicate copies resolved
+  by cover amendment year, and 146 rejected candidates, most
+  of them the French versions of the bilingual instruments.
+- Dec 10, 2026: the golden corpus (five instruments, written
+  by hand from the PDFs by an agent that never ran the
+  generator) passes 5 of 5 against the generator. Two golden
+  corrections were made on source evidence found after the
+  hand reading: the chapter of The Income Tax Act, 2000 is
+  I-2.01 (the writer had guessed I-13.1), and two F-13.4
+  Reg 41 citations the writer left as names resolve in the
+  corpus to F-22.11 and C-50.2 Reg 31.
+- Dec 10, 2026: full generation: 47,606 sections, 230,850
+  subdivisions, 27,836 internal references, 5,722 external
+  references, 244 definition references, 31 table references;
+  faults 1,317 internal, 1,107 external (109 designations not
+  in the index, 998 cited documents), 53 definition, 269
+  duplicate (context, label) pairs; 21 shards. The shard
+  build runs next; measurements (precision, fault
+  composition, inverse) and the model audit follow.

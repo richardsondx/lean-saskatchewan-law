@@ -48,13 +48,17 @@ fault lists are only as meaningful as these statements.
   in one document) and uses thin spaces and ligatures; all are
   normalized before parsing. Test: golden corpus; the
   Employment Act case turns on this normalization.
-- A6. The body of a consolidation starts on the page with a
-  standalone "CHAPTER <designation>" line. The cover and any
-  Table of Contents precede it and are not law text. An
-  instrument where no such page is found is flagged in the
-  parse record, not silently parsed from page 1. Test: the
-  flag is counted in results/generated.json; the model audit
-  samples flagged instruments.
+- A6. The body of a consolidation starts on the last page
+  with a standalone "CHAPTER <designation>" line. The cover
+  and any Table of Contents precede it and are not law text
+  (a cover set in stacked type can break its "being Chapter"
+  sentence onto a line of its own, and some files print the
+  Table of Contents after the cover's chapter line; the
+  body's own chapter page comes after both). An instrument
+  where no such page is found is flagged in the parse record,
+  not silently parsed from page 1. Test: the flag is counted
+  in results/generated.json; the model audit samples flagged
+  instruments.
 - A7. Running headers, page-number footers, and right-aligned
   amendment source lines ("2017, c S-10.2, s 2.") are not law
   text and are stripped. Source lines are citations of the
