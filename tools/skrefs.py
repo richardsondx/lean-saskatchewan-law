@@ -1,0 +1,224 @@
+#!/usr/bin/env python3
+"""Saskatchewan reference extractor (generator side).
+
+Reads the parsed structure of one instrument (tools/skparse.py)
+and returns its references, before position resolution:
+
+  internal: (site, target)  target a section label, or
+            "ctx:label" when the citation names a schedule
+  external: (site, target)  target the index designation when
+            the named instrument resolves, else the name as
+            written
+  defrefs:  (site, term)
+  table:    (site, kind, target) references inside a table
+            region; classed separately, never in the Lean data
+
+The patterns are the generator's documented model (MODEL.md):
+- a numbered reference starts with a designator word (section,
+  subsection, paragraph, clause, subclause, subparagraph)
+  followed by a section label and any subdivision designators;
+  lists continue with commas, "and", "or"; ranges use "to".
+- the instrument a numbered reference belongs to is decided by
+  the attribution that follows it in the same sentence:
+  "of this Act" / "of these regulations" or no attribution is
+  internal; "of the Act" in a regulation is its enabling Act;
+  a named instrument is external.
+- a hyphenated label is one label when the citing instrument
+  uses hyphenated labels (the Saskatchewan Employment Act form)
+  or has that label itself; otherwise "A-B" over plain integers
+  is a range, as in the sister builds.
+- subdivision-only references ("subsection (2)") point inside
+  the current provision and are not recorded.
+- Part and Division references are not section references and
+  are not recorded.
+"""
+import re
+
+DESIG = (r"(?:section|sections|subsection|subsections|paragraph|"
+         r"paragraphs|clause|clauses|subclause|subclauses|"
+         r"subparagraph|subparagraphs)")
+LABEL = r"\d+(?:\.\d+)*(?:-\d+(?:\.\d+)*)?"
+SUBS = r"(?:\s*\((?:\d+(?:\.\d+)*|[a-z](?:\.\d+)?|[ivx]+|[A-Z])\))?"
+HEAD_RE = re.compile(rf"\b{DESIG}\s+({LABEL})({SUBS}(?:{SUBS}){{0,3}})")
+CONT_RE = re.compile(rf"^\s*(?:,|and|or)\s+({LABEL})({SUBS}(?:{SUBS}){{0,3}})")
+RANGE_RE = re.compile(rf"^\s+to\s+({LABEL})")
+NAME_TAIL = (r"(?:Act|Regulations|Regulation|Rules|Rule|Code|"
+             r"Ordinance|Bylaw|Bylaws)")
+ATTR_NAME_RE = re.compile(
+    r"^\s*of\s+(the|that|this|The|That|This)\s+([A-Z][^.;,()]{2,90}?" +
+    NAME_TAIL + r"(?:,? \d{4})?(?:\s*\(Canada\))?)")
+ATTR_ACT_RE = re.compile(r"^\s*of\s+(the|that)\s+Act\b")
+ATTR_SELF_RE = re.compile(
+    r"^\s*of\s+(this|these|the said)\s+(Act|regulations|regulation|"
+    r"Regulations|Regulation)\b")
+ATTR_SCHED_RE = re.compile(
+    r"^\s*of\s+(?:the\s+)?(Schedule\s+[A-Z0-9]+|Appendix\s+[A-Z0-9]+)\b")
+ATTR_REGS_RE = re.compile(r"^\s*of\s+the\s+regulations\b")
+DEF_OF_RE = re.compile(r"definition of\s+“([^”]{1,80})”")
+DEF_AS_RE = re.compile(r"“([^”]{1,80})”\s+as defined\b")
+ACT_DEF_RE = re.compile(r"“Act”\s+means\s+([^.;]+)")
+TABLE_HEAD_RE = re.compile(r"^\s*TABLE\b")
+
+def norm_name(name):
+    n = name.strip().rstrip(".,;")
+    n = re.sub(r"\(Canada\)", "", n).strip()
+    n = re.sub(r"^The\s+", "", n)
+    n = re.sub(r",\s*\d{4}\s*$", "", n)
+    n = re.sub(r"\s+", " ", n)
+    return n.casefold()
+
+def expand_range(labels, a, b, own_labels):
+    """Labels cited by the range a..b, in the citing
+    instrument's own order when both ends are its labels;
+    numeric for plain integers, dotted-prefix otherwise."""
+    if a in own_labels and b in own_labels:
+        i, j = labels.index(a), labels.index(b)
+        if i <= j:
+            return labels[i:j + 1]
+    if re.fullmatch(r"\d+", a) and re.fullmatch(r"\d+", b):
+        lo, hi = int(a), int(b)
+        if 0 <= hi - lo <= 60:
+            return [str(n) for n in range(lo, hi + 1)]
+    if "." in a and "." in b:
+        pa, pb = a.rsplit(".", 1), b.rsplit(".", 1)
+        if pa[0] == pb[0] and pa[1].isdigit() and pb[1].isdigit():
+            lo, hi = int(pa[1]), int(pb[1])
+            if 0 <= hi - lo <= 60:
+                return [f"{pa[0]}.{n}" for n in range(lo, hi + 1)]
+    return [a, b]
+
+def resolve_named(name, name_index):
+    return name_index.get(norm_name(name))
+
+def extract(record, kind, parent_desig, name_index, own_defs_text):
+    """record: skparse output. kind: 'act' or 'reg'.
+    parent_desig: the enabling Act's designation for a
+    regulation (from the Table of Regulations), else None.
+    name_index: norm_name -> designation for the whole corpus.
+    own_defs_text: the instrument's full text of its definition
+    sections, for resolving a defined "Act"."""
+    own_labels = [s["label"] for s in record["sections"]
+                  if s["ctx"] == "body"]
+    all_labels = [s["label"] for s in record["sections"]]
+    hyphenated = any("-" in l for l in all_labels)
+    sched_map = {}
+    for ctx, heading in record["notes"].get("scheduleNames", []):
+        m = re.search(r"(Schedule|Appendix)\s+([A-Z0-9]+)", heading, re.I)
+        if m:
+            sched_map[f"{m.group(1).lower()} {m.group(2).lower()}"] = ctx
+    act_target = parent_desig
+    if own_defs_text:
+        m = ACT_DEF_RE.search(own_defs_text)
+        if m:
+            d = resolve_named(m.group(1), name_index)
+            if d:
+                act_target = d
+    internal, external, defrefs, table = [], [], [], []
+
+    def attribute(tail, site, last_ext):
+        """Decide where a numbered reference points from the
+        text right after its list. Returns (class, target or
+        None for internal-by-label, new last_ext)."""
+        m = ATTR_SCHED_RE.match(tail)
+        if m:
+            key = m.group(1).lower()
+            return ("sched", sched_map.get(key), last_ext)
+        m = ATTR_SELF_RE.match(tail)
+        if m:
+            return ("internal", None, last_ext)
+        m = ATTR_NAME_RE.match(tail)
+        if m and m.group(1).lower() in ("the", "that"):
+            name = (m.group(1) + " " + m.group(2)).strip()
+            d = resolve_named(name, name_index)
+            if d:
+                return ("external", d, d)
+            return ("external", name, last_ext)
+        m = ATTR_ACT_RE.match(tail)
+        if m:
+            if kind == "reg":
+                if act_target:
+                    return ("external", act_target, act_target)
+                return ("external", "the Act", last_ext)
+            return ("internal", None, last_ext)
+        if ATTR_REGS_RE.match(tail):
+            return ("skip", None, last_ext)
+        return ("internal", None, last_ext)
+
+    for sec in record["sections"]:
+        site = f"{sec['ctx']}:{sec['label']}"
+        # split the section's lines at a TABLE heading: references
+        # from that line on are table references
+        segments = []
+        cur_lines, cur_table = [], False
+        for line in sec["text"].split("\n"):
+            if TABLE_HEAD_RE.match(line) and not cur_table:
+                segments.append((cur_lines, False))
+                cur_lines, cur_table = [], True
+            cur_lines.append(line)
+        segments.append((cur_lines, cur_table))
+        joined = re.sub(r"\s+", " ", sec["text"])
+        for dm in DEF_OF_RE.finditer(joined):
+            defrefs.append((site, dm.group(1).strip()))
+        for dm in DEF_AS_RE.finditer(joined):
+            defrefs.append((site, dm.group(1).strip()))
+        last_ext = None
+        for seg_lines, in_table in segments:
+            text = re.sub(r"\s+", " ", "\n".join(seg_lines))
+            pos = 0
+            while True:
+                m = HEAD_RE.search(text, pos)
+                if not m:
+                    break
+                labels = [m.group(1)]
+                end = m.end()
+                while True:
+                    cm = CONT_RE.match(text[end:end + 40])
+                    if cm:
+                        labels.append(cm.group(1))
+                        end += cm.end()
+                        continue
+                    rm = RANGE_RE.match(text[end:end + 30])
+                    if rm:
+                        rng = expand_range(all_labels, labels[-1],
+                                           rm.group(1),
+                                           set(all_labels))
+                        labels = labels[:-1] + rng
+                        end += rm.end()
+                        continue
+                    break
+                tail = text[end:end + 110]
+                cls, target, last_ext = attribute(tail, site, last_ext)
+                for lab in labels:
+                    if "-" in lab and "." not in lab and not hyphenated \
+                            and lab not in all_labels:
+                        parts = lab.split("-")
+                        if len(parts) == 2 and all(
+                                p.isdigit() for p in parts):
+                            for sub in expand_range(
+                                    all_labels, parts[0], parts[1],
+                                    set(all_labels)):
+                                if in_table:
+                                    table.append((site, "internal", sub))
+                                elif cls == "internal":
+                                    internal.append((site, sub))
+                                elif cls == "external":
+                                    external.append((site, target))
+                                elif cls == "sched" and target:
+                                    internal.append(
+                                        (site, f"{target}:{sub}"))
+                            continue
+                    if in_table:
+                        table.append((site, cls, lab if cls != "external"
+                                      else target))
+                    elif cls == "internal":
+                        internal.append((site, lab))
+                    elif cls == "external":
+                        external.append((site, target))
+                    elif cls == "sched":
+                        if target:
+                            internal.append((site, f"{target}:{lab}"))
+                        else:
+                            internal.append((site, lab))
+                pos = end
+    return {"internal": internal, "external": external,
+            "defrefs": defrefs, "table": table}
