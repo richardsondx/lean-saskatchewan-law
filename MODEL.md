@@ -68,7 +68,12 @@ fault lists are only as meaningful as these statements.
   subparagraphs "(i)", clauses "(A)". A margin-flush line that
   does not start with a bracketed marker is a marginal heading,
   not section text. Subdivision identity is the kind and label
-  as printed. Test: golden corpus covers each kind.
+  as printed. A section's subdivision list holds each (kind,
+  label) once, in first-occurrence document order, with
+  definition entries interleaved where they are printed; a
+  subdivision whose whole text is "Repealed." still appears,
+  as a whole repealed section does. Test: golden corpus covers
+  each kind.
 - A9. A SCHEDULE, APPENDIX or FORM heading opens a new context
   (sch1, sch2, ... in document order); everything else is the
   "body" context. Section identity is the pair (context,
@@ -80,10 +85,14 @@ fault lists are only as meaningful as these statements.
   (results/duplicates.csv) is the corpus-wide tripwire: any
   repeated (context, label) pair is published there.
 - A10. A defined term is a quoted term followed by "means" or
-  "includes" (““Act” means …”). The instrument's defined-term
-  list is every such term, in document order. Test: golden
-  corpus definition section, including terms defined inside
-  lettered paragraphs (the Employment Act form).
+  "includes" (““Act” means …”), allowing a qualifier between
+  the term and the verb (““eligible cascading”, with respect
+  to an innovation, means …”), and the pair form ““overtime”
+  and “overtime pay” mean …”, which defines both terms. The
+  instrument's defined-term list is every such term, in
+  document order. Test: golden corpus definition section,
+  including terms defined inside lettered paragraphs (the
+  Employment Act form).
 
 ## References
 
@@ -94,7 +103,9 @@ fault lists are only as meaningful as these statements.
   commas, "and", "or". A range "A to B" cites the labels from
   A to B in the citing instrument's own order when both are
   its labels; numerically for plain integers; by dotted prefix
-  otherwise. Test: golden corpus list and range cases.
+  otherwise. References are recorded as (site, target) pairs:
+  a section that cites the same target more than once records
+  it once. Test: golden corpus list and range cases.
 - A12. A hyphenated label is one label when the citing
   instrument has that label or uses hyphenated labels at all
   (the Employment Act form); otherwise "A-B" over plain
@@ -112,7 +123,10 @@ fault lists are only as meaningful as these statements.
   as written when it resolves to nothing (federal statutes,
   repealed statutes, and documents that are not Saskatchewan
   instruments land here, by design). "Of the regulations"
-  with no name names no instrument and is not recorded.
+  with no name names no instrument and is not recorded;
+  "of those regulations" or "of that regulation" takes the
+  instrument named nearest before it in the same section,
+  and is not recorded when there is none.
   Test: golden corpus attribution cases; the precision sample
   hand-judges attributions.
 - A14. A reference "of Schedule A" (or Appendix) points into

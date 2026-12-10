@@ -1,0 +1,151 @@
+{
+  "instrument": "S-10.2 Reg 1",
+  "source": "S10-2r1.pdf",
+  "partial": false,
+  "sections": [
+    [
+      "body",
+      "1",
+      []
+    ],
+    [
+      "body",
+      "2",
+      [
+        "ss:(1)",
+        "def:Act",
+        "def:eligible cascading",
+        "p:(a)",
+        "p:(b)",
+        "def:eligible forking",
+        "def:eligible intellectual property",
+        "p:(c)",
+        "p:(d)",
+        "p:(e)",
+        "def:technological readiness level",
+        "ss:(2)",
+        "def:exceptional innovation",
+        "def:proposed innovation"
+      ]
+    ],
+    [
+      "body",
+      "3",
+      [
+        "ss:(1)",
+        "p:(a)",
+        "p:(b)",
+        "p:(c)",
+        "ss:(2)",
+        "ss:(3)",
+        "ss:(4)"
+      ]
+    ],
+    [
+      "body",
+      "4",
+      []
+    ],
+    [
+      "body",
+      "5",
+      [
+        "ss:(1)",
+        "ss:(2)"
+      ]
+    ],
+    [
+      "body",
+      "6",
+      [
+        "ss:(1)",
+        "ss:(2)",
+        "ss:(3)",
+        "p:(a)",
+        "p:(b)",
+        "p:(c)",
+        "ss:(4)",
+        "ss:(5)",
+        "ss:(6)",
+        "ss:(7)",
+        "ss:(8)"
+      ]
+    ],
+    [
+      "body",
+      "7",
+      [
+        "ss:(1)",
+        "p:(a)",
+        "p:(b)",
+        "ss:(2)"
+      ]
+    ],
+    [
+      "body",
+      "8",
+      [
+        "p:(a)",
+        "p:(b)"
+      ]
+    ],
+    [
+      "body",
+      "9",
+      [
+        "ss:(1)",
+        "ss:(2)"
+      ]
+    ]
+  ],
+  "defs": [
+    "Act",
+    "eligible cascading",
+    "eligible forking",
+    "eligible intellectual property",
+    "technological readiness level",
+    "exceptional innovation",
+    "proposed innovation"
+  ],
+  "internalRefs": [
+    [
+      "body:2",
+      "6"
+    ],
+    [
+      "body:2",
+      "3"
+    ]
+  ],
+  "externalRefs": [
+    [
+      "body:3",
+      "S-10.2"
+    ],
+    [
+      "body:5",
+      "S-10.2"
+    ],
+    [
+      "body:6",
+      "S-10.2"
+    ],
+    [
+      "body:6",
+      "I-13.1"
+    ],
+    [
+      "body:7",
+      "S-10.2"
+    ],
+    [
+      "body:8",
+      "S-10.2"
+    ],
+    [
+      "body:9",
+      "S-10.2"
+    ]
+  ],
+  "defRefs": []
+}

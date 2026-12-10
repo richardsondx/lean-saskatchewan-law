@@ -1,0 +1,65 @@
+{
+  "instrument": "T-20.2 Reg 1",
+  "source": "T20-2r1.pdf",
+  "partial": false,
+  "sections": [
+    [
+      "body",
+      "1",
+      []
+    ],
+    [
+      "body",
+      "2",
+      [
+        "ss:(1)",
+        "def:Act",
+        "ss:(2)",
+        "def:person"
+      ]
+    ],
+    [
+      "body",
+      "3",
+      [
+        "ss:(1)",
+        "ss:(2)"
+      ]
+    ],
+    [
+      "body",
+      "3.1",
+      [
+        "ss:(1)",
+        "ss:(2)",
+        "p:(a)",
+        "p:(b)",
+        "p:(c)",
+        "p:(d)",
+        "p:(e)",
+        "p:(f)"
+      ]
+    ],
+    [
+      "body",
+      "4",
+      []
+    ]
+  ],
+  "defs": [
+    "Act",
+    "person"
+  ],
+  "internalRefs": [],
+  "externalRefs": [
+    [
+      "body:3",
+      "T-20.2"
+    ],
+    [
+      "body:3.1",
+      "T-20.2"
+    ]
+  ],
+  "defRefs": []
+}

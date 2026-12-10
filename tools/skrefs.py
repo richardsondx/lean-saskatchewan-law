@@ -41,11 +41,13 @@ LABEL = r"\d+(?:\.\d+)*(?:-\d+(?:\.\d+)*)?"
 SUBS = r"(?:\s*\((?:\d+(?:\.\d+)*|[a-z](?:\.\d+)?|[ivx]+|[A-Z])\))?"
 HEAD_RE = re.compile(rf"\b{DESIG}\s+({LABEL})({SUBS}(?:{SUBS}){{0,3}})")
 CONT_RE = re.compile(rf"^\s*(?:,|and|or)\s+({LABEL})({SUBS}(?:{SUBS}){{0,3}})")
+BARE_CONT_RE = re.compile(
+    r"^\s*(?:,|and|or)\s+\((?:\d+(?:\.\d+)*|[a-z](?:\.\d+)?|[ivx]+|[A-Z])\)")
 RANGE_RE = re.compile(rf"^\s+to\s+({LABEL})")
 NAME_TAIL = (r"(?:Act|Regulations|Regulation|Rules|Rule|Code|"
              r"Ordinance|Bylaw|Bylaws)")
 ATTR_NAME_RE = re.compile(
-    r"^\s*of\s+(the|that|this|The|That|This)\s+([A-Z][^.;,()]{2,90}?" +
+    r"^\s*of\s+(the|that|this|The|That|This)\s+([A-Z][^.;]{2,90}?" +
     NAME_TAIL + r"(?:,? \d{4})?(?:\s*\(Canada\))?)")
 ATTR_ACT_RE = re.compile(r"^\s*of\s+(the|that)\s+Act\b")
 ATTR_SELF_RE = re.compile(
@@ -54,6 +56,11 @@ ATTR_SELF_RE = re.compile(
 ATTR_SCHED_RE = re.compile(
     r"^\s*of\s+(?:the\s+)?(Schedule\s+[A-Z0-9]+|Appendix\s+[A-Z0-9]+)\b")
 ATTR_REGS_RE = re.compile(r"^\s*of\s+the\s+regulations\b")
+ATTR_THOSE_REGS_RE = re.compile(
+    r"^\s*of\s+(those|that)\s+(regulations|regulation)\b")
+NAME_MENTION_RE = re.compile(
+    r"\b(The|the)\s+([A-Z][^.;]{2,90}?" + NAME_TAIL +
+    r"(?:,? \d{4})?(?:\s*\(Canada\))?)")
 DEF_OF_RE = re.compile(r"definition of\s+“([^”]{1,80})”")
 DEF_AS_RE = re.compile(r"“([^”]{1,80})”\s+as defined\b")
 ACT_DEF_RE = re.compile(r"“Act”\s+means\s+([^.;]+)")
@@ -115,7 +122,7 @@ def extract(record, kind, parent_desig, name_index, own_defs_text):
                 act_target = d
     internal, external, defrefs, table = [], [], [], []
 
-    def attribute(tail, site, last_ext):
+    def attribute(tail, site, last_ext, last_named=None):
         """Decide where a numbered reference points from the
         text right after its list. Returns (class, target or
         None for internal-by-label, new last_ext)."""
@@ -140,6 +147,10 @@ def extract(record, kind, parent_desig, name_index, own_defs_text):
                     return ("external", act_target, act_target)
                 return ("external", "the Act", last_ext)
             return ("internal", None, last_ext)
+        if ATTR_THOSE_REGS_RE.match(tail):
+            if last_named:
+                return ("external", last_named, last_named)
+            return ("skip", None, last_ext)
         if ATTR_REGS_RE.match(tail):
             return ("skip", None, last_ext)
         return ("internal", None, last_ext)
@@ -164,11 +175,23 @@ def extract(record, kind, parent_desig, name_index, own_defs_text):
         last_ext = None
         for seg_lines, in_table in segments:
             text = re.sub(r"\s+", " ", "\n".join(seg_lines))
+            mentions = []
+            for mm in NAME_MENTION_RE.finditer(text):
+                name = f"{mm.group(1)} {mm.group(2)}".strip()
+                mentions.append((mm.start(),
+                                 resolve_named(name, name_index)
+                                 or name))
             pos = 0
             while True:
                 m = HEAD_RE.search(text, pos)
                 if not m:
                     break
+                last_named = None
+                for mpos, mtarget in mentions:
+                    if mpos < m.start():
+                        last_named = mtarget
+                    else:
+                        break
                 labels = [m.group(1)]
                 end = m.end()
                 while True:
@@ -176,6 +199,12 @@ def extract(record, kind, parent_desig, name_index, own_defs_text):
                     if cm:
                         labels.append(cm.group(1))
                         end += cm.end()
+                        continue
+                    bm = BARE_CONT_RE.match(text[end:end + 40])
+                    if bm:
+                        # "and (4)": a bare subdivision of the
+                        # label just cited, no new target
+                        end += bm.end()
                         continue
                     rm = RANGE_RE.match(text[end:end + 30])
                     if rm:
@@ -187,7 +216,8 @@ def extract(record, kind, parent_desig, name_index, own_defs_text):
                         continue
                     break
                 tail = text[end:end + 110]
-                cls, target, last_ext = attribute(tail, site, last_ext)
+                cls, target, last_ext = attribute(tail, site, last_ext,
+                                                  last_named)
                 for lab in labels:
                     if "-" in lab and "." not in lab and not hyphenated \
                             and lab not in all_labels:
@@ -220,5 +250,14 @@ def extract(record, kind, parent_desig, name_index, own_defs_text):
                         else:
                             internal.append((site, lab))
                 pos = end
-    return {"internal": internal, "external": external,
-            "defrefs": defrefs, "table": table}
+    def dedupe(rows):
+        seen, out = set(), []
+        for r in rows:
+            if r not in seen:
+                seen.add(r)
+                out.append(r)
+        return out
+    # references are (site, target) pairs: a section that cites
+    # the same target five times records it once (MODEL.md A11)
+    return {"internal": dedupe(internal), "external": dedupe(external),
+            "defrefs": dedupe(defrefs), "table": dedupe(table)}

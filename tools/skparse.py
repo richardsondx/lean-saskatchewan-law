@@ -51,10 +51,12 @@ SECTION_RE = re.compile(
     r"^(\s{0,10})(\d+(?:\.\d+)*(?:-\d+(?:\.\d+)*)?)\s{1,6}(?=\S)")
 SUBSEC_RE = re.compile(
     r"^(\s{0,10})(\d+(?:\.\d+)*(?:-\d+(?:\.\d+)*)?)\((\d+(?:\.\d+)*)\)\s{1,6}(?=\S)")
-BARE_SUBSEC_RE = re.compile(r"^\s{0,10}\((\d+(?:\.\d+)*)\)\s{1,6}(?=\S)")
-PARA_RE = re.compile(r"^\s{0,16}\(([a-z](?:\.\d+)?)\)\s{1,6}(?=\S)")
-SUBPARA_RE = re.compile(r"^\s{0,20}\(([ivx]+)\)\s{1,6}(?=\S)")
-CLAUSE_RE = re.compile(r"^\s{0,20}\(([A-Z])\)\s{1,6}(?=\S)")
+BARE_SUBSEC_RE = re.compile(r"^\s{0,12}\((\d+(?:\.\d+)*)\)\s{1,6}(?=\S)")
+MARKER_RE = re.compile(r"^(\s*)\(([A-Za-z](?:\.\d+)?|[ivx]+)\)\s{1,6}(?=\S)")
+ROMAN = {"i": 1, "ii": 2, "iii": 3, "iv": 4, "v": 5, "vi": 6,
+         "vii": 7, "viii": 8, "ix": 9, "x": 10, "xi": 11, "xii": 12,
+         "xiii": 13, "xiv": 14, "xv": 15, "xvi": 16, "xvii": 17,
+         "xviii": 18, "xix": 19, "xx": 20}
 PART_RE = re.compile(r"^\s*(PART|Part)\s+([IVX]+|\d+)\s*$")
 DIV_RE = re.compile(r"^\s*(DIVISION|Division)\s+(\d+|[IVX]+)\s*$")
 SCHED_RE = re.compile(r"^\s*(SCHEDULE|Schedule|APPENDIX|Appendix|FORM|Form)\b\s*(\S.*)?$")
@@ -62,7 +64,10 @@ SOURCE_LINE_RE = re.compile(
     r"^\s{16,}\S.*\.\s*$")
 SOURCE_HINT_RE = re.compile(
     r"(\b\d{4},?\s+c\.?\s*\S+|\bSR\s+\d+/\d{4}|\bSS\s+\d{4}|\bRSS\s+\d{4}|, s\.?\s*\d)")
-DEF_RE = re.compile(r"“([^”]{1,80})”\s+(means|includes)\b")
+DEF_RE = re.compile(
+    r"“([^”]{1,80})”[\s,][^.;“”]{0,90}?\b(means|includes)\b")
+DEF_PAIR_RE = re.compile(
+    r"“([^”]{1,80})”\s+and\s+“([^”]{1,80})”\s+mean\b")
 
 def is_source_line(line):
     """Right-aligned amendment source citation after a section."""
@@ -80,9 +85,17 @@ class Section:
 
     def __init__(self, ctx, label):
         self.ctx, self.label = ctx, label
+        # subs are (text-line index, sub) pairs during the parse,
+        # so definition entries interleave with the structural
+        # markers in document order; parse_instrument flattens
+        # them to plain subs at the end
         self.subs = []
         self.text = []
         self.heading = ""
+
+    def add_sub(self, sub_id):
+        if sub_id not in [s for _, s in self.subs]:
+            self.subs.append((len(self.text), sub_id))
 
 def parse_instrument(path, designation):
     """Parse one consolidation PDF. Returns (record, anomalies).
@@ -123,115 +136,160 @@ def parse_instrument(path, designation):
         seen_labels.setdefault((ctx, label), 0)
         seen_labels[(ctx, label)] += 1
 
+    # flatten the body pages, stripping page furniture per page
+    flat = []
     for pg in pages[start:]:
-        lines = pg.split("\n")
-        for li, line in enumerate(lines):
+        plines = pg.split("\n")
+        for li, line in enumerate(plines):
             s = line.strip()
             if not s:
                 continue
-            # running header / footer: a lone page number, or the
-            # header line carrying the chapter short form in the
-            # first or last two lines of the page
-            if re.fullmatch(r"\d+", s):
+            if re.fullmatch(r"\d+", s) and \
+                    (li <= 2 or li >= len(plines) - 3):
                 continue
             if li <= 2 and designation.split()[0] in s and len(s) < 90 \
                     and not SECTION_RE.match(line):
                 continue
-            if is_source_line(line):
-                source_lines += 1
+            flat.append(line)
+    para_indent = None
+    sp_state = None  # (indent, last roman value) of an open sp run
+
+    def opens_section(idx):
+        """True when the next content line opens a section."""
+        j = idx + 1
+        while j < len(flat) and not flat[j].strip():
+            j += 1
+        if j >= len(flat):
+            return False
+        return bool(SUBSEC_RE.match(flat[j]) or
+                    (SECTION_RE.match(flat[j]) and
+                     not BARE_SUBSEC_RE.match(flat[j])))
+
+    for li, line in enumerate(flat):
+        s = line.strip()
+        indent = len(line) - len(line.lstrip())
+        if is_source_line(line) and not s.startswith("("):
+            source_lines += 1
+            continue
+        m = SCHED_RE.match(line)
+        if m and (m.group(2) is None or len(m.group(2)) < 40) \
+                and not SECTION_RE.match(line):
+            sched_count += 1
+            ctx = f"sch{sched_count}"
+            sched_names.append((ctx, s))
+            pending_heading = ""
+            cur = None
+            para_indent, sp_state = None, None
+            continue
+        if PART_RE.match(line) or DIV_RE.match(line):
+            pending_heading = ""
+            want_part_title = True
+            continue
+        if want_part_title:
+            want_part_title = False
+            if len(s) < 70 and not SECTION_RE.match(line) \
+                    and not SUBSEC_RE.match(line):
                 continue
-            m = SCHED_RE.match(line)
-            if m and (m.group(2) is None or len(m.group(2)) < 40) \
-                    and not SECTION_RE.match(line):
-                sched_count += 1
-                ctx = f"sch{sched_count}"
-                sched_names.append((ctx, s))
-                pending_heading = ""
-                cur = None
-                continue
-            if PART_RE.match(line) or DIV_RE.match(line):
-                pending_heading = ""
-                want_part_title = True
-                continue
-            if want_part_title:
-                want_part_title = False
-                if len(s) < 70 and not SECTION_RE.match(line) \
-                        and not SUBSEC_RE.match(line):
-                    continue
-            if len(line) - len(line.lstrip()) <= 1 and cur is not None \
-                    and not s.startswith("(") \
-                    and not SECTION_RE.match(line) \
-                    and not BARE_SUBSEC_RE.match(line):
-                # a margin-flush line inside the body is a marginal
-                # heading for the next section, not text of the
-                # section above it
-                pending_heading = s
-                continue
-            m = SUBSEC_RE.match(line)
-            if m:
-                label, sub = m.group(2), m.group(3)
-                if cur is None or cur.label != label:
-                    new_section(label)
-                sub_id = f"ss:({sub})"
-                if sub_id not in cur.subs:
-                    cur.subs.append(sub_id)
-                cur.text.append(s)
-                continue
-            m = SECTION_RE.match(line)
-            if m and not BARE_SUBSEC_RE.match(line):
-                label = m.group(2)
+        if indent <= 1 and cur is not None and not s.startswith("(") \
+                and not SECTION_RE.match(line) \
+                and not BARE_SUBSEC_RE.match(line) \
+                and opens_section(li):
+            # a margin-flush line right before a section start is
+            # that section's marginal heading, not text of the
+            # section above it; flush text lines that do not
+            # precede a section are wrapped text and stay
+            pending_heading = s
+            continue
+        m = SUBSEC_RE.match(line)
+        if m:
+            label, sub = m.group(2), m.group(3)
+            if cur is None or cur.label != label or ctx != cur.ctx:
                 new_section(label)
-                cur.text.append(s)
-                pending_heading = ""
-                continue
-            m = BARE_SUBSEC_RE.match(line)
-            if m and cur is not None:
-                sub_id = f"ss:({m.group(1)})"
-                if sub_id not in cur.subs:
-                    cur.subs.append(sub_id)
-                cur.text.append(s)
-                continue
-            m = PARA_RE.match(line)
-            if m and cur is not None:
-                sub_id = f"p:({m.group(1)})"
-                if sub_id not in cur.subs:
-                    cur.subs.append(sub_id)
-                cur.text.append(s)
-                continue
-            m = SUBPARA_RE.match(line)
-            if m and cur is not None:
-                sub_id = f"sp:({m.group(1)})"
-                if sub_id not in cur.subs:
-                    cur.subs.append(sub_id)
-                cur.text.append(s)
-                continue
-            m = CLAUSE_RE.match(line)
-            if m and cur is not None:
-                sub_id = f"cl:({m.group(1)})"
-                if sub_id not in cur.subs:
-                    cur.subs.append(sub_id)
-                cur.text.append(s)
-                continue
-            # any other text line: belongs to the open section, or
-            # is a marginal heading when the next content line
-            # opens a section (decided by position: headings are
-            # short, end without sentence punctuation, and are
-            # not continuations of a wrapped sentence)
-            if cur is not None:
-                cur.text.append(s)
+            cur.add_sub(f"ss:({sub})")
+            cur.text.append(s)
+            para_indent, sp_state = None, None
+            continue
+        m = SECTION_RE.match(line)
+        if m and not BARE_SUBSEC_RE.match(line):
+            label = m.group(2)
+            new_section(label)
+            cur.text.append(s)
+            pending_heading = ""
+            para_indent, sp_state = None, None
+            continue
+        m = BARE_SUBSEC_RE.match(line)
+        if m and cur is not None:
+            cur.add_sub(f"ss:({m.group(1)})")
+            cur.text.append(s)
+            para_indent, sp_state = None, None
+            continue
+        m = MARKER_RE.match(line)
+        if m and cur is not None:
+            mark = m.group(2)
+            if mark.isupper() and len(mark) == 1:
+                cur.add_sub(f"cl:({mark})")
+            elif mark in ROMAN and len(mark) > 1:
+                cur.add_sub(f"sp:({mark})")
+                sp_state = (indent, ROMAN[mark])
+            elif mark in ROMAN and len(mark) == 1:
+                # a single roman letter is a subparagraph when it
+                # sits deeper than the open paragraph, or continues
+                # an open subparagraph run; else it is a paragraph
+                if para_indent is not None and indent > para_indent:
+                    cur.add_sub(f"sp:({mark})")
+                    sp_state = (indent, ROMAN[mark])
+                elif sp_state is not None and \
+                        ROMAN[mark] == sp_state[1] + 1 and \
+                        indent >= sp_state[0]:
+                    cur.add_sub(f"sp:({mark})")
+                    sp_state = (indent, ROMAN[mark])
+                else:
+                    cur.add_sub(f"p:({mark})")
+                    para_indent, sp_state = indent, None
             else:
-                pending_heading = s
-    # defined terms and def subs
+                cur.add_sub(f"p:({mark})")
+                para_indent, sp_state = indent, None
+            cur.text.append(s)
+            continue
+        if cur is not None:
+            cur.text.append(s)
+        else:
+            pending_heading = s
+    # defined terms and def subs, interleaved in document order:
+    # a def entry sits at the text line where the term is defined
     defs = []
     for sec in sections:
-        text = "\n".join(sec.text)
-        for term in DEF_RE.findall(text):
-            t = term[0].strip()
+        joined = "\n".join(sec.text)
+        found = []
+        for m in DEF_RE.finditer(joined):
+            found.append((m.start(), m.group(1)))
+        for m in DEF_PAIR_RE.finditer(joined):
+            found += [(m.start(), m.group(1)),
+                      (m.start(), m.group(2))]
+        found.sort(key=lambda p: p[0])
+        for start, t0 in found:
+            # a definition's quoted term opens a clause: at a
+            # line start, after a bracketed marker, or after a
+            # colon or semicolon; a quote mid-sentence is a
+            # quoted phrase, not a definition
+            line_start = joined.rfind("\n", 0, start) + 1
+            prefix = joined[line_start:start].strip()
+            if prefix and not re.fullmatch(r"\([^)]*\)", prefix) \
+                    and not prefix.endswith((":", ";")) \
+                    and not (prefix.endswith(",")
+                             and len(t0.split()) <= 5):
+                # nor is it the short term after an introductory
+                # clause ("In these regulations, “Act” means")
+                continue
+            li = joined.count("\n", 0, start)
+            t = t0.strip()
             if t not in defs:
                 defs.append(t)
             sid = f"def:{t}"
-            if sid not in sec.subs:
-                sec.subs.append(sid)
+            if sid not in [s for _, s in sec.subs]:
+                sec.subs.append((li, sid))
+        sec.subs = [s for _, s in sorted(sec.subs,
+                                         key=lambda p: p[0])]
     dups = [f"{c}:{l}" for (c, l), n in seen_labels.items() if n > 1]
     record = {
         "chapter": designation,
