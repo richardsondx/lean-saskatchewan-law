@@ -388,3 +388,11 @@ independent verifier and a judge in fresh context:
   0 FAIL, verifier PASS WITH FINDINGS, judge COMPLETE
   WITH NOTES. Run closed, subject to the CI confirmation
   recorded after the final push.
+- Dec 11, 2026: CI confirmation: Actions run 48759140265
+  on HEAD 81a238c completed with conclusion success,
+  including the two smoke shards.
+  Both judge conditions are met. One closing-comment
+  attempt on claim #71 returned HTTP 403 (the stored
+  token has no Issues write permission for comments; the
+  known token gap), so the claim's closing record stands
+  in this file and in results/status.json instead.
