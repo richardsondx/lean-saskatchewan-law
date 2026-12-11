@@ -3901,5 +3901,19 @@
    "size": 234920,
    "reason": "French-language version; out of scope (English only)"
   }
+ ],
+ "duplicateRowsDropped": [
+  {
+   "designation": "E-0.1 Reg 18",
+   "keptTitle": "School Division Tax Loss Compensation Fund Administration Regulations",
+   "droppedTitle": "School Division Tax Loss Compensation Fund Administration Regulations",
+   "blob": "968/E0-1r18.pdf"
+  },
+  {
+   "designation": "E-13.1 Reg 9",
+   "keptTitle": "Ministry of Energy and Resources Regulations",
+   "droppedTitle": "Ministry of Government Relations Regulations, 2019",
+   "blob": "105647/E13-1r9.pdf"
+  }
  ]
 }

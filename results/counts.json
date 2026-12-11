@@ -1,13 +1,13 @@
 {
   "instruments": {
-    "total": 1125,
+    "total": 1123,
     "acts": 481,
-    "regulations": 644
+    "regulations": 642
   },
-  "sections": 47032,
-  "subdivisions": 230815,
-  "internalRefs": 25708,
-  "externalRefs": 5807,
+  "sections": 47015,
+  "subdivisions": 230783,
+  "internalRefs": 25703,
+  "externalRefs": 5805,
   "defRefs": 243,
   "tableRefs": {
     "internal": 30,

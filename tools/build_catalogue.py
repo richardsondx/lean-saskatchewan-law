@@ -372,12 +372,43 @@ def main():
                              " (the Table lists no consolidation date; "
                              "may be unproclaimed or spent)")})
 
+    # One blob is one consolidation. If two rows carry the
+    # same blob, the catalogue matched one PDF twice (a
+    # renamed regulation listed in the Table under both its
+    # old and its new title is the known case: E-13.1 Reg 9).
+    # Keep the row whose title matches the document's own
+    # metadata title, and record every dropped row.
+    def _score(idx):
+        r = instruments[idx]
+        meta = _skrefs.norm_name(r["aliases"][0]) if r["aliases"] else ""
+        t = _skrefs.norm_name(r["title"])
+        return 0 if meta and (t == meta or meta.startswith(t)) else 1
+    by_blob = {}
+    for i, r in enumerate(instruments):
+        by_blob.setdefault(r["blob"], []).append(i)
+    winners = set()
+    dropped_rows = []
+    for blob, idxs in by_blob.items():
+        win = sorted(idxs, key=_score)[0]
+        winners.add(win)
+        for i in idxs:
+            if i != win:
+                dropped_rows.append({
+                    "designation": instruments[i]["designation"],
+                    "keptTitle": instruments[win]["title"],
+                    "droppedTitle": instruments[i]["title"],
+                    "blob": blob})
+    if dropped_rows:
+        instruments = [r for i, r in enumerate(instruments)
+                       if i in winners]
+
     with open(os.path.join(SRC, "catalogue.json"), "w") as f:
         json.dump({"instruments": instruments}, f, indent=1)
     check = {"missingFromStore": missing,
              "servedNotInTables": not_in_tables,
              "titleBridged": bridged,
              "duplicatesResolved": duplicates,
+             "duplicateRowsDropped": dropped_rows,
              "coverMismatches": mismatches,
              "rejectedCandidates": rejected}
     with open(os.path.join(ROOT, "results", "catalogue-check.json"),

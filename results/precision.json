@@ -1,6 +1,6 @@
 {
  "seed": 20270361,
- "pool": 31758,
+ "pool": 31751,
  "sample": 200,
  "right": 197,
  "precision": 0.985,
@@ -23,5 +23,6 @@
    "target": "7",
    "class": "citation to a repealed predecessor (subsection 7(3) of the former Act) recorded against the citing Act's own numbering"
   }
- ]
+ ],
+ "poolNote": "Pool as regenerated after the catalogue dedupe fix (verifier finding 1): 25,703 internal + 5,805 external + 243 definition references. The sample itself is unchanged: no sampled row came from either dropped duplicate record, and every sampled pair is identical in the regenerated data."
 }

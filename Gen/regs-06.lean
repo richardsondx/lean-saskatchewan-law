@@ -6,23 +6,23 @@ set_option maxHeartbeats 0
 
 namespace SkLaw
 
-def instr_803 : Instr where
+def instr_801 : Instr where
   chapter := "S-15.1 Reg 14"
   title := "Radiation Health and Safety Regulations, 2024"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["ss:(1)", "def:1-year dosimetry period", "def:5-year dosimetry period", "def:absorbed dose", "def:Act", "def:balance of pregnancy", "def:chief occupational medical officer", "def:commercial tanning salon", "def:committed dose", "p:(a)", "p:(b)", "def:dental X-ray equipment", "def:effective dose", "def:electromagnetic radiation", "def:equivalent dose", "def:Figure", "def:laser", "def:laser device", "def:laser light show", "def:medical ultrasound equipment", "def:medical X-ray equipment", "def:National Dose Registry", "def:patient", "def:Radiation Safety Unit", "def:radio frequency radiation", "def:radon progeny", "def:Table", "def:ultrasound", "def:ultraviolet radiation", "def:veterinary X-ray equipment", "def:working level", "def:working level month", "ss:(2)"] }, { ctx := "body", label := "3", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)", "p:(d)", "ss:(3)"] }, { ctx := "body", label := "4", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "p:(a)", "def:ALI", "p:(b)", "def:E", "sp:(i)", "sp:(ii)", "p:(c)", "def:I", "p:(d)", "def:Rn", "p:(e)", "def:RnP", "p:(f)", "def:∑ I/ALI", "ss:(2)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "6", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "7", subs := [] }, { ctx := "body", label := "8", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)"] }, { ctx := "body", label := "9", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)", "p:(c)"] }, { ctx := "body", label := "10", subs := [] }, { ctx := "body", label := "11", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "12", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)"] }, { ctx := "body", label := "13", subs := ["ss:(1)", "def:qualified", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)"] }, { ctx := "body", label := "14", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "15", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)"] }, { ctx := "body", label := "16", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "p:(c)", "sp:(i)", "sp:(ii)", "ss:(3)", "p:(d)", "ss:(4)"] }, { ctx := "body", label := "17", subs := [] }, { ctx := "body", label := "18", subs := ["p:(a)", "p:(b)", "p:(c)", "sp:(i)", "sp:(ii)"] }, { ctx := "body", label := "19", subs := ["ss:(1)", "p:(a)", "p:(b)", "sp:(i)", "sp:(ii)", "sp:(iii)", "ss:(2)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "20", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "p:(a)", "p:(b)"] }, { ctx := "body", label := "21", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)"] }, { ctx := "body", label := "22", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "23", subs := [] }, { ctx := "body", label := "24", subs := [] }, { ctx := "body", label := "25", subs := [] }, { ctx := "body", label := "26", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "27", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "sp:(i)", "sp:(ii)"] }, { ctx := "body", label := "28", subs := ["p:(a)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "sp:(v)", "sp:(vi)", "sp:(vii)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "29", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)", "p:(c)", "sp:(i)", "sp:(ii)", "cl:(A)", "cl:(B)", "p:(d)", "p:(e)", "p:(f)", "ss:(4)"] }, { ctx := "body", label := "30", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "sp:(i)", "sp:(ii)"] }, { ctx := "body", label := "31", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "p:(h)", "sp:(i)", "sp:(ii)"] }, { ctx := "body", label := "32", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "p:(c)", "sp:(i)", "sp:(ii)", "ss:(3)"] }, { ctx := "body", label := "33", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "34", subs := ["ss:(1)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "35", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "p:(c)", "p:(d)", "p:(e)", "sp:(i)", "sp:(ii)"] }, { ctx := "body", label := "36", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "37", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)", "p:(d)", "p:(e)"] }, { ctx := "body", label := "38", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)"] }, { ctx := "body", label := "39", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "40", subs := [] }, { ctx := "body", label := "41", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "42", subs := [] }, { ctx := "body", label := "43", subs := [] }, { ctx := "sch1", label := "1", subs := [] }, { ctx := "sch1", label := "2", subs := [] }, { ctx := "sch1", label := "3", subs := [] }, { ctx := "sch1", label := "4", subs := [] }, { ctx := "sch1", label := "5", subs := [] }, { ctx := "sch1", label := "6", subs := [] }, { ctx := "sch1", label := "7", subs := [] }, { ctx := "sch1", label := "8", subs := [] }, { ctx := "sch1", label := "9", subs := [] }, { ctx := "sch1", label := "10", subs := [] }, { ctx := "sch1", label := "11", subs := [] }, { ctx := "sch1", label := "12", subs := [] }, { ctx := "sch1", label := "13", subs := [] }, { ctx := "sch1", label := "14", subs := [] }, { ctx := "sch1", label := "15", subs := [] }, { ctx := "sch1", label := "16", subs := [] }, { ctx := "sch2", label := "1", subs := [] }, { ctx := "sch2", label := "2", subs := [] }, { ctx := "sch2", label := "3", subs := [] }, { ctx := "sch3", label := "1", subs := ["sp:(ii)", "p:(b)"] }, { ctx := "sch3", label := "2", subs := ["p:(a)", "p:(b)"] }, { ctx := "sch3", label := "3", subs := ["p:(b)"] }]
   defs := ["1-year dosimetry period", "5-year dosimetry period", "absorbed dose", "Act", "balance of pregnancy", "chief occupational medical officer", "commercial tanning salon", "committed dose", "dental X-ray equipment", "effective dose", "electromagnetic radiation", "equivalent dose", "Figure", "laser", "laser device", "laser light show", "medical ultrasound equipment", "medical X-ray equipment", "National Dose Registry", "patient", "Radiation Safety Unit", "radio frequency radiation", "radon progeny", "Table", "ultrasound", "ultraviolet radiation", "veterinary X-ray equipment", "working level", "working level month", "ALI", "E", "I", "Rn", "RnP", "∑ I/ALI", "qualified"]
   internalRefs := [("body:3", "4", 3), ("body:15", "14", 13), ("body:18", "19", 18), ("body:21", "20", 19), ("body:22", "20", 19), ("body:22", "21", 20), ("sch3:3", "body:19", 18)]
-  externalRefs := [("body:2", "S-15.1", 289), ("body:2", "S-15.1 Reg 10", 1062), ("body:9", "S-15.1", 289), ("body:12", "S-15.1", 289), ("body:15", "S-15.1", 289), ("body:33", "the Guidelines for the Safe Use of Ultrasound", 1125), ("body:41", "S-15.1", 289)]
+  externalRefs := [("body:2", "S-15.1", 289), ("body:2", "S-15.1 Reg 10", 1060), ("body:9", "S-15.1", 289), ("body:12", "S-15.1", 289), ("body:15", "S-15.1", 289), ("body:33", "the Guidelines for the Safe Use of Ultrasound", 1123), ("body:41", "S-15.1", 289)]
   defRefs := [("body:2", "approved", 36)]
 
-theorem instr_803_internalFaults :
-    internalFaults instr_803 = [] := by decide
-theorem instr_803_externalFaults :
-    externalFaults index instr_803 = [("body:33", "the Guidelines for the Safe Use of Ultrasound")] := by decide
-theorem instr_803_defRefFaults :
-    defRefFaults instr_803 = [("body:2", "approved")] := by decide
+theorem instr_801_internalFaults :
+    internalFaults instr_801 = [] := by decide
+theorem instr_801_externalFaults :
+    externalFaults index instr_801 = [("body:33", "the Guidelines for the Safe Use of Ultrasound")] := by decide
+theorem instr_801_defRefFaults :
+    defRefFaults instr_801 = [("body:2", "approved")] := by decide
 
-def instr_804 : Instr where
+def instr_802 : Instr where
   chapter := "S-15.1 Reg 1"
   title := "Saskatchewan Employment (Labour Relations Board) Regulations - Repealed Saskatchewan Employment (Labour Relations Board) Regulations, 2021"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["p:(a)", "def:Act", "p:(b)", "def:executive officer", "p:(c)", "def:Form", "p:(d)", "def:registrar"] }, { ctx := "body", label := "3", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "4", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "ss:(2)"] }, { ctx := "body", label := "6", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "7", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "8", subs := [] }, { ctx := "body", label := "9", subs := [] }, { ctx := "body", label := "10", subs := [] }, { ctx := "body", label := "11", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "12", subs := [] }, { ctx := "body", label := "13", subs := [] }, { ctx := "body", label := "14", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "ss:(2)"] }, { ctx := "body", label := "15", subs := ["ss:(1)", "p:(a)", "p:(b)", "sp:(i)", "sp:(ii)", "sp:(iii)", "p:(c)", "p:(d)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)"] }, { ctx := "body", label := "16", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "17", subs := [] }, { ctx := "body", label := "18", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "19", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "20", subs := ["ss:(1)", "p:(a)", "def:application to intervene", "p:(b)", "def:original application", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "p:(c)"] }, { ctx := "body", label := "21", subs := ["ss:(1)", "def:certification application", "ss:(2)", "p:(a)", "p:(b)", "p:(c)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)"] }, { ctx := "body", label := "22", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)", "p:(c)", "ss:(4)"] }, { ctx := "body", label := "23", subs := ["ss:(1)", "def:agent", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)", "ss:(4)", "ss:(5)", "p:(c)", "p:(d)", "p:(e)", "sp:(i)", "sp:(ii)", "p:(f)", "p:(g)", "p:(h)", "p:(j)", "p:(k)", "ss:(6)", "ss:(7)", "sp:(iii)", "sp:(iv)", "ss:(8)", "ss:(9)", "ss:(10)", "ss:(11)"] }, { ctx := "body", label := "24", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)"] }, { ctx := "body", label := "25", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "26", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "27", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "28", subs := [] }, { ctx := "body", label := "29", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "30", subs := [] }, { ctx := "body", label := "31", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)"] }, { ctx := "body", label := "32", subs := ["ss:(1)", "p:(a)", "def:application to summarily dismiss", "p:(b)", "def:original application", "p:(c)", "def:party", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)", "p:(d)", "p:(e)"] }, { ctx := "body", label := "33", subs := ["ss:(1)", "def:application for reconsideration", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)", "ss:(4)", "p:(c)", "p:(d)", "ss:(5)"] }, { ctx := "body", label := "34", subs := ["ss:(1)", "ss:(2)"] }]
@@ -31,14 +31,14 @@ def instr_804 : Instr where
   externalRefs := [("body:2", "S-15.1", 289), ("body:4", "S-15.1", 289), ("body:5", "S-15.1", 289), ("body:6", "S-15.1", 289), ("body:7", "S-15.1", 289), ("body:8", "S-15.1", 289), ("body:9", "S-15.1", 289), ("body:10", "S-15.1", 289), ("body:11", "S-15.1", 289), ("body:12", "S-15.1", 289), ("body:13", "S-15.1", 289), ("body:14", "S-15.1", 289), ("body:15", "S-15.1", 289), ("body:16", "S-15.1", 289), ("body:17", "S-15.1", 289), ("body:18", "S-15.1", 289), ("body:34", "S-15.1", 289)]
   defRefs := []
 
-theorem instr_804_internalFaults :
-    internalFaults instr_804 = [] := by decide
-theorem instr_804_externalFaults :
-    externalFaults index instr_804 = [] := by decide
-theorem instr_804_defRefFaults :
-    defRefFaults instr_804 = [] := by decide
+theorem instr_802_internalFaults :
+    internalFaults instr_802 = [] := by decide
+theorem instr_802_externalFaults :
+    externalFaults index instr_802 = [] := by decide
+theorem instr_802_defRefFaults :
+    defRefFaults instr_802 = [] := by decide
 
-def instr_805 : Instr where
+def instr_803 : Instr where
   chapter := "S-17.1 Reg 2"
   title := "Farm Land Lease-back Regulations"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["p:(a)", "def:accredited rural appraiser", "p:(b)", "def:Act", "p:(c)", "def:animal unit month", "p:(d)", "def:appraisal", "p:(e)", "def:board", "p:(f)", "def:cultivated land", "sp:(i)", "sp:(ii)", "p:(g)", "def:eligible lender", "p:(h)", "def:form", "p:(i)", "def:grazing land", "p:(j)", "def:liquid assets", "sp:(iii)", "p:(k)", "def:water tax"] }, { ctx := "body", label := "3", subs := ["p:(a)", "p:(b)", "sp:(i)", "sp:(ii)", "sp:(iii)"] }, { ctx := "body", label := "4", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)"] }, { ctx := "body", label := "6", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "ss:(2)", "sp:(i)", "sp:(ii)", "cl:(A)", "cl:(B)"] }, { ctx := "body", label := "7", subs := [] }, { ctx := "body", label := "8", subs := [] }, { ctx := "body", label := "9", subs := ["ss:(1)", "def:property", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)", "ss:(8)", "ss:(9)", "ss:(10)", "p:(c)", "ss:(11)"] }, { ctx := "body", label := "10", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "11", subs := [] }, { ctx := "body", label := "12", subs := [] }, { ctx := "body", label := "13", subs := [] }, { ctx := "body", label := "14", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "15", subs := [] }, { ctx := "body", label := "16", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "17", subs := ["ss:(1)", "def:year", "ss:(2)", "p:(a)", "sp:(i)", "sp:(ii)", "sp:(iii)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "ss:(3)", "ss:(4)", "ss:(4.1)", "ss:(5)"] }, { ctx := "body", label := "18", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "19", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "20", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)"] }]
@@ -47,14 +47,14 @@ def instr_805 : Instr where
   externalRefs := [("body:2", "S-17.1", 290), ("body:3", "S-17.1", 290), ("body:4", "S-17.1", 290), ("body:5", "S-17.1", 290), ("body:6", "S-17.1", 290), ("body:17", "S-17.1", 290), ("body:19", "S-17.1", 290), ("body:20", "S-17.1", 290)]
   defRefs := []
 
-theorem instr_805_internalFaults :
-    internalFaults instr_805 = [("body:17", "27.1"), ("body:17", "27.9")] := by decide
-theorem instr_805_externalFaults :
-    externalFaults index instr_805 = [] := by decide
-theorem instr_805_defRefFaults :
-    defRefFaults instr_805 = [] := by decide
+theorem instr_803_internalFaults :
+    internalFaults instr_803 = [("body:17", "27.1"), ("body:17", "27.9")] := by decide
+theorem instr_803_externalFaults :
+    externalFaults index instr_803 = [] := by decide
+theorem instr_803_defRefFaults :
+    defRefFaults instr_803 = [] := by decide
 
-def instr_806 : Instr where
+def instr_804 : Instr where
   chapter := "S-17.1 Reg 1"
   title := "Saskatchewan Farm Security Regulations"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["ss:(1)", "p:(a)", "def:Act", "p:(b)", "def:Form", "p:(b.1)", "def:judgment", "p:(c)", "def:land holding", "p:(d)", "def:resident person", "sp:(i)", "sp:(ii)", "ss:(1.1)", "ss:(2)", "def:agreement to purchase", "ss:(3)", "def:any five years", "ss:(4)", "ss:(5)", "def:beneficiaries of the trust", "sp:(iii)", "sp:(iv)", "sp:(v)"] }, { ctx := "body", label := "2.1", subs := ["ss:(1)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "3", subs := ["ss:(1)", "ss:(1.1)", "def:share", "ss:(2)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "4", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "6", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "sp:(i)", "sp:(ii)", "sp:(iii)", "p:(d)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "7", subs := ["ss:(1)", "p:(a)", "sp:(i)", "sp:(ii)", "sp:(iii)", "cl:(A)", "cl:(B)", "sp:(iv)", "sp:(v)", "cl:(C)", "cl:(D)", "cl:(E)", "cl:(F)", "cl:(G)", "cl:(H)", "cl:(I)", "cl:(J)", "sp:(vi)", "p:(b)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "7.01", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)"] }, { ctx := "body", label := "7.1", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "8", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "p:(h)"] }, { ctx := "body", label := "8.1", subs := [] }, { ctx := "sch2", label := "1", subs := [] }, { ctx := "sch2", label := "2", subs := [] }, { ctx := "sch2", label := "3", subs := [] }, { ctx := "sch2", label := "4", subs := [] }, { ctx := "sch3", label := "1", subs := [] }, { ctx := "sch3", label := "2", subs := [] }, { ctx := "sch3", label := "3", subs := [] }, { ctx := "sch3", label := "4", subs := [] }, { ctx := "sch4", label := "1", subs := [] }, { ctx := "sch4", label := "2", subs := [] }, { ctx := "sch4", label := "3", subs := [] }, { ctx := "sch4", label := "5", subs := [] }, { ctx := "sch6", label := "1", subs := [] }, { ctx := "sch6", label := "2", subs := [] }, { ctx := "sch6", label := "3", subs := [] }, { ctx := "sch6", label := "4", subs := [] }, { ctx := "sch6", label := "5", subs := [] }, { ctx := "sch6", label := "6", subs := [] }, { ctx := "sch6", label := "7", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)"] }, { ctx := "sch6", label := "8", subs := [] }, { ctx := "sch9", label := "1", subs := [] }, { ctx := "sch9", label := "2", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "sch9", label := "3", subs := [] }, { ctx := "sch9", label := "4", subs := ["p:(a)", "p:(b)"] }, { ctx := "sch9", label := "5", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "sch9", label := "6", subs := [] }, { ctx := "sch9", label := "7", subs := ["p:(a)", "p:(b)"] }, { ctx := "sch9", label := "8", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "sch9", label := "9", subs := ["p:(a)", "p:(b)"] }, { ctx := "sch9", label := "10", subs := [] }, { ctx := "sch9", label := "11", subs := ["p:(a)", "p:(b)"] }, { ctx := "sch9", label := "12", subs := ["p:(a)", "p:(b)"] }, { ctx := "sch9", label := "13", subs := ["p:(a)", "p:(b)"] }, { ctx := "sch9", label := "14", subs := [] }, { ctx := "sch9", label := "15", subs := [] }]
@@ -63,68 +63,100 @@ def instr_806 : Instr where
   externalRefs := [("body:2", "S-17.1", 290), ("body:2.1", "S-17.1", 290), ("body:3", "S-17.1", 290), ("body:4", "S-17.1", 290), ("body:7", "S-17.1", 290), ("body:7.01", "S-17.1", 290), ("body:8", "S-17.1", 290), ("body:8.1", "S-17.1", 290), ("sch9:2", "S-17.1", 290), ("sch9:5", "S-17.1", 290), ("sch9:8", "S-17.1", 290), ("sch9:9", "S-17.1", 290), ("sch9:11", "S-17.1", 290), ("sch9:12", "S-17.1", 290), ("sch9:13", "S-17.1", 290)]
   defRefs := []
 
-theorem instr_806_internalFaults :
-    internalFaults instr_806 = [("body:7.1", "42.1"), ("body:8", "68")] := by decide
-theorem instr_806_externalFaults :
-    externalFaults index instr_806 = [] := by decide
-theorem instr_806_defRefFaults :
-    defRefFaults instr_806 = [] := by decide
+theorem instr_804_internalFaults :
+    internalFaults instr_804 = [("body:7.1", "42.1"), ("body:8", "68")] := by decide
+theorem instr_804_externalFaults :
+    externalFaults index instr_804 = [] := by decide
+theorem instr_804_defRefFaults :
+    defRefFaults instr_804 = [] := by decide
 
-def instr_807 : Instr where
+def instr_805 : Instr where
   chapter := "S-17.2 Reg 2"
   title := "Saskatchewan Financial Services Commission Designation"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["p:(a)", "def:Act", "p:(b)", "def:payday lender"] }, { ctx := "body", label := "3", subs := [] }, { ctx := "body", label := "4", subs := [] }, { ctx := "body", label := "5", subs := ["ss:(1)", "ss:(2)"] }]
   defs := ["Act", "payday lender"]
   internalRefs := []
-  externalRefs := [("body:3", "S-17.2", 1125), ("body:4", "S-17.2", 1125), ("body:5", "P-4.3", 222)]
+  externalRefs := [("body:3", "S-17.2", 1123), ("body:4", "S-17.2", 1123), ("body:5", "P-4.3", 222)]
   defRefs := []
 
-theorem instr_807_internalFaults :
-    internalFaults instr_807 = [] := by decide
-theorem instr_807_externalFaults :
-    externalFaults index instr_807 = [("body:3", "S-17.2"), ("body:4", "S-17.2")] := by decide
-theorem instr_807_defRefFaults :
-    defRefFaults instr_807 = [] := by decide
+theorem instr_805_internalFaults :
+    internalFaults instr_805 = [] := by decide
+theorem instr_805_externalFaults :
+    externalFaults index instr_805 = [("body:3", "S-17.2"), ("body:4", "S-17.2")] := by decide
+theorem instr_805_defRefFaults :
+    defRefFaults instr_805 = [] := by decide
 
-def instr_808 : Instr where
+def instr_806 : Instr where
   chapter := "S-17.2 Reg 3"
   title := "Regulations Saskatchewan Financial Services Commission Fund Regulations"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["def:Act"] }, { ctx := "body", label := "3", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "4", subs := [] }]
   defs := ["Act"]
   internalRefs := []
-  externalRefs := [("body:3", "S-17.2", 1125)]
+  externalRefs := [("body:3", "S-17.2", 1123)]
   defRefs := []
 
-theorem instr_808_internalFaults :
-    internalFaults instr_808 = [] := by decide
-theorem instr_808_externalFaults :
-    externalFaults index instr_808 = [("body:3", "S-17.2")] := by decide
-theorem instr_808_defRefFaults :
-    defRefFaults instr_808 = [] := by decide
+theorem instr_806_internalFaults :
+    internalFaults instr_806 = [] := by decide
+theorem instr_806_externalFaults :
+    externalFaults index instr_806 = [("body:3", "S-17.2")] := by decide
+theorem instr_806_defRefFaults :
+    defRefFaults instr_806 = [] := by decide
 
-def instr_809 : Instr where
+def instr_807 : Instr where
   chapter := "S-18.2 Reg 1"
   title := "Saskatchewan Gaming Corporation (Appointment of Members) Regulations"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["def:Act"] }, { ctx := "body", label := "3", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)"] }]
   defs := ["Act"]
   internalRefs := []
-  externalRefs := [("body:3", "S-18.2", 1125)]
+  externalRefs := [("body:3", "S-18.2", 1123)]
   defRefs := []
 
-theorem instr_809_internalFaults :
-    internalFaults instr_809 = [] := by decide
-theorem instr_809_externalFaults :
-    externalFaults index instr_809 = [("body:3", "S-18.2")] := by decide
-theorem instr_809_defRefFaults :
-    defRefFaults instr_809 = [] := by decide
+theorem instr_807_internalFaults :
+    internalFaults instr_807 = [] := by decide
+theorem instr_807_externalFaults :
+    externalFaults index instr_807 = [("body:3", "S-18.2")] := by decide
+theorem instr_807_defRefFaults :
+    defRefFaults instr_807 = [] := by decide
 
-def instr_810 : Instr where
+def instr_808 : Instr where
   chapter := "S-24 Reg 8"
   title := "Saskatchewan Housing Corporation Regulations"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["p:(a)", "def:Act", "p:(b)", "def:applicant", "p:(c)", "def:assistance"] }, { ctx := "body", label := "3", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)"] }, { ctx := "body", label := "4", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)"] }, { ctx := "body", label := "5", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "6", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "7", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "8", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "9", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "10", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "11", subs := ["ss:(1)", "def:overpayment", "p:(a)", "p:(b)", "ss:(2)", "p:(c)"] }, { ctx := "body", label := "12", subs := ["p:(a)", "p:(b)", "p:(c)", "sp:(i)", "sp:(ii)", "sp:(iii)"] }, { ctx := "body", label := "13", subs := [] }, { ctx := "body", label := "14", subs := [] }, { ctx := "body", label := "15", subs := [] }, { ctx := "body", label := "16", subs := [] }, { ctx := "body", label := "17", subs := [] }, { ctx := "body", label := "18", subs := [] }, { ctx := "body", label := "19", subs := [] }, { ctx := "body", label := "20", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "21", subs := [] }]
   defs := ["Act", "applicant", "assistance", "overpayment"]
   internalRefs := [("body:10", "7", 6), ("body:10", "8", 7), ("body:10", "9", 8), ("body:11", "7", 6), ("body:11", "8", 7), ("body:11", "9", 8), ("body:12", "7", 6)]
   externalRefs := [("body:3", "S-24", 294), ("body:4", "S-24", 294)]
+  defRefs := []
+
+theorem instr_808_internalFaults :
+    internalFaults instr_808 = [] := by decide
+theorem instr_808_externalFaults :
+    externalFaults index instr_808 = [] := by decide
+theorem instr_808_defRefFaults :
+    defRefFaults instr_808 = [] := by decide
+
+def instr_809 : Instr where
+  chapter := "S-24.2 Reg 1"
+  title := "Saskatchewan Human Rights Regulations, 2018"
+  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["def:class complaint", "def:Code", "def:complainant", "p:(a)", "p:(b)", "def:respondent"] }, { ctx := "body", label := "3", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "4", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "ss:(4)", "ss:(5)"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "6", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)", "sp:(i)", "sp:(ii)"] }, { ctx := "body", label := "7", subs := [] }, { ctx := "body", label := "8", subs := [] }, { ctx := "body", label := "9", subs := ["ss:(1)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "10", subs := [] }, { ctx := "body", label := "11", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "12", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)", "ss:(4)", "p:(c)", "ss:(5)", "ss:(6)"] }, { ctx := "body", label := "13", subs := [] }, { ctx := "body", label := "14", subs := [] }, { ctx := "body", label := "15", subs := [] }, { ctx := "body", label := "16", subs := [] }, { ctx := "body", label := "17", subs := ["ss:(1)", "def:sponsor", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "18", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "19", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "20", subs := [] }, { ctx := "body", label := "21", subs := ["ss:(1)", "ss:(2)"] }]
+  defs := ["class complaint", "Code", "complainant", "respondent", "sponsor"]
+  internalRefs := [("body:2", "29", 21), ("body:2", "5", 4), ("body:2", "8", 7), ("body:3", "29", 21), ("body:4", "29", 21), ("body:7", "30", 21), ("body:7", "33", 21), ("body:12", "4", 3), ("body:14", "55", 21), ("body:15", "55", 21), ("body:16", "55", 21), ("body:17", "55", 21), ("body:17", "39", 21), ("body:18", "15", 14)]
+  externalRefs := [("body:21", "S-24.2", 295)]
+  defRefs := []
+
+theorem instr_809_internalFaults :
+    internalFaults instr_809 = [("body:2", "29"), ("body:3", "29"), ("body:4", "29"), ("body:7", "30"), ("body:7", "33"), ("body:14", "55"), ("body:15", "55"), ("body:16", "55"), ("body:17", "55"), ("body:17", "39")] := by decide
+theorem instr_809_externalFaults :
+    externalFaults index instr_809 = [] := by decide
+theorem instr_809_defRefFaults :
+    defRefFaults instr_809 = [] := by decide
+
+def instr_810 : Instr where
+  chapter := "S-25.1 Reg 3"
+  title := "Seniors Income Plan Regulations* Regulations, 2002. See SR 118/2008, s.3."
+  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["p:(a)", "def:Act", "p:(b)", "def:allowance", "p:(c)", "def:beneficiary", "p:(d)", "def:common-law partner", "p:(e)", "def:payment period", "p:(f)", "def:pensioner", "p:(g)", "def:resident of a facility", "sp:(i)", "sp:(ii)", "cl:(A)", "cl:(B)", "p:(h)", "def:single person"] }, { ctx := "body", label := "3", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "4", subs := ["ss:(1)", "p:(a)", "sp:(i)", "sp:(ii)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "ss:(2)", "p:(a)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "cl:(A)", "cl:(B)"] }, { ctx := "body", label := "6", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "7", subs := ["p:(a)", "sp:(i)", "sp:(ii)", "p:(b)"] }, { ctx := "body", label := "7.1", subs := [] }, { ctx := "body", label := "8", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "9", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "10", subs := [] }, { ctx := "body", label := "11", subs := [] }]
+  defs := ["Act", "allowance", "beneficiary", "common-law partner", "payment period", "pensioner", "resident of a facility", "single person"]
+  internalRefs := [("body:3", "7", 6), ("body:3", "9", 9), ("body:4", "5", 4), ("body:5", "6", 5), ("body:5", "4", 3), ("body:7", "4", 3)]
+  externalRefs := []
   defRefs := []
 
 theorem instr_810_internalFaults :
@@ -135,28 +167,28 @@ theorem instr_810_defRefFaults :
     defRefFaults instr_810 = [] := by decide
 
 def instr_811 : Instr where
-  chapter := "S-24.2 Reg 1"
-  title := "Saskatchewan Human Rights Regulations, 2018"
-  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["def:class complaint", "def:Code", "def:complainant", "p:(a)", "p:(b)", "def:respondent"] }, { ctx := "body", label := "3", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "4", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "ss:(4)", "ss:(5)"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "6", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)", "sp:(i)", "sp:(ii)"] }, { ctx := "body", label := "7", subs := [] }, { ctx := "body", label := "8", subs := [] }, { ctx := "body", label := "9", subs := ["ss:(1)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "10", subs := [] }, { ctx := "body", label := "11", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "12", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)", "ss:(4)", "p:(c)", "ss:(5)", "ss:(6)"] }, { ctx := "body", label := "13", subs := [] }, { ctx := "body", label := "14", subs := [] }, { ctx := "body", label := "15", subs := [] }, { ctx := "body", label := "16", subs := [] }, { ctx := "body", label := "17", subs := ["ss:(1)", "def:sponsor", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "18", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "19", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "20", subs := [] }, { ctx := "body", label := "21", subs := ["ss:(1)", "ss:(2)"] }]
-  defs := ["class complaint", "Code", "complainant", "respondent", "sponsor"]
-  internalRefs := [("body:2", "29", 21), ("body:2", "5", 4), ("body:2", "8", 7), ("body:3", "29", 21), ("body:4", "29", 21), ("body:7", "30", 21), ("body:7", "33", 21), ("body:12", "4", 3), ("body:14", "55", 21), ("body:15", "55", 21), ("body:16", "55", 21), ("body:17", "55", 21), ("body:17", "39", 21), ("body:18", "15", 14)]
-  externalRefs := [("body:21", "S-24.2", 295)]
+  chapter := "S-29 Reg 12"
+  title := "Insured Services (Physicians) Access Regulations, 1987"
+  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["p:(a)", "def:Act", "p:(b)", "def:panel of inquiry"] }, { ctx := "body", label := "3", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)"] }, { ctx := "body", label := "4", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "6", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "7", subs := [] }]
+  defs := ["Act", "panel of inquiry"]
+  internalRefs := [("body:2", "3", 2), ("body:6", "5", 4)]
+  externalRefs := [("body:4", "S-29", 298), ("body:5", "S-29", 298)]
   defRefs := []
 
 theorem instr_811_internalFaults :
-    internalFaults instr_811 = [("body:2", "29"), ("body:3", "29"), ("body:4", "29"), ("body:7", "30"), ("body:7", "33"), ("body:14", "55"), ("body:15", "55"), ("body:16", "55"), ("body:17", "55"), ("body:17", "39")] := by decide
+    internalFaults instr_811 = [] := by decide
 theorem instr_811_externalFaults :
     externalFaults index instr_811 = [] := by decide
 theorem instr_811_defRefFaults :
     defRefFaults instr_811 = [] := by decide
 
 def instr_812 : Instr where
-  chapter := "S-25.1 Reg 3"
-  title := "Seniors Income Plan Regulations* Regulations, 2002. See SR 118/2008, s.3."
-  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["p:(a)", "def:Act", "p:(b)", "def:allowance", "p:(c)", "def:beneficiary", "p:(d)", "def:common-law partner", "p:(e)", "def:payment period", "p:(f)", "def:pensioner", "p:(g)", "def:resident of a facility", "sp:(i)", "sp:(ii)", "cl:(A)", "cl:(B)", "p:(h)", "def:single person"] }, { ctx := "body", label := "3", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "4", subs := ["ss:(1)", "p:(a)", "sp:(i)", "sp:(ii)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "ss:(2)", "p:(a)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "cl:(A)", "cl:(B)"] }, { ctx := "body", label := "6", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "7", subs := ["p:(a)", "sp:(i)", "sp:(ii)", "p:(b)"] }, { ctx := "body", label := "7.1", subs := [] }, { ctx := "body", label := "8", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "9", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "10", subs := [] }, { ctx := "body", label := "11", subs := [] }]
-  defs := ["Act", "allowance", "beneficiary", "common-law partner", "payment period", "pensioner", "resident of a facility", "single person"]
-  internalRefs := [("body:3", "7", 6), ("body:3", "9", 9), ("body:4", "5", 4), ("body:5", "6", 5), ("body:5", "4", 3), ("body:7", "4", 3)]
-  externalRefs := []
+  chapter := "S-29 Reg 15"
+  title := "Insured Services (Physicians) Payment Schedule Review"
+  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "sch1", label := "2", subs := ["p:(a)", "def:Act", "p:(b)", "def:board", "p:(c)", "def:minister’s committee"] }, { ctx := "sch1", label := "3", subs := ["p:(a)", "p:(b)"] }, { ctx := "sch1", label := "4", subs := [] }, { ctx := "sch1", label := "5", subs := ["p:(a)", "p:(b)"] }, { ctx := "sch1", label := "6", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "sch1", label := "7", subs := [] }]
+  defs := ["Act", "board", "minister’s committee"]
+  internalRefs := [("sch1:2", "3", 2)]
+  externalRefs := [("sch1:4", "S-29", 298), ("sch1:6", "S-29", 298)]
   defRefs := []
 
 theorem instr_812_internalFaults :
@@ -167,28 +199,28 @@ theorem instr_812_defRefFaults :
     defRefFaults instr_812 = [] := by decide
 
 def instr_813 : Instr where
-  chapter := "S-29 Reg 12"
-  title := "Insured Services (Physicians) Access Regulations, 1987"
-  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["p:(a)", "def:Act", "p:(b)", "def:panel of inquiry"] }, { ctx := "body", label := "3", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)"] }, { ctx := "body", label := "4", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "6", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "7", subs := [] }]
-  defs := ["Act", "panel of inquiry"]
-  internalRefs := [("body:2", "3", 2), ("body:6", "5", 4)]
-  externalRefs := [("body:4", "S-29", 298), ("body:5", "S-29", 298)]
+  chapter := "S-29 Reg 13"
+  title := "Regulations, 1989 Medical Care Insurance Benefi ciary and Administration Regulations"
+  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["p:(a)", "def:Act", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "sp:(v)", "sp:(vi)", "sp:(vii)", "sp:(viii)", "sp:(ix)", "sp:(x)", "sp:(xi)", "sp:(xii)", "sp:(xiii)", "p:(a.1)", "def:Canadian Forces", "p:(b)", "def:clinic", "p:(c)", "def:correctional facility", "p:(d)", "def:council of the College", "p:(d.1)", "def:dentist payment schedule", "p:(e)", "def:diagnostic x-ray procedure", "p:(f)", "def:educational institution", "p:(f.1)", "def:follow-up assessment for ocular urgencies and emergencies", "def:hospital", "p:(g.1)", "def:initial assessment for ocular urgencies and emergencies", "p:(h)", "p:(h.1)", "p:(i)", "def:partial examination", "p:(i.1)", "def:photography", "p:(j)", "def:physician payment schedule", "p:(k)", "def:routine examination of the eyes", "p:(k.1)", "def:routine examination of the eyes for patients with diabetes", "p:(l)", "def:specialist in pathology", "p:(m)", "def:specialist in radiology", "p:(n)", "def:specialist in therapeutic radiology", "p:(o)", "def:student", "p:(p)", "def:therapeutic radiology or isotope procedure", "p:(q)", "def:tonometry", "p:(r)"] }, { ctx := "body", label := "3", subs := ["p:(a)", "p:(b)", "p:(b.1)", "sp:(i)", "sp:(ii)", "sp:(iii)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)"] }, { ctx := "body", label := "4", subs := ["ss:(1)", "p:(a)", "def:separated", "p:(b)", "def:spouse", "sp:(i)", "sp:(ii)", "cl:(A)", "cl:(B)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "p:(h)", "sp:(i)", "cl:(A)", "cl:(B)", "cl:(C)", "sp:(ii)", "sp:(iii)", "p:(i)", "p:(j)", "p:(k)", "p:(l)", "p:(m)", "p:(n)", "ss:(2)"] }, { ctx := "body", label := "6", subs := ["ss:(1)", "p:(a)", "p:(a.1)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "sp:(v)", "p:(b)", "def:non-immigrant", "cl:(A)", "cl:(B)", "cl:(C)", "cl:(D)", "cl:(E)", "cl:(F)", "p:(b.1)", "def:permanent resident", "p:(c)", "def:returning Canadian citizen", "p:(d)", "def:returning member of the Canadian Forces", "p:(e)", "def:returning resident", "p:(f)", "def:returning spouse of a member of the Canadian Forces", "p:(g)", "def:special resident", "sp:(vi)", "ss:(2)", "ss:(3)", "ss:(3.1)", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)"] }, { ctx := "body", label := "7", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "ss:(2)"] }, { ctx := "body", label := "8", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)"] }, { ctx := "body", label := "9", subs := [] }, { ctx := "body", label := "9.1", subs := [] }, { ctx := "body", label := "10", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "sp:(i)", "sp:(ii)", "sp:(iii)", "p:(e)", "p:(f)", "p:(g)", "p:(h)", "p:(i)", "p:(i.1)", "cl:(A)", "cl:(B)", "p:(j)", "p:(k)", "p:(l)", "p:(m)", "p:(n)", "p:(o)", "p:(p)", "p:(q)", "p:(r)", "p:(s)", "p:(t)", "p:(u)", "p:(v)", "p:(w)", "p:(x)", "p:(y)", "p:(z)"] }, { ctx := "body", label := "11", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)"] }, { ctx := "body", label := "12", subs := ["p:(a)", "p:(b)", "p:(c)", "sp:(i)", "sp:(ii)", "sp:(iii)", "p:(d)"] }, { ctx := "body", label := "13", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)"] }, { ctx := "body", label := "14", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)"] }, { ctx := "body", label := "14.1", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "14.2", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "15", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "16", subs := ["p:(a)", "p:(b)", "p:(c)", "sp:(i)", "sp:(ii)", "sp:(iii)"] }, { ctx := "body", label := "17", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "p:(a)", "p:(b)"] }, { ctx := "body", label := "18", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)"] }, { ctx := "body", label := "18.01", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "18.1", subs := [] }, { ctx := "body", label := "19", subs := [] }, { ctx := "body", label := "20", subs := [] }, { ctx := "body", label := "21", subs := [] }, { ctx := "body", label := "22", subs := [] }]
+  defs := ["Act", "Canadian Forces", "clinic", "correctional facility", "council of the College", "dentist payment schedule", "diagnostic x-ray procedure", "educational institution", "follow-up assessment for ocular urgencies and emergencies", "hospital", "initial assessment for ocular urgencies and emergencies", "partial examination", "photography", "physician payment schedule", "routine examination of the eyes", "routine examination of the eyes for patients with diabetes", "specialist in pathology", "specialist in radiology", "specialist in therapeutic radiology", "student", "therapeutic radiology or isotope procedure", "tonometry", "separated", "spouse", "non-immigrant", "permanent resident", "returning Canadian citizen", "returning member of the Canadian Forces", "returning resident", "returning spouse of a member of the Canadian Forces", "special resident"]
+  internalRefs := [("body:4", "7", 6), ("body:10", "17", 19), ("body:10", "18.01", 21), ("body:10", "13", 13), ("body:10", "16", 18), ("body:10", "12", 12), ("body:10", "14", 14), ("body:10", "15", 17), ("body:12", "13", 13), ("body:12", "14", 14), ("body:14.1", "12", 12), ("body:14.1", "14", 14), ("body:18", "17", 19)]
+  externalRefs := [("body:2", "S-29 Reg 19", 817), ("body:3", "S-29", 298), ("body:5", "S-29", 298), ("body:5", "M-13.1", 188), ("body:6", "the Immigration and Refugee Protection Act (Canada)", 1123), ("body:6", "S-29", 298), ("body:9.1", "S-29", 298), ("body:10", "S-29", 298), ("body:10", "S-29 Reg 19", 817), ("body:11", "S-29", 298), ("body:12", "S-29", 298), ("body:13", "S-29", 298), ("body:14", "S-29", 298), ("body:14.1", "M-9.2", 1023), ("body:14.2", "S-29", 298), ("body:15", "S-29", 298), ("body:16", "S-29", 298)]
   defRefs := []
 
 theorem instr_813_internalFaults :
     internalFaults instr_813 = [] := by decide
 theorem instr_813_externalFaults :
-    externalFaults index instr_813 = [] := by decide
+    externalFaults index instr_813 = [("body:6", "the Immigration and Refugee Protection Act (Canada)")] := by decide
 theorem instr_813_defRefFaults :
     defRefFaults instr_813 = [] := by decide
 
 def instr_814 : Instr where
-  chapter := "S-29 Reg 15"
-  title := "Insured Services (Physicians) Payment Schedule Review"
-  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "sch1", label := "2", subs := ["p:(a)", "def:Act", "p:(b)", "def:board", "p:(c)", "def:minister’s committee"] }, { ctx := "sch1", label := "3", subs := ["p:(a)", "p:(b)"] }, { ctx := "sch1", label := "4", subs := [] }, { ctx := "sch1", label := "5", subs := ["p:(a)", "p:(b)"] }, { ctx := "sch1", label := "6", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "sch1", label := "7", subs := [] }]
-  defs := ["Act", "board", "minister’s committee"]
-  internalRefs := [("sch1:2", "3", 2)]
-  externalRefs := [("sch1:4", "S-29", 298), ("sch1:6", "S-29", 298)]
+  chapter := "S-29 Reg 18"
+  title := "Medical Care Insurance Peer Review Regulations"
+  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["p:(a)", "def:Act", "p:(b)", "def:director"] }, { ctx := "body", label := "3", subs := ["p:(a)", "def:board", "p:(b)", "def:chairman", "p:(c)", "def:committee", "p:(d)", "def:council"] }, { ctx := "body", label := "4", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "6", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(4.1)"] }, { ctx := "body", label := "7", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "8", subs := [] }, { ctx := "body", label := "9", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "10", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "11", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "12", subs := ["p:(a)", "p:(b)", "sp:(i)", "sp:(ii)", "sp:(iii)"] }, { ctx := "body", label := "13", subs := [] }, { ctx := "body", label := "14", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "15", subs := ["def:committee"] }, { ctx := "body", label := "16", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)"] }, { ctx := "body", label := "17", subs := [] }, { ctx := "body", label := "18", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)"] }, { ctx := "body", label := "19", subs := [] }, { ctx := "body", label := "20", subs := [] }, { ctx := "body", label := "21", subs := ["def:committee"] }, { ctx := "body", label := "22", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)"] }, { ctx := "body", label := "23", subs := ["ss:(1)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "24", subs := [] }, { ctx := "body", label := "25", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)"] }, { ctx := "body", label := "26", subs := [] }, { ctx := "body", label := "27", subs := [] }]
+  defs := ["Act", "director", "board", "chairman", "committee", "council"]
+  internalRefs := [("body:4", "5", 4), ("body:5", "4", 3), ("body:6", "6", 5), ("body:20", "8", 7), ("body:20", "10", 9), ("body:20", "11", 10), ("body:20", "12", 11), ("body:20", "14", 13), ("body:22", "23", 22), ("body:23", "22", 21), ("body:27", "8", 7), ("body:27", "10", 9), ("body:27", "11", 10), ("body:27", "12", 11), ("body:27", "14", 13)]
+  externalRefs := [("body:3", "S-29", 298), ("body:9", "S-29", 298), ("body:12", "S-29", 298), ("body:15", "S-29", 298), ("body:21", "S-29", 298)]
   defRefs := []
 
 theorem instr_814_internalFaults :
@@ -199,28 +231,28 @@ theorem instr_814_defRefFaults :
     defRefFaults instr_814 = [] := by decide
 
 def instr_815 : Instr where
-  chapter := "S-29 Reg 13"
-  title := "Regulations, 1989 Medical Care Insurance Benefi ciary and Administration Regulations"
-  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["p:(a)", "def:Act", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "sp:(v)", "sp:(vi)", "sp:(vii)", "sp:(viii)", "sp:(ix)", "sp:(x)", "sp:(xi)", "sp:(xii)", "sp:(xiii)", "p:(a.1)", "def:Canadian Forces", "p:(b)", "def:clinic", "p:(c)", "def:correctional facility", "p:(d)", "def:council of the College", "p:(d.1)", "def:dentist payment schedule", "p:(e)", "def:diagnostic x-ray procedure", "p:(f)", "def:educational institution", "p:(f.1)", "def:follow-up assessment for ocular urgencies and emergencies", "def:hospital", "p:(g.1)", "def:initial assessment for ocular urgencies and emergencies", "p:(h)", "p:(h.1)", "p:(i)", "def:partial examination", "p:(i.1)", "def:photography", "p:(j)", "def:physician payment schedule", "p:(k)", "def:routine examination of the eyes", "p:(k.1)", "def:routine examination of the eyes for patients with diabetes", "p:(l)", "def:specialist in pathology", "p:(m)", "def:specialist in radiology", "p:(n)", "def:specialist in therapeutic radiology", "p:(o)", "def:student", "p:(p)", "def:therapeutic radiology or isotope procedure", "p:(q)", "def:tonometry", "p:(r)"] }, { ctx := "body", label := "3", subs := ["p:(a)", "p:(b)", "p:(b.1)", "sp:(i)", "sp:(ii)", "sp:(iii)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)"] }, { ctx := "body", label := "4", subs := ["ss:(1)", "p:(a)", "def:separated", "p:(b)", "def:spouse", "sp:(i)", "sp:(ii)", "cl:(A)", "cl:(B)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "p:(h)", "sp:(i)", "cl:(A)", "cl:(B)", "cl:(C)", "sp:(ii)", "sp:(iii)", "p:(i)", "p:(j)", "p:(k)", "p:(l)", "p:(m)", "p:(n)", "ss:(2)"] }, { ctx := "body", label := "6", subs := ["ss:(1)", "p:(a)", "p:(a.1)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "sp:(v)", "p:(b)", "def:non-immigrant", "cl:(A)", "cl:(B)", "cl:(C)", "cl:(D)", "cl:(E)", "cl:(F)", "p:(b.1)", "def:permanent resident", "p:(c)", "def:returning Canadian citizen", "p:(d)", "def:returning member of the Canadian Forces", "p:(e)", "def:returning resident", "p:(f)", "def:returning spouse of a member of the Canadian Forces", "p:(g)", "def:special resident", "sp:(vi)", "ss:(2)", "ss:(3)", "ss:(3.1)", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)"] }, { ctx := "body", label := "7", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "ss:(2)"] }, { ctx := "body", label := "8", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)"] }, { ctx := "body", label := "9", subs := [] }, { ctx := "body", label := "9.1", subs := [] }, { ctx := "body", label := "10", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "sp:(i)", "sp:(ii)", "sp:(iii)", "p:(e)", "p:(f)", "p:(g)", "p:(h)", "p:(i)", "p:(i.1)", "cl:(A)", "cl:(B)", "p:(j)", "p:(k)", "p:(l)", "p:(m)", "p:(n)", "p:(o)", "p:(p)", "p:(q)", "p:(r)", "p:(s)", "p:(t)", "p:(u)", "p:(v)", "p:(w)", "p:(x)", "p:(y)", "p:(z)"] }, { ctx := "body", label := "11", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)"] }, { ctx := "body", label := "12", subs := ["p:(a)", "p:(b)", "p:(c)", "sp:(i)", "sp:(ii)", "sp:(iii)", "p:(d)"] }, { ctx := "body", label := "13", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)"] }, { ctx := "body", label := "14", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)"] }, { ctx := "body", label := "14.1", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "14.2", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "15", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "16", subs := ["p:(a)", "p:(b)", "p:(c)", "sp:(i)", "sp:(ii)", "sp:(iii)"] }, { ctx := "body", label := "17", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "p:(a)", "p:(b)"] }, { ctx := "body", label := "18", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)"] }, { ctx := "body", label := "18.01", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "18.1", subs := [] }, { ctx := "body", label := "19", subs := [] }, { ctx := "body", label := "20", subs := [] }, { ctx := "body", label := "21", subs := [] }, { ctx := "body", label := "22", subs := [] }]
-  defs := ["Act", "Canadian Forces", "clinic", "correctional facility", "council of the College", "dentist payment schedule", "diagnostic x-ray procedure", "educational institution", "follow-up assessment for ocular urgencies and emergencies", "hospital", "initial assessment for ocular urgencies and emergencies", "partial examination", "photography", "physician payment schedule", "routine examination of the eyes", "routine examination of the eyes for patients with diabetes", "specialist in pathology", "specialist in radiology", "specialist in therapeutic radiology", "student", "therapeutic radiology or isotope procedure", "tonometry", "separated", "spouse", "non-immigrant", "permanent resident", "returning Canadian citizen", "returning member of the Canadian Forces", "returning resident", "returning spouse of a member of the Canadian Forces", "special resident"]
-  internalRefs := [("body:4", "7", 6), ("body:10", "17", 19), ("body:10", "18.01", 21), ("body:10", "13", 13), ("body:10", "16", 18), ("body:10", "12", 12), ("body:10", "14", 14), ("body:10", "15", 17), ("body:12", "13", 13), ("body:12", "14", 14), ("body:14.1", "12", 12), ("body:14.1", "14", 14), ("body:18", "17", 19)]
-  externalRefs := [("body:2", "S-29 Reg 19", 819), ("body:3", "S-29", 298), ("body:5", "S-29", 298), ("body:5", "M-13.1", 188), ("body:6", "the Immigration and Refugee Protection Act (Canada)", 1125), ("body:6", "S-29", 298), ("body:9.1", "S-29", 298), ("body:10", "S-29", 298), ("body:10", "S-29 Reg 19", 819), ("body:11", "S-29", 298), ("body:12", "S-29", 298), ("body:13", "S-29", 298), ("body:14", "S-29", 298), ("body:14.1", "M-9.2", 1025), ("body:14.2", "S-29", 298), ("body:15", "S-29", 298), ("body:16", "S-29", 298)]
+  chapter := "S-29 Reg 16"
+  title := "Optometric Services Payment Negotiation Regulations, 1988"
+  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["p:(a)", "def:Act", "p:(b)", "def:agreement", "p:(c)", "def:association", "p:(d)", "def:compensation review committee", "p:(e)", "def:consultation committee", "p:(f)", "def:council", "p:(g)", "def:deputy minister", "p:(h)", "def:executive director"] }, { ctx := "body", label := "3", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)", "ss:(4)", "ss:(5)", "ss:(6)"] }, { ctx := "body", label := "4", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "6", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)", "ss:(8)"] }, { ctx := "body", label := "7", subs := ["p:(a)", "p:(b)"] }]
+  defs := ["Act", "agreement", "association", "compensation review committee", "consultation committee", "council", "deputy minister", "executive director"]
+  internalRefs := [("body:2", "4", 3), ("body:2", "3", 2), ("body:2", "5", 4), ("body:6", "5", 4)]
+  externalRefs := [("body:4", "S-29", 298), ("body:7", "S-29", 298)]
   defRefs := []
 
 theorem instr_815_internalFaults :
     internalFaults instr_815 = [] := by decide
 theorem instr_815_externalFaults :
-    externalFaults index instr_815 = [("body:6", "the Immigration and Refugee Protection Act (Canada)")] := by decide
+    externalFaults index instr_815 = [] := by decide
 theorem instr_815_defRefFaults :
     defRefFaults instr_815 = [] := by decide
 
 def instr_816 : Instr where
-  chapter := "S-29 Reg 18"
-  title := "Medical Care Insurance Peer Review Regulations"
-  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["p:(a)", "def:Act", "p:(b)", "def:director"] }, { ctx := "body", label := "3", subs := ["p:(a)", "def:board", "p:(b)", "def:chairman", "p:(c)", "def:committee", "p:(d)", "def:council"] }, { ctx := "body", label := "4", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "6", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(4.1)"] }, { ctx := "body", label := "7", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "8", subs := [] }, { ctx := "body", label := "9", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "10", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "11", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "12", subs := ["p:(a)", "p:(b)", "sp:(i)", "sp:(ii)", "sp:(iii)"] }, { ctx := "body", label := "13", subs := [] }, { ctx := "body", label := "14", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "15", subs := ["def:committee"] }, { ctx := "body", label := "16", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)"] }, { ctx := "body", label := "17", subs := [] }, { ctx := "body", label := "18", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)"] }, { ctx := "body", label := "19", subs := [] }, { ctx := "body", label := "20", subs := [] }, { ctx := "body", label := "21", subs := ["def:committee"] }, { ctx := "body", label := "22", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)"] }, { ctx := "body", label := "23", subs := ["ss:(1)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "24", subs := [] }, { ctx := "body", label := "25", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)"] }, { ctx := "body", label := "26", subs := [] }, { ctx := "body", label := "27", subs := [] }]
-  defs := ["Act", "director", "board", "chairman", "committee", "council"]
-  internalRefs := [("body:4", "5", 4), ("body:5", "4", 3), ("body:6", "6", 5), ("body:20", "8", 7), ("body:20", "10", 9), ("body:20", "11", 10), ("body:20", "12", 11), ("body:20", "14", 13), ("body:22", "23", 22), ("body:23", "22", 21), ("body:27", "8", 7), ("body:27", "10", 9), ("body:27", "11", 10), ("body:27", "12", 11), ("body:27", "14", 13)]
-  externalRefs := [("body:3", "S-29", 298), ("body:9", "S-29", 298), ("body:12", "S-29", 298), ("body:15", "S-29", 298), ("body:21", "S-29", 298)]
+  chapter := "S-29 Reg 20"
+  title := "Saskatchewan Medical Association Dues Check-Oﬀ Regulations,"
+  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)"] }, { ctx := "body", label := "3", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)"] }, { ctx := "body", label := "4", subs := [] }, { ctx := "body", label := "5", subs := [] }]
+  defs := []
+  internalRefs := [("body:2", "3", 2), ("body:3", "2", 1)]
+  externalRefs := [("body:2", "S-29", 298)]
   defRefs := []
 
 theorem instr_816_internalFaults :
@@ -231,38 +263,6 @@ theorem instr_816_defRefFaults :
     defRefFaults instr_816 = [] := by decide
 
 def instr_817 : Instr where
-  chapter := "S-29 Reg 16"
-  title := "Optometric Services Payment Negotiation Regulations, 1988"
-  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["p:(a)", "def:Act", "p:(b)", "def:agreement", "p:(c)", "def:association", "p:(d)", "def:compensation review committee", "p:(e)", "def:consultation committee", "p:(f)", "def:council", "p:(g)", "def:deputy minister", "p:(h)", "def:executive director"] }, { ctx := "body", label := "3", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)", "ss:(4)", "ss:(5)", "ss:(6)"] }, { ctx := "body", label := "4", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "6", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)", "ss:(8)"] }, { ctx := "body", label := "7", subs := ["p:(a)", "p:(b)"] }]
-  defs := ["Act", "agreement", "association", "compensation review committee", "consultation committee", "council", "deputy minister", "executive director"]
-  internalRefs := [("body:2", "4", 3), ("body:2", "3", 2), ("body:2", "5", 4), ("body:6", "5", 4)]
-  externalRefs := [("body:4", "S-29", 298), ("body:7", "S-29", 298)]
-  defRefs := []
-
-theorem instr_817_internalFaults :
-    internalFaults instr_817 = [] := by decide
-theorem instr_817_externalFaults :
-    externalFaults index instr_817 = [] := by decide
-theorem instr_817_defRefFaults :
-    defRefFaults instr_817 = [] := by decide
-
-def instr_818 : Instr where
-  chapter := "S-29 Reg 20"
-  title := "Saskatchewan Medical Association Dues Check-Oﬀ Regulations,"
-  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)"] }, { ctx := "body", label := "3", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)"] }, { ctx := "body", label := "4", subs := [] }, { ctx := "body", label := "5", subs := [] }]
-  defs := []
-  internalRefs := [("body:2", "3", 2), ("body:3", "2", 1)]
-  externalRefs := [("body:2", "S-29", 298)]
-  defRefs := []
-
-theorem instr_818_internalFaults :
-    internalFaults instr_818 = [] := by decide
-theorem instr_818_externalFaults :
-    externalFaults index instr_818 = [] := by decide
-theorem instr_818_defRefFaults :
-    defRefFaults instr_818 = [] := by decide
-
-def instr_819 : Instr where
   chapter := "S-29 Reg 19"
   title := "1996 Saskatchewan Medical Care Insurance Payment Regulations, 1994 See SR 56/2021, s.4."
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["p:(a)", "def:account", "p:(b)", "def:Act", "p:(b.1)", "def:ministry", "p:(c)", "def:registry number"] }, { ctx := "body", label := "3", subs := ["p:(a)", "p:(b)", "def:dentist payment schedule", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "sp:(v)", "sp:(vi)", "sp:(vii)", "cl:(A)", "cl:(B)", "sp:(viii)", "sp:(ix)", "p:(c)", "def:optometrist payment schedule", "sp:(x)", "p:(d)", "def:physician payment schedule", "cl:(C)", "cl:(D)", "cl:(E)", "cl:(F)", "cl:(G)", "cl:(H)", "sp:(xi)", "sp:(xii)", "sp:(xiii)", "sp:(xiv)", "sp:(xv)", "sp:(xvi)"] }, { ctx := "body", label := "4", subs := ["ss:(1)", "p:(a)", "p:(b)", "def:dentist payment schedule", "p:(c)", "def:optometrist payment schedule", "p:(d)", "def:physician payment schedule", "ss:(2)"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "sp:(v)", "p:(e)", "p:(f)", "p:(g)", "p:(h)", "p:(i)", "p:(j)", "p:(k)", "p:(l)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "6", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "ss:(2)", "ss:(3)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "sp:(v)", "sp:(vi)", "sp:(vii)", "p:(e)", "ss:(3.1)", "ss:(3.2)", "ss:(4)", "ss:(5)", "ss:(6)", "p:(f)", "p:(g)"] }, { ctx := "body", label := "7", subs := ["ss:(2)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "8", subs := [] }, { ctx := "body", label := "9", subs := ["ss:(1)", "def:medical care insurance
@@ -273,14 +273,14 @@ plan", "board"]
   externalRefs := [("body:7", "S-29", 298), ("body:8", "S-29", 298), ("body:9", "S-29", 298), ("body:10", "S-29", 298), ("body:11", "S-29", 298), ("body:24", "S-29", 298)]
   defRefs := []
 
-theorem instr_819_internalFaults :
-    internalFaults instr_819 = [] := by decide
-theorem instr_819_externalFaults :
-    externalFaults index instr_819 = [] := by decide
-theorem instr_819_defRefFaults :
-    defRefFaults instr_819 = [] := by decide
+theorem instr_817_internalFaults :
+    internalFaults instr_817 = [] := by decide
+theorem instr_817_externalFaults :
+    externalFaults index instr_817 = [] := by decide
+theorem instr_817_defRefFaults :
+    defRefFaults instr_817 = [] := by decide
 
-def instr_820 : Instr where
+def instr_818 : Instr where
   chapter := "S-31.1 Reg 1"
   title := "Saskatchewan Natural Resources Transfer Agreement (Treaty Land Entitlement) Regulations"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["def:Act"] }, { ctx := "body", label := "3", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "p:(h)", "p:(i)", "p:(j)"] }, { ctx := "body", label := "4", subs := ["ss:(1)", "ss:(2)"] }]
@@ -289,20 +289,52 @@ def instr_820 : Instr where
   externalRefs := [("body:3", "S-31.1", 300)]
   defRefs := []
 
-theorem instr_820_internalFaults :
-    internalFaults instr_820 = [] := by decide
-theorem instr_820_externalFaults :
-    externalFaults index instr_820 = [] := by decide
-theorem instr_820_defRefFaults :
-    defRefFaults instr_820 = [] := by decide
+theorem instr_818_internalFaults :
+    internalFaults instr_818 = [] := by decide
+theorem instr_818_externalFaults :
+    externalFaults index instr_818 = [] := by decide
+theorem instr_818_defRefFaults :
+    defRefFaults instr_818 = [] := by decide
 
-def instr_821 : Instr where
+def instr_819 : Instr where
   chapter := "S-32.12 Reg 1"
   title := "Saskatchewan Pension Annuity Fund Regulations"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["p:(a)", "def:Act", "p:(b)", "def:pension Act"] }, { ctx := "body", label := "3", subs := ["p:(a)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "4", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)"] }, { ctx := "body", label := "5", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)"] }, { ctx := "body", label := "6", subs := ["p:(a)", "p:(b)"] }]
   defs := ["Act", "pension Act"]
   internalRefs := []
   externalRefs := [("body:5", "S-32.12", 301), ("body:6", "S-32.12", 301), ("body:6", "P-36.2", 248)]
+  defRefs := []
+
+theorem instr_819_internalFaults :
+    internalFaults instr_819 = [] := by decide
+theorem instr_819_externalFaults :
+    externalFaults index instr_819 = [] := by decide
+theorem instr_819_defRefFaults :
+    defRefFaults instr_819 = [] := by decide
+
+def instr_820 : Instr where
+  chapter := "S-32.2 Reg 1"
+  title := "Saskatchewan Pension Plan Regulations"
+  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["p:(a)", "def:Act", "p:(b)", "def:actuary", "p:(c)", "def:annuity fund", "p:(d)", "def:chairman", "p:(e)", "def:contribution fund", "p:(f)", "p:(g)", "p:(h)", "p:(i)", "def:participant’s account", "p:(j)", "p:(k)", "def:year’s maximum pensionable earnings"] }, { ctx := "body", label := "2.1", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "3", subs := ["ss:(1)", "ss:(2)", "def:overcontributions", "p:(a)", "sp:(i)", "sp:(ii)", "p:(b)", "ss:(3)", "p:(a.1)", "p:(a.2)", "p:(a.3)", "p:(a.4)", "p:(c)"] }, { ctx := "body", label := "4", subs := [] }, { ctx := "body", label := "4.1", subs := [] }, { ctx := "body", label := "4.11", subs := [] }, { ctx := "body", label := "4.12", subs := ["p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "4.2", subs := [] }, { ctx := "body", label := "5", subs := [] }, { ctx := "body", label := "6", subs := [] }, { ctx := "body", label := "6.1", subs := ["ss:(1)", "p:(a)", "sp:(i)", "sp:(ii)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "7", subs := [] }, { ctx := "body", label := "8", subs := [] }, { ctx := "body", label := "9", subs := [] }, { ctx := "body", label := "10", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "11", subs := [] }, { ctx := "body", label := "11.1", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "11.2", subs := [] }, { ctx := "body", label := "11.3", subs := [] }, { ctx := "body", label := "11.4", subs := [] }, { ctx := "body", label := "12", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "13", subs := ["ss:(1)", "p:(a)", "def:joint and last survivor life annuity", "p:(b)", "def:refund life annuity", "sp:(i)", "sp:(ii)", "ss:(2)", "p:(c)", "ss:(3)", "def:specified beneficiary", "def:variable benefit", "sp:(iii)", "def:variable benefit account", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)", "ss:(8)", "ss:(9)", "ss:(10)", "p:(d)"] }, { ctx := "body", label := "13.2", subs := ["ss:(1)", "p:(a)", "def:board-elected variable benefit", "p:(b)", "def:election", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)"] }, { ctx := "body", label := "14", subs := [] }, { ctx := "body", label := "14.1", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "15", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "16", subs := [] }, { ctx := "body", label := "17", subs := [] }, { ctx := "body", label := "18", subs := [] }, { ctx := "body", label := "19", subs := [] }, { ctx := "body", label := "20", subs := [] }, { ctx := "body", label := "21", subs := ["p:(a)", "p:(b)", "sp:(i)", "sp:(ii)", "p:(c)", "p:(d)"] }, { ctx := "body", label := "21.1", subs := [] }, { ctx := "body", label := "22", subs := ["ss:(1)", "def:that year", "ss:(2)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "ss:(3)"] }, { ctx := "body", label := "23", subs := [] }, { ctx := "body", label := "24", subs := [] }, { ctx := "body", label := "25", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)"] }, { ctx := "body", label := "26", subs := [] }, { ctx := "body", label := "27", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)", "ss:(8)", "ss:(9)"] }, { ctx := "body", label := "28", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "29", subs := [] }]
+  defs := ["Act", "actuary", "annuity fund", "chairman", "contribution fund", "participant’s account", "year’s maximum pensionable earnings", "overcontributions", "joint and last survivor life annuity", "refund life annuity", "specified beneficiary", "variable benefit", "variable benefit account", "board-elected variable benefit", "election", "that year"]
+  internalRefs := [("body:2", "6", 10), ("body:3", "13.1", 42), ("body:3", "13.2", 23), ("body:13", "14.1", 25), ("body:13", "4.12", 7), ("body:13.2", "13.1", 42), ("body:14", "13", 22)]
+  externalRefs := [("body:2", "S-32.2", 302), ("body:2.1", "S-32.2", 302), ("body:3", "S-32.2", 302), ("body:3", "P-6.001 Reg 1", 696), ("body:4.1", "S-32.2", 302), ("body:4.12", "S-32.2", 302), ("body:6.1", "S-32.2", 302), ("body:11.1", "S-32.2", 302), ("body:13", "the Income Tax Regulations (Canada)", 1123), ("body:13", "S-32.2", 302), ("body:13.2", "S-32.2", 302), ("body:13.2", "the Income Tax Regulations (Canada)", 1123), ("body:14.1", "S-32.2", 302), ("body:21", "S-32.2", 302), ("body:21.1", "S-32.2", 302), ("body:23", "S-32.2", 302)]
+  defRefs := []
+
+theorem instr_820_internalFaults :
+    internalFaults instr_820 = [("body:3", "13.1"), ("body:13.2", "13.1")] := by decide
+theorem instr_820_externalFaults :
+    externalFaults index instr_820 = [("body:13", "the Income Tax Regulations (Canada)"), ("body:13.2", "the Income Tax Regulations (Canada)")] := by decide
+theorem instr_820_defRefFaults :
+    defRefFaults instr_820 = [] := by decide
+
+def instr_821 : Instr where
+  chapter := "S-32.21 Reg 1"
+  title := "Saskatchewan Polytechnic Regulations"
+  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["p:(a)", "def:Act", "p:(b)", "def:regional college"] }, { ctx := "body", label := "3", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "p:(f)", "p:(g)"] }, { ctx := "body", label := "4", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "sp:(v)", "sp:(vi)", "p:(g)"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "def:university program", "p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "6", subs := [] }]
+  defs := ["Act", "regional college", "university program"]
+  internalRefs := []
+  externalRefs := [("body:5", "S-32.21", 303), ("body:6", "S-32.21", 303)]
   defRefs := []
 
 theorem instr_821_internalFaults :
@@ -313,38 +345,6 @@ theorem instr_821_defRefFaults :
     defRefFaults instr_821 = [] := by decide
 
 def instr_822 : Instr where
-  chapter := "S-32.2 Reg 1"
-  title := "Saskatchewan Pension Plan Regulations"
-  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["p:(a)", "def:Act", "p:(b)", "def:actuary", "p:(c)", "def:annuity fund", "p:(d)", "def:chairman", "p:(e)", "def:contribution fund", "p:(f)", "p:(g)", "p:(h)", "p:(i)", "def:participant’s account", "p:(j)", "p:(k)", "def:year’s maximum pensionable earnings"] }, { ctx := "body", label := "2.1", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "3", subs := ["ss:(1)", "ss:(2)", "def:overcontributions", "p:(a)", "sp:(i)", "sp:(ii)", "p:(b)", "ss:(3)", "p:(a.1)", "p:(a.2)", "p:(a.3)", "p:(a.4)", "p:(c)"] }, { ctx := "body", label := "4", subs := [] }, { ctx := "body", label := "4.1", subs := [] }, { ctx := "body", label := "4.11", subs := [] }, { ctx := "body", label := "4.12", subs := ["p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "4.2", subs := [] }, { ctx := "body", label := "5", subs := [] }, { ctx := "body", label := "6", subs := [] }, { ctx := "body", label := "6.1", subs := ["ss:(1)", "p:(a)", "sp:(i)", "sp:(ii)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "7", subs := [] }, { ctx := "body", label := "8", subs := [] }, { ctx := "body", label := "9", subs := [] }, { ctx := "body", label := "10", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "11", subs := [] }, { ctx := "body", label := "11.1", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "11.2", subs := [] }, { ctx := "body", label := "11.3", subs := [] }, { ctx := "body", label := "11.4", subs := [] }, { ctx := "body", label := "12", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "13", subs := ["ss:(1)", "p:(a)", "def:joint and last survivor life annuity", "p:(b)", "def:refund life annuity", "sp:(i)", "sp:(ii)", "ss:(2)", "p:(c)", "ss:(3)", "def:specified beneficiary", "def:variable benefit", "sp:(iii)", "def:variable benefit account", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)", "ss:(8)", "ss:(9)", "ss:(10)", "p:(d)"] }, { ctx := "body", label := "13.2", subs := ["ss:(1)", "p:(a)", "def:board-elected variable benefit", "p:(b)", "def:election", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)"] }, { ctx := "body", label := "14", subs := [] }, { ctx := "body", label := "14.1", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "15", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "16", subs := [] }, { ctx := "body", label := "17", subs := [] }, { ctx := "body", label := "18", subs := [] }, { ctx := "body", label := "19", subs := [] }, { ctx := "body", label := "20", subs := [] }, { ctx := "body", label := "21", subs := ["p:(a)", "p:(b)", "sp:(i)", "sp:(ii)", "p:(c)", "p:(d)"] }, { ctx := "body", label := "21.1", subs := [] }, { ctx := "body", label := "22", subs := ["ss:(1)", "def:that year", "ss:(2)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "ss:(3)"] }, { ctx := "body", label := "23", subs := [] }, { ctx := "body", label := "24", subs := [] }, { ctx := "body", label := "25", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)"] }, { ctx := "body", label := "26", subs := [] }, { ctx := "body", label := "27", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)", "ss:(8)", "ss:(9)"] }, { ctx := "body", label := "28", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "29", subs := [] }]
-  defs := ["Act", "actuary", "annuity fund", "chairman", "contribution fund", "participant’s account", "year’s maximum pensionable earnings", "overcontributions", "joint and last survivor life annuity", "refund life annuity", "specified beneficiary", "variable benefit", "variable benefit account", "board-elected variable benefit", "election", "that year"]
-  internalRefs := [("body:2", "6", 10), ("body:3", "13.1", 42), ("body:3", "13.2", 23), ("body:13", "14.1", 25), ("body:13", "4.12", 7), ("body:13.2", "13.1", 42), ("body:14", "13", 22)]
-  externalRefs := [("body:2", "S-32.2", 302), ("body:2.1", "S-32.2", 302), ("body:3", "S-32.2", 302), ("body:3", "P-6.001 Reg 1", 698), ("body:4.1", "S-32.2", 302), ("body:4.12", "S-32.2", 302), ("body:6.1", "S-32.2", 302), ("body:11.1", "S-32.2", 302), ("body:13", "the Income Tax Regulations (Canada)", 1125), ("body:13", "S-32.2", 302), ("body:13.2", "S-32.2", 302), ("body:13.2", "the Income Tax Regulations (Canada)", 1125), ("body:14.1", "S-32.2", 302), ("body:21", "S-32.2", 302), ("body:21.1", "S-32.2", 302), ("body:23", "S-32.2", 302)]
-  defRefs := []
-
-theorem instr_822_internalFaults :
-    internalFaults instr_822 = [("body:3", "13.1"), ("body:13.2", "13.1")] := by decide
-theorem instr_822_externalFaults :
-    externalFaults index instr_822 = [("body:13", "the Income Tax Regulations (Canada)"), ("body:13.2", "the Income Tax Regulations (Canada)")] := by decide
-theorem instr_822_defRefFaults :
-    defRefFaults instr_822 = [] := by decide
-
-def instr_823 : Instr where
-  chapter := "S-32.21 Reg 1"
-  title := "Saskatchewan Polytechnic Regulations"
-  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["p:(a)", "def:Act", "p:(b)", "def:regional college"] }, { ctx := "body", label := "3", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "p:(f)", "p:(g)"] }, { ctx := "body", label := "4", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "sp:(v)", "sp:(vi)", "p:(g)"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "def:university program", "p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "6", subs := [] }]
-  defs := ["Act", "regional college", "university program"]
-  internalRefs := []
-  externalRefs := [("body:5", "S-32.21", 303), ("body:6", "S-32.21", 303)]
-  defRefs := []
-
-theorem instr_823_internalFaults :
-    internalFaults instr_823 = [] := by decide
-theorem instr_823_externalFaults :
-    externalFaults index instr_823 = [] := by decide
-theorem instr_823_defRefFaults :
-    defRefFaults instr_823 = [] := by decide
-
-def instr_824 : Instr where
   chapter := "S-32.4 Reg 1"
   title := "Saskatchewan Public Safety Agency Regulations"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["def:Act"] }, { ctx := "body", label := "3", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)"] }, { ctx := "body", label := "4", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)"] }]
@@ -353,36 +353,68 @@ def instr_824 : Instr where
   externalRefs := [("body:3", "S-32.4", 304), ("body:4", "S-32.4", 304), ("body:5", "S-32.4", 304)]
   defRefs := [("body:3", "public safety Act or regulations", 1)]
 
-theorem instr_824_internalFaults :
-    internalFaults instr_824 = [] := by decide
-theorem instr_824_externalFaults :
-    externalFaults index instr_824 = [] := by decide
-theorem instr_824_defRefFaults :
-    defRefFaults instr_824 = [("body:3", "public safety Act or regulations")] := by decide
+theorem instr_822_internalFaults :
+    internalFaults instr_822 = [] := by decide
+theorem instr_822_externalFaults :
+    externalFaults index instr_822 = [] := by decide
+theorem instr_822_defRefFaults :
+    defRefFaults instr_822 = [("body:3", "public safety Act or regulations")] := by decide
 
-def instr_825 : Instr where
+def instr_823 : Instr where
   chapter := "S-33.1 Reg 1"
   title := "Saskatchewan Technology Start-up Incentive Regulations"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["ss:(1)", "def:Act", "def:applicant", "def:associate", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "sp:(i)", "sp:(ii)", "p:(e)", "p:(f)", "def:clean technology", "def:digital technology", "def:eligible sector", "def:guidelines", "def:life sciences technology", "def:number of employees", "ss:(2)", "sp:(iii)", "ss:(2.1)", "ss:(2.2)", "ss:(3)"] }, { ctx := "body", label := "2.1", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "2.2", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "2.3", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "3", subs := ["ss:(1)", "p:(a)", "p:(b)", "sp:(i)", "sp:(ii)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "p:(h)", "p:(i)", "p:(j)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)"] }, { ctx := "body", label := "4", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "6", subs := [] }, { ctx := "body", label := "7", subs := [] }, { ctx := "body", label := "7.1", subs := [] }, { ctx := "body", label := "7.2", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "8", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(d.1)", "sp:(i)", "sp:(ii)", "p:(e)", "p:(f)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)"] }, { ctx := "body", label := "8.1", subs := [] }, { ctx := "body", label := "8.2", subs := ["ss:(1)", "def:fiscal year", "ss:(2)", "p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "9", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "p:(h)", "p:(i)", "p:(j)", "p:(k)", "ss:(2)"] }, { ctx := "body", label := "10", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "p:(h)"] }, { ctx := "body", label := "11", subs := ["ss:(1)", "p:(a)", "def:registered retirement income fund", "p:(b)", "def:registered retirement savings plan", "p:(c)", "def:tax-free savings account", "ss:(2)", "sp:(i)", "sp:(ii)", "cl:(A)", "cl:(B)", "p:(d)", "p:(e)"] }, { ctx := "body", label := "12", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "13", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "13.1", subs := ["ss:(1)", "def:equity share", "ss:(2)", "p:(a)", "p:(b)"] }, { ctx := "body", label := "14", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "15", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)"] }, { ctx := "body", label := "15.1", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "p:(h)", "sp:(i)", "sp:(ii)", "p:(i)", "p:(j)", "p:(k)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "15.2", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "16", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "sp:(i)", "sp:(ii)", "ss:(2)"] }, { ctx := "body", label := "17", subs := ["p:(a)", "p:(b)", "p:(c)", "sp:(i)", "sp:(ii)", "p:(d)", "p:(e)", "p:(f)", "p:(g)"] }, { ctx := "body", label := "18", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "19", subs := ["ss:(1)", "p:(a)", "p:(b)", "sp:(i)", "sp:(ii)", "sp:(iii)", "p:(c)", "ss:(2)"] }, { ctx := "body", label := "20", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "p:(h)", "p:(i)", "p:(j)", "p:(k)"] }, { ctx := "body", label := "21", subs := [] }, { ctx := "body", label := "22", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "ss:(2)"] }, { ctx := "body", label := "23", subs := ["p:(a)", "p:(b)", "p:(c)", "sp:(i)", "sp:(ii)", "p:(d)", "p:(e)"] }, { ctx := "body", label := "24", subs := [] }, { ctx := "body", label := "25", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)"] }, { ctx := "body", label := "26", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "27", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "p:(h)", "p:(i)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "sp:(v)", "p:(j)"] }, { ctx := "body", label := "27.1", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "p:(h)", "p:(i)", "p:(j)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "27.2", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)"] }, { ctx := "body", label := "28", subs := ["ss:(1)", "ss:(2)"] }]
   defs := ["Act", "applicant", "associate", "clean technology", "digital technology", "eligible sector", "guidelines", "life sciences technology", "number of employees", "fiscal year", "registered retirement income fund", "registered retirement savings plan", "tax-free savings account", "equity share"]
   internalRefs := [("body:2", "2.2", 3), ("body:2", "2.1", 2), ("body:2", "7.1", 10), ("body:2", "7.2", 11), ("body:2", "13.1", 20), ("body:4", "3", 5), ("body:8", "6", 8), ("body:8", "2", 1), ("body:9", "14", 21), ("body:10", "9", 15), ("body:13.1", "2", 1), ("body:18", "16", 25), ("body:20", "14", 21), ("body:24", "12", 18), ("body:27.1", "48", 40), ("body:27.1", "2", 1), ("body:27.2", "4", 6)]
-  externalRefs := [("body:2", "S-33.1", 305), ("body:2", "I-2.01", 1012), ("body:2.2", "S-33.1", 305), ("body:2.3", "S-33.1", 305), ("body:3", "S-33.1", 305), ("body:4", "S-33.1", 305), ("body:5", "S-33.1", 305), ("body:6", "S-33.1", 305), ("body:7", "S-33.1", 305), ("body:7", "the Income Tax Act (Canada)", 1125), ("body:7.1", "S-33.1", 305), ("body:7.2", "S-33.1", 305), ("body:8", "S-33.1", 305), ("body:8.2", "S-33.1", 305), ("body:9", "S-33.1", 305), ("body:10", "S-33.1", 305), ("body:11", "the Income Tax Act (Canada)", 1125), ("body:11", "S-33.1", 305), ("body:12", "S-33.1", 305), ("body:13", "S-33.1", 305), ("body:13.1", "S-33.1", 305), ("body:14", "S-33.1", 305), ("body:14", "I-2.01", 1012), ("body:15", "S-33.1", 305), ("body:15", "The Business Corporations Act", 1125), ("body:16", "S-33.1", 305), ("body:17", "S-33.1", 305), ("body:18", "S-33.1", 305), ("body:19", "S-33.1", 305), ("body:20", "S-33.1", 305), ("body:21", "S-33.1", 305), ("body:21", "the Income Tax Act (Canada)", 1125), ("body:22", "S-33.1", 305), ("body:22", "the Income Tax Act (Canada)", 1125), ("body:23", "S-33.1", 305), ("body:24", "S-33.1", 305), ("body:25", "S-33.1", 305), ("body:26", "S-33.1", 305), ("body:27", "S-33.1", 305), ("body:27.1", "S-33.1", 305), ("body:27.1", "I-2.01", 1012), ("body:28", "S-33.1", 305)]
+  externalRefs := [("body:2", "S-33.1", 305), ("body:2", "I-2.01", 1010), ("body:2.2", "S-33.1", 305), ("body:2.3", "S-33.1", 305), ("body:3", "S-33.1", 305), ("body:4", "S-33.1", 305), ("body:5", "S-33.1", 305), ("body:6", "S-33.1", 305), ("body:7", "S-33.1", 305), ("body:7", "the Income Tax Act (Canada)", 1123), ("body:7.1", "S-33.1", 305), ("body:7.2", "S-33.1", 305), ("body:8", "S-33.1", 305), ("body:8.2", "S-33.1", 305), ("body:9", "S-33.1", 305), ("body:10", "S-33.1", 305), ("body:11", "the Income Tax Act (Canada)", 1123), ("body:11", "S-33.1", 305), ("body:12", "S-33.1", 305), ("body:13", "S-33.1", 305), ("body:13.1", "S-33.1", 305), ("body:14", "S-33.1", 305), ("body:14", "I-2.01", 1010), ("body:15", "S-33.1", 305), ("body:15", "The Business Corporations Act", 1123), ("body:16", "S-33.1", 305), ("body:17", "S-33.1", 305), ("body:18", "S-33.1", 305), ("body:19", "S-33.1", 305), ("body:20", "S-33.1", 305), ("body:21", "S-33.1", 305), ("body:21", "the Income Tax Act (Canada)", 1123), ("body:22", "S-33.1", 305), ("body:22", "the Income Tax Act (Canada)", 1123), ("body:23", "S-33.1", 305), ("body:24", "S-33.1", 305), ("body:25", "S-33.1", 305), ("body:26", "S-33.1", 305), ("body:27", "S-33.1", 305), ("body:27.1", "S-33.1", 305), ("body:27.1", "I-2.01", 1010), ("body:28", "S-33.1", 305)]
   defRefs := []
 
-theorem instr_825_internalFaults :
-    internalFaults instr_825 = [("body:27.1", "48")] := by decide
-theorem instr_825_externalFaults :
-    externalFaults index instr_825 = [("body:7", "the Income Tax Act (Canada)"), ("body:11", "the Income Tax Act (Canada)"), ("body:15", "The Business Corporations Act"), ("body:21", "the Income Tax Act (Canada)"), ("body:22", "the Income Tax Act (Canada)")] := by decide
-theorem instr_825_defRefFaults :
-    defRefFaults instr_825 = [] := by decide
+theorem instr_823_internalFaults :
+    internalFaults instr_823 = [("body:27.1", "48")] := by decide
+theorem instr_823_externalFaults :
+    externalFaults index instr_823 = [("body:7", "the Income Tax Act (Canada)"), ("body:11", "the Income Tax Act (Canada)"), ("body:15", "The Business Corporations Act"), ("body:21", "the Income Tax Act (Canada)"), ("body:22", "the Income Tax Act (Canada)")] := by decide
+theorem instr_823_defRefFaults :
+    defRefFaults instr_823 = [] := by decide
 
-def instr_826 : Instr where
+def instr_824 : Instr where
   chapter := "S-34 Reg 6"
   title := "Saskatchewan Telecommunications Fees Regulations"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["p:(a)", "def:Act", "p:(b)", "def:corporation", "p:(c)", "def:wireless customer"] }, { ctx := "body", label := "3", subs := [] }, { ctx := "body", label := "4", subs := ["ss:(1)", "ss:(2)"] }]
   defs := ["Act", "corporation", "wireless customer"]
   internalRefs := []
   externalRefs := [("body:2", "S-34", 306), ("body:3", "S-34", 306)]
+  defRefs := []
+
+theorem instr_824_internalFaults :
+    internalFaults instr_824 = [] := by decide
+theorem instr_824_externalFaults :
+    externalFaults index instr_824 = [] := by decide
+theorem instr_824_defRefFaults :
+    defRefFaults instr_824 = [] := by decide
+
+def instr_825 : Instr where
+  chapter := "S-35.001 Reg 1"
+  title := "Saskatchewan Value-added Agriculture Incentive Regulations"
+  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["def:Act", "def:new capital expenditures", "def:qualified person"] }, { ctx := "body", label := "3", subs := ["ss:(1)", "def:new capital expenditures", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "p:(h)", "p:(i)", "p:(j)", "p:(k)", "ss:(2)", "ss:(3)", "ss:(4)", "def:fair market value"] }, { ctx := "body", label := "4", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "ss:(2)"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "6", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "7", subs := ["ss:(1)", "ss:(2)"] }]
+  defs := ["Act", "new capital expenditures", "qualified person", "fair market value"]
+  internalRefs := [("body:2", "3", 2)]
+  externalRefs := [("body:3", "S-35.001", 1064), ("body:4", "S-35.001", 1064), ("body:5", "S-35.001", 1064), ("body:6", "S-35.001", 1064), ("body:7", "S-35.001", 1064)]
+  defRefs := []
+
+theorem instr_825_internalFaults :
+    internalFaults instr_825 = [] := by decide
+theorem instr_825_externalFaults :
+    externalFaults index instr_825 = [] := by decide
+theorem instr_825_defRefFaults :
+    defRefFaults instr_825 = [] := by decide
+
+def instr_826 : Instr where
+  chapter := "S-35.1 Reg 1"
+  title := "SaskEnergy Regulations* Gazette February 2, 2018, eﬀ ective April 1, 2017."
+  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["ss:(1)", "p:(a)", "def:Act", "p:(b)", "def:applicant", "p:(c)", "def:cultivation", "p:(d)", "def:farm cultivation", "p:(e)", "def:ground disturbance", "p:(f)", "def:mechanical excavation", "p:(f.1)", "def:municipality", "p:(g)", "def:service", "p:(h)", "def:site disturbance", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "sp:(v)", "p:(i)", "def:subsidiary", "ss:(2)", "ss:(3)", "def:customer", "ss:(4)", "def:distribution of gas", "def:metering point", "def:oilfield facility system", "def:supply system", "ss:(5)", "def:enhanced oil recovery operation", "def:gas gathering and processing system", "def:TransGas gas transmission pipeline", "def:transportation of gas", "cl:(A)", "cl:(B)", "cl:(C)", "cl:(D)", "cl:(I)"] }, { ctx := "body", label := "3", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)"] }, { ctx := "body", label := "4", subs := ["ss:(1)", "def:discontinue", "ss:(2)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "p:(h)", "p:(i)", "p:(j)"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "6", subs := ["ss:(1)", "def:regulating equipment", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)", "ss:(8)"] }, { ctx := "body", label := "7", subs := ["ss:(1)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "7.1", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "7.2", subs := ["p:(a)", "p:(b)", "p:(c)", "sp:(i)", "sp:(ii)", "sp:(iii)"] }, { ctx := "body", label := "7.3", subs := ["ss:(1)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "13.1", subs := ["ss:(1)", "p:(a)", "def:cost of gas", "p:(b)", "def:delivery service customer", "p:(c)", "def:direct sale customer", "p:(d)", "def:full service customer’", "p:(e)", "def:surcharge base amount", "p:(f)", "def:TransGas energy pool", "ss:(2)", "sp:(i)", "sp:(ii)", "ss:(3)"] }, { ctx := "body", label := "13.2", subs := ["ss:(1)", "p:(a)", "sp:(i)", "sp:(ii)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "13.3", subs := ["ss:(1)", "ss:(1.1)", "ss:(2)"] }, { ctx := "body", label := "13.4", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "13.5", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "13.6", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "ss:(2)"] }, { ctx := "body", label := "13.7", subs := ["ss:(1)", "def:surcharges", "ss:(2)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "13.8", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "13.9", subs := [] }, { ctx := "body", label := "14", subs := [] }]
+  defs := ["Act", "applicant", "cultivation", "farm cultivation", "ground disturbance", "mechanical excavation", "municipality", "service", "site disturbance", "subsidiary", "customer", "distribution of gas", "metering point", "oilfield facility system", "supply system", "enhanced oil recovery operation", "gas gathering and processing system", "TransGas gas transmission pipeline", "transportation of gas", "discontinue", "regulating equipment", "cost of gas", "delivery service customer", "direct sale customer", "full service customer’", "surcharge base amount", "TransGas energy pool", "surcharges"]
+  internalRefs := [("body:2", "13.3", 12), ("body:2", "13.4", 13), ("body:2", "13.5", 14), ("body:2", "6", 5), ("body:4", "5", 4), ("body:5", "4", 3), ("body:6", "7", 6), ("body:13.1", "13.2", 11), ("body:13.3", "13.6", 15), ("body:13.4", "13.6", 15), ("body:13.5", "13.6", 15), ("body:13.6", "13.3", 12), ("body:13.6", "13.4", 13), ("body:13.6", "13.5", 14), ("body:13.7", "13.8", 17), ("body:13.7", "13.3", 12), ("body:13.7", "13.4", 13), ("body:13.7", "13.5", 14)]
+  externalRefs := [("body:2", "S-35.1", 1066), ("body:4", "S-35.1", 1066), ("body:7.1", "S-35.1", 1066), ("body:7.2", "S-35.1", 1066), ("body:13.3", "S-35.1", 1066), ("body:13.4", "S-35.1", 1066), ("body:13.5", "S-35.1", 1066)]
   defRefs := []
 
 theorem instr_826_internalFaults :
@@ -393,12 +425,12 @@ theorem instr_826_defRefFaults :
     defRefFaults instr_826 = [] := by decide
 
 def instr_827 : Instr where
-  chapter := "S-35.001 Reg 1"
-  title := "Saskatchewan Value-added Agriculture Incentive Regulations"
-  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["def:Act", "def:new capital expenditures", "def:qualified person"] }, { ctx := "body", label := "3", subs := ["ss:(1)", "def:new capital expenditures", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "p:(h)", "p:(i)", "p:(j)", "p:(k)", "ss:(2)", "ss:(3)", "ss:(4)", "def:fair market value"] }, { ctx := "body", label := "4", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "ss:(2)"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "6", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "7", subs := ["ss:(1)", "ss:(2)"] }]
-  defs := ["Act", "new capital expenditures", "qualified person", "fair market value"]
-  internalRefs := [("body:2", "3", 2)]
-  externalRefs := [("body:3", "S-35.001", 1066), ("body:4", "S-35.001", 1066), ("body:5", "S-35.001", 1066), ("body:6", "S-35.001", 1066), ("body:7", "S-35.001", 1066)]
+  chapter := "S-42.2 Reg 7"
+  title := "Securities Commission (Disclosure of Personal Information)"
+  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["def:recipient", "p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "3", subs := ["ss:(1)", "p:(a)", "sp:(i)", "sp:(ii)", "p:(b)", "p:(c)", "p:(d)", "cl:(A)", "cl:(B)", "p:(e)", "ss:(2)"] }, { ctx := "body", label := "4", subs := [] }, { ctx := "body", label := "5", subs := [] }]
+  defs := ["recipient"]
+  internalRefs := []
+  externalRefs := [("body:3", "S-42.2", 309)]
   defRefs := []
 
 theorem instr_827_internalFaults :
@@ -409,38 +441,6 @@ theorem instr_827_defRefFaults :
     defRefFaults instr_827 = [] := by decide
 
 def instr_828 : Instr where
-  chapter := "S-35.1 Reg 1"
-  title := "SaskEnergy Regulations* Gazette February 2, 2018, eﬀ ective April 1, 2017."
-  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["ss:(1)", "p:(a)", "def:Act", "p:(b)", "def:applicant", "p:(c)", "def:cultivation", "p:(d)", "def:farm cultivation", "p:(e)", "def:ground disturbance", "p:(f)", "def:mechanical excavation", "p:(f.1)", "def:municipality", "p:(g)", "def:service", "p:(h)", "def:site disturbance", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "sp:(v)", "p:(i)", "def:subsidiary", "ss:(2)", "ss:(3)", "def:customer", "ss:(4)", "def:distribution of gas", "def:metering point", "def:oilfield facility system", "def:supply system", "ss:(5)", "def:enhanced oil recovery operation", "def:gas gathering and processing system", "def:TransGas gas transmission pipeline", "def:transportation of gas", "cl:(A)", "cl:(B)", "cl:(C)", "cl:(D)", "cl:(I)"] }, { ctx := "body", label := "3", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)"] }, { ctx := "body", label := "4", subs := ["ss:(1)", "def:discontinue", "ss:(2)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "p:(h)", "p:(i)", "p:(j)"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "6", subs := ["ss:(1)", "def:regulating equipment", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)", "ss:(8)"] }, { ctx := "body", label := "7", subs := ["ss:(1)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "7.1", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "7.2", subs := ["p:(a)", "p:(b)", "p:(c)", "sp:(i)", "sp:(ii)", "sp:(iii)"] }, { ctx := "body", label := "7.3", subs := ["ss:(1)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "13.1", subs := ["ss:(1)", "p:(a)", "def:cost of gas", "p:(b)", "def:delivery service customer", "p:(c)", "def:direct sale customer", "p:(d)", "def:full service customer’", "p:(e)", "def:surcharge base amount", "p:(f)", "def:TransGas energy pool", "ss:(2)", "sp:(i)", "sp:(ii)", "ss:(3)"] }, { ctx := "body", label := "13.2", subs := ["ss:(1)", "p:(a)", "sp:(i)", "sp:(ii)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "13.3", subs := ["ss:(1)", "ss:(1.1)", "ss:(2)"] }, { ctx := "body", label := "13.4", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "13.5", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "13.6", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "ss:(2)"] }, { ctx := "body", label := "13.7", subs := ["ss:(1)", "def:surcharges", "ss:(2)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "13.8", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "13.9", subs := [] }, { ctx := "body", label := "14", subs := [] }]
-  defs := ["Act", "applicant", "cultivation", "farm cultivation", "ground disturbance", "mechanical excavation", "municipality", "service", "site disturbance", "subsidiary", "customer", "distribution of gas", "metering point", "oilfield facility system", "supply system", "enhanced oil recovery operation", "gas gathering and processing system", "TransGas gas transmission pipeline", "transportation of gas", "discontinue", "regulating equipment", "cost of gas", "delivery service customer", "direct sale customer", "full service customer’", "surcharge base amount", "TransGas energy pool", "surcharges"]
-  internalRefs := [("body:2", "13.3", 12), ("body:2", "13.4", 13), ("body:2", "13.5", 14), ("body:2", "6", 5), ("body:4", "5", 4), ("body:5", "4", 3), ("body:6", "7", 6), ("body:13.1", "13.2", 11), ("body:13.3", "13.6", 15), ("body:13.4", "13.6", 15), ("body:13.5", "13.6", 15), ("body:13.6", "13.3", 12), ("body:13.6", "13.4", 13), ("body:13.6", "13.5", 14), ("body:13.7", "13.8", 17), ("body:13.7", "13.3", 12), ("body:13.7", "13.4", 13), ("body:13.7", "13.5", 14)]
-  externalRefs := [("body:2", "S-35.1", 1068), ("body:4", "S-35.1", 1068), ("body:7.1", "S-35.1", 1068), ("body:7.2", "S-35.1", 1068), ("body:13.3", "S-35.1", 1068), ("body:13.4", "S-35.1", 1068), ("body:13.5", "S-35.1", 1068)]
-  defRefs := []
-
-theorem instr_828_internalFaults :
-    internalFaults instr_828 = [] := by decide
-theorem instr_828_externalFaults :
-    externalFaults index instr_828 = [] := by decide
-theorem instr_828_defRefFaults :
-    defRefFaults instr_828 = [] := by decide
-
-def instr_829 : Instr where
-  chapter := "S-42.2 Reg 7"
-  title := "Securities Commission (Disclosure of Personal Information)"
-  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["def:recipient", "p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "3", subs := ["ss:(1)", "p:(a)", "sp:(i)", "sp:(ii)", "p:(b)", "p:(c)", "p:(d)", "cl:(A)", "cl:(B)", "p:(e)", "ss:(2)"] }, { ctx := "body", label := "4", subs := [] }, { ctx := "body", label := "5", subs := [] }]
-  defs := ["recipient"]
-  internalRefs := []
-  externalRefs := [("body:3", "S-42.2", 309)]
-  defRefs := []
-
-theorem instr_829_internalFaults :
-    internalFaults instr_829 = [] := by decide
-theorem instr_829_externalFaults :
-    externalFaults index instr_829 = [] := by decide
-theorem instr_829_defRefFaults :
-    defRefFaults instr_829 = [] := by decide
-
-def instr_830 : Instr where
   chapter := "S-42.2 Reg 5"
   title := "Regulations, 2008 Securities Commission (Local Instruments) Regulations"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "p:(h)", "p:(i)", "p:(j)", "p:(k)", "p:(l)"] }, { ctx := "body", label := "3", subs := [] }, { ctx := "sch1", label := "1", subs := ["p:(a)", "def:Act", "p:(b)", "def:Commission regulation", "p:(c)", "def:the regulations"] }, { ctx := "sch1", label := "2", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "sch2", label := "1", subs := ["p:(a)", "def:Act", "p:(b)", "def:Commission", "p:(c)", "def:deposit agent", "p:(d)", "def:Director", "p:(e)", "def:financial institution", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "sp:(v)", "sp:(vi)", "p:(f)", "def:GIC exemption", "p:(g)", "p:(h)", "def:official", "p:(i)", "def:registered", "p:(j)", "def:registered deposit agent", "p:(k)", "def:salesperson"] }, { ctx := "sch2", label := "2", subs := [] }, { ctx := "sch2", label := "3", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)"] }, { ctx := "sch2", label := "4", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "sp:(i)", "sp:(ii)", "sp:(iii)", "p:(e)", "p:(f)"] }, { ctx := "sch2", label := "5", subs := ["p:(a)", "p:(b)"] }, { ctx := "sch2", label := "6", subs := ["p:(a)", "p:(b)"] }, { ctx := "sch2", label := "7", subs := ["p:(a)", "p:(b)"] }, { ctx := "sch2", label := "8", subs := [] }, { ctx := "sch2", label := "9", subs := ["p:(a)", "p:(b)"] }, { ctx := "sch2", label := "10", subs := [] }, { ctx := "sch2", label := "11", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)", "sp:(i)", "sp:(ii)", "ss:(8)", "ss:(9)", "ss:(10)", "ss:(11)"] }, { ctx := "sch2", label := "12", subs := ["ss:(1)", "def:change of control", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)"] }, { ctx := "sch2", label := "13", subs := ["p:(a)", "p:(b)"] }, { ctx := "sch2", label := "14", subs := [] }, { ctx := "sch2", label := "15", subs := [] }, { ctx := "sch2", label := "16", subs := [] }, { ctx := "sch2", label := "17", subs := ["p:(a)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "sp:(v)", "sp:(vi)", "p:(b)"] }, { ctx := "sch2", label := "18", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)"] }, { ctx := "sch2", label := "19", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "p:(h)", "p:(i)", "p:(j)", "p:(k)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)"] }, { ctx := "sch2", label := "20", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "sp:(i)", "sp:(ii)", "ss:(2)", "p:(e)", "ss:(3)"] }, { ctx := "sch2", label := "21", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "ss:(2)"] }, { ctx := "sch2", label := "22", subs := [] }, { ctx := "sch2", label := "23", subs := [] }, { ctx := "sch2", label := "24", subs := [] }, { ctx := "sch2", label := "25", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "ss:(3)", "ss:(4)"] }, { ctx := "sch2", label := "26", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)", "p:(c)", "ss:(4)"] }, { ctx := "sch2", label := "27", subs := ["p:(a)", "p:(b)"] }, { ctx := "sch2", label := "28", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)"] }, { ctx := "sch2", label := "29", subs := ["p:(a)", "p:(b)", "sp:(i)", "sp:(ii)"] }, { ctx := "sch2", label := "30", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "ss:(2)", "ss:(3)"] }, { ctx := "sch2", label := "31", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "sch2", label := "32", subs := [] }, { ctx := "sch2", label := "33", subs := [] }, { ctx := "sch10", label := "1", subs := ["p:(a)", "def:Act", "p:(b)", "def:Commission regulation", "p:(c)", "def:the regulations"] }, { ctx := "sch10", label := "2", subs := [] }, { ctx := "sch10", label := "3", subs := [] }, { ctx := "sch10", label := "4", subs := [] }]
@@ -449,14 +449,14 @@ def instr_830 : Instr where
   externalRefs := [("sch1:1", "S-42.2", 309), ("sch2:1", "S-42.2", 309), ("sch10:1", "S-42.2", 309), ("sch10:2", "S-42.2", 309), ("sch10:3", "S-42.2", 309)]
   defRefs := []
 
-theorem instr_830_internalFaults :
-    internalFaults instr_830 = [("sch2:1", "2.34")] := by decide
-theorem instr_830_externalFaults :
-    externalFaults index instr_830 = [] := by decide
-theorem instr_830_defRefFaults :
-    defRefFaults instr_830 = [] := by decide
+theorem instr_828_internalFaults :
+    internalFaults instr_828 = [("sch2:1", "2.34")] := by decide
+theorem instr_828_externalFaults :
+    externalFaults index instr_828 = [] := by decide
+theorem instr_828_defRefFaults :
+    defRefFaults instr_828 = [] := by decide
 
-def instr_831 : Instr where
+def instr_829 : Instr where
   chapter := "S-42.2 Reg 2"
   title := "Securities Commission (Regulation Procedures) Regulations"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["p:(a)", "def:Act", "p:(b)", "def:Commission regulations", "p:(c)", "def:publish"] }, { ctx := "body", label := "3", subs := [] }, { ctx := "body", label := "4", subs := [] }, { ctx := "body", label := "5", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "sp:(i)", "sp:(ii)"] }, { ctx := "body", label := "6", subs := ["p:(a)", "p:(b)", "p:(c)", "sp:(i)", "sp:(ii)"] }, { ctx := "body", label := "7", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "ss:(3)", "ss:(4)", "ss:(5)"] }, { ctx := "body", label := "8", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "9", subs := ["ss:(1)", "p:(a)", "sp:(i)", "sp:(ii)", "sp:(iii)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "ss:(2)"] }, { ctx := "body", label := "10", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "11", subs := ["ss:(1)", "def:certified", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)", "ss:(4)"] }, { ctx := "body", label := "12", subs := ["ss:(1)", "ss:(2)"] }]
@@ -465,14 +465,14 @@ def instr_831 : Instr where
   externalRefs := [("body:2", "S-42.2", 309), ("body:4", "S-42.2", 309), ("body:9", "S-42.2", 309)]
   defRefs := []
 
-theorem instr_831_internalFaults :
-    internalFaults instr_831 = [("body:4", "154")] := by decide
-theorem instr_831_externalFaults :
-    externalFaults index instr_831 = [] := by decide
-theorem instr_831_defRefFaults :
-    defRefFaults instr_831 = [] := by decide
+theorem instr_829_internalFaults :
+    internalFaults instr_829 = [("body:4", "154")] := by decide
+theorem instr_829_externalFaults :
+    externalFaults index instr_829 = [] := by decide
+theorem instr_829_defRefFaults :
+    defRefFaults instr_829 = [] := by decide
 
-def instr_832 : Instr where
+def instr_830 : Instr where
   chapter := "S-42.2 Reg 1"
   title := "Securities Regulations"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["ss:(1)", "def:Act", "def:ETF facts document", "def:Form", "def:fund facts document", "def:MTN Program", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)"] }, { ctx := "body", label := "3", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)"] }, { ctx := "body", label := "4", subs := [] }, { ctx := "body", label := "5", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)"] }, { ctx := "body", label := "6", subs := [] }, { ctx := "body", label := "7", subs := [] }, { ctx := "body", label := "8", subs := [] }, { ctx := "body", label := "9", subs := [] }, { ctx := "body", label := "10", subs := [] }, { ctx := "body", label := "11", subs := [] }, { ctx := "body", label := "12", subs := [] }, { ctx := "body", label := "13", subs := [] }, { ctx := "body", label := "14", subs := [] }, { ctx := "body", label := "14.1", subs := [] }, { ctx := "body", label := "15", subs := [] }, { ctx := "body", label := "16", subs := [] }, { ctx := "body", label := "17", subs := [] }, { ctx := "body", label := "18", subs := [] }, { ctx := "body", label := "19", subs := [] }, { ctx := "body", label := "20", subs := [] }, { ctx := "body", label := "21", subs := [] }, { ctx := "body", label := "22", subs := [] }, { ctx := "body", label := "23", subs := ["ss:(1)", "p:(a)", "p:(b)", "sp:(i)", "sp:(ii)", "sp:(iii)", "ss:(2)"] }, { ctx := "body", label := "23.1", subs := [] }, { ctx := "body", label := "24", subs := [] }, { ctx := "body", label := "25", subs := [] }, { ctx := "body", label := "26", subs := [] }, { ctx := "body", label := "27", subs := [] }, { ctx := "body", label := "28", subs := [] }, { ctx := "body", label := "29", subs := [] }, { ctx := "body", label := "30", subs := [] }, { ctx := "body", label := "31", subs := [] }, { ctx := "body", label := "32", subs := [] }, { ctx := "body", label := "32.1", subs := [] }, { ctx := "body", label := "33", subs := [] }, { ctx := "body", label := "34", subs := [] }, { ctx := "body", label := "34.1", subs := [] }, { ctx := "body", label := "35", subs := [] }, { ctx := "body", label := "35.1", subs := [] }, { ctx := "body", label := "35.2", subs := [] }, { ctx := "body", label := "36", subs := [] }, { ctx := "body", label := "37", subs := [] }, { ctx := "body", label := "38", subs := [] }, { ctx := "body", label := "39", subs := [] }, { ctx := "body", label := "40", subs := [] }, { ctx := "body", label := "41", subs := [] }, { ctx := "body", label := "42", subs := [] }, { ctx := "body", label := "43", subs := [] }, { ctx := "body", label := "44", subs := [] }, { ctx := "body", label := "45", subs := [] }, { ctx := "body", label := "46", subs := [] }, { ctx := "body", label := "47", subs := [] }, { ctx := "body", label := "48", subs := [] }, { ctx := "body", label := "49", subs := [] }, { ctx := "body", label := "50", subs := [] }, { ctx := "body", label := "51", subs := [] }, { ctx := "body", label := "52", subs := [] }, { ctx := "body", label := "53", subs := [] }, { ctx := "body", label := "54", subs := [] }, { ctx := "body", label := "55", subs := [] }, { ctx := "body", label := "56", subs := [] }, { ctx := "body", label := "57", subs := [] }, { ctx := "body", label := "58", subs := [] }, { ctx := "body", label := "59", subs := [] }, { ctx := "body", label := "145", subs := [] }, { ctx := "body", label := "167", subs := [] }, { ctx := "body", label := "168", subs := [] }, { ctx := "body", label := "171", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "173.1", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)", "p:(c)", "ss:(4)", "ss:(5)", "ss:(6)"] }, { ctx := "body", label := "173.2", subs := [] }, { ctx := "body", label := "173.3", subs := ["p:(a)", "def:market capitalization", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "sp:(v)", "sp:(vi)", "sp:(vii)", "p:(b)", "def:principal market", "p:(c)", "def:trading price", "cl:(A)", "cl:(B)", "cl:(C)", "cl:(D)"] }, { ctx := "body", label := "173.4", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)"] }, { ctx := "body", label := "174", subs := [] }, { ctx := "body", label := "175", subs := ["p:(a)", "sp:(i)", "sp:(ii)", "p:(b)", "p:(c)", "p:(d)"] }, { ctx := "body", label := "175.1", subs := [] }, { ctx := "body", label := "175.2", subs := [] }, { ctx := "body", label := "176", subs := ["ss:(1)", "ss:(2)", "ss:(3)"] }, { ctx := "sch1", label := "1", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)"] }, { ctx := "sch1", label := "2", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "p:(c)", "ss:(3)", "ss:(4)", "ss:(5)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "sp:(v)", "sp:(vi)", "p:(c.1)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "p:(h)", "p:(i)", "p:(j)", "p:(k)", "p:(l)", "p:(m)", "p:(n)", "p:(o)"] }, { ctx := "sch1", label := "3", subs := [] }, { ctx := "sch1", label := "4", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "sp:(v)", "sp:(vi)", "p:(f)", "p:(g)", "p:(h)", "p:(i)"] }, { ctx := "sch1", label := "5", subs := ["p:(a)", "p:(b)", "sp:(i)", "sp:(ii)", "p:(c)", "p:(d)"] }, { ctx := "sch1", label := "6", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)"] }, { ctx := "sch1", label := "7", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)"] }]
@@ -481,14 +481,14 @@ def instr_832 : Instr where
   externalRefs := [("body:3", "S-42.2", 309), ("body:5", "S-42.2", 309), ("body:23", "S-42.2", 309), ("body:46", "S-42.2", 309), ("body:167", "S-42.2", 309), ("body:168", "S-42.2", 309), ("body:173.1", "S-42.2", 309), ("body:173.2", "S-42.2", 309), ("body:173.4", "S-42.2", 309), ("body:174", "S-42.2", 309), ("sch1:4", "S-42.2", 309), ("sch1:5", "S-42.2", 309), ("sch1:6", "S-42.2", 309)]
   defRefs := []
 
-theorem instr_832_internalFaults :
-    internalFaults instr_832 = [("body:173.4", "2.8"), ("body:173.4", "4.1"), ("body:173.4", "4.5"), ("body:173.4", "4.8"), ("body:173.4", "4.11"), ("sch1:2", "8.18"), ("sch1:2", "8.26"), ("sch1:2", "2.3"), ("sch1:2", "2.9"), ("sch1:4", "2.42"), ("sch1:4", "2.1")] := by decide
-theorem instr_832_externalFaults :
-    externalFaults index instr_832 = [] := by decide
-theorem instr_832_defRefFaults :
-    defRefFaults instr_832 = [] := by decide
+theorem instr_830_internalFaults :
+    internalFaults instr_830 = [("body:173.4", "2.8"), ("body:173.4", "4.1"), ("body:173.4", "4.5"), ("body:173.4", "4.8"), ("body:173.4", "4.11"), ("sch1:2", "8.18"), ("sch1:2", "8.26"), ("sch1:2", "2.3"), ("sch1:2", "2.9"), ("sch1:4", "2.42"), ("sch1:4", "2.1")] := by decide
+theorem instr_830_externalFaults :
+    externalFaults index instr_830 = [] := by decide
+theorem instr_830_defRefFaults :
+    defRefFaults instr_830 = [] := by decide
 
-def instr_833 : Instr where
+def instr_831 : Instr where
   chapter := "S-50 Reg 1"
   title := "Slot Machine Regulations"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["def:peace officer"] }, { ctx := "body", label := "3", subs := [] }, { ctx := "body", label := "4", subs := [] }, { ctx := "body", label := "5", subs := [] }, { ctx := "body", label := "6", subs := [] }]
@@ -497,30 +497,30 @@ def instr_833 : Instr where
   externalRefs := []
   defRefs := []
 
-theorem instr_833_internalFaults :
-    internalFaults instr_833 = [] := by decide
-theorem instr_833_externalFaults :
-    externalFaults index instr_833 = [] := by decide
-theorem instr_833_defRefFaults :
-    defRefFaults instr_833 = [] := by decide
+theorem instr_831_internalFaults :
+    internalFaults instr_831 = [] := by decide
+theorem instr_831_externalFaults :
+    externalFaults index instr_831 = [] := by decide
+theorem instr_831_defRefFaults :
+    defRefFaults instr_831 = [] := by decide
 
-def instr_834 : Instr where
+def instr_832 : Instr where
   chapter := "S-50.12 Reg 1"
   title := "Small Claims Regulations, 2017/ Règlement de 2017sur les"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["def:Act", "def:claim", "def:Form"] }, { ctx := "body", label := "3", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)"] }, { ctx := "body", label := "4", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "ss:(2)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "6", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)", "ss:(4)"] }, { ctx := "body", label := "7", subs := [] }, { ctx := "body", label := "8", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)", "ss:(8)", "ss:(9)", "ss:(10)", "ss:(11)", "ss:(12)", "ss:(13)"] }, { ctx := "body", label := "9", subs := [] }, { ctx := "body", label := "10", subs := ["ss:(1)", "ss:(2)"] }]
   defs := ["Act", "claim", "Form"]
   internalRefs := []
-  externalRefs := [("body:3", "S-50.12", 1070), ("body:4", "S-50.12", 1070), ("body:6", "S-50.12", 1070), ("body:8", "S-50.12", 1070), ("body:10", "S-50.12", 1070)]
+  externalRefs := [("body:3", "S-50.12", 1068), ("body:4", "S-50.12", 1068), ("body:6", "S-50.12", 1068), ("body:8", "S-50.12", 1068), ("body:10", "S-50.12", 1068)]
   defRefs := []
 
-theorem instr_834_internalFaults :
-    internalFaults instr_834 = [] := by decide
-theorem instr_834_externalFaults :
-    externalFaults index instr_834 = [] := by decide
-theorem instr_834_defRefFaults :
-    defRefFaults instr_834 = [] := by decide
+theorem instr_832_internalFaults :
+    internalFaults instr_832 = [] := by decide
+theorem instr_832_externalFaults :
+    externalFaults index instr_832 = [] := by decide
+theorem instr_832_defRefFaults :
+    defRefFaults instr_832 = [] := by decide
 
-def instr_835 : Instr where
+def instr_833 : Instr where
   chapter := "S-52 Reg 1"
   title := "Snowmobile Regulations, 1998"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["p:(a)", "def:Act", "p:(b)", "def:Crown", "sp:(i)", "sp:(ii)", "p:(c)", "def:province", "p:(d)", "def:reciprocal agreement"] }, { ctx := "body", label := "3", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)"] }, { ctx := "body", label := "4", subs := ["ss:(1)", "p:(a)", "def:safety course", "sp:(i)", "sp:(ii)", "cl:(A)", "cl:(B)", "sp:(iii)", "p:(b)", "def:signed card or certificate", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "def:accompanied and
@@ -528,103 +528,135 @@ supervised", "ss:(2)"] }, { ctx := "body", label := "6", subs := [] }, { ctx := 
   defs := ["Act", "Crown", "province", "reciprocal agreement", "safety course", "signed card or certificate", "accompanied and
 supervised", "snowmobile year"]
   internalRefs := [("body:2", "6.3", 9), ("body:6.2", "12", 22), ("body:6.7", "6.8", 16), ("body:6.9", "6.81", 17)]
-  externalRefs := [("body:3", "S-52", 314), ("body:4", "S-52", 314), ("body:5", "S-52", 314), ("body:6.2", "S-52", 314), ("body:6.2", "the Constitution Act, 1982", 1125), ("body:6.21", "S-52", 314), ("body:6.3", "S-52", 314), ("body:6.52", "S-52", 314), ("body:6.52", "T-18.1", 332), ("body:6.6", "S-52", 314), ("body:6.81", "S-52", 314), ("body:6.9", "S-52", 314)]
+  externalRefs := [("body:3", "S-52", 314), ("body:4", "S-52", 314), ("body:5", "S-52", 314), ("body:6.2", "S-52", 314), ("body:6.2", "the Constitution Act, 1982", 1123), ("body:6.21", "S-52", 314), ("body:6.3", "S-52", 314), ("body:6.52", "S-52", 314), ("body:6.52", "T-18.1", 332), ("body:6.6", "S-52", 314), ("body:6.81", "S-52", 314), ("body:6.9", "S-52", 314)]
   defRefs := []
 
-theorem instr_835_internalFaults :
-    internalFaults instr_835 = [("body:6.2", "12")] := by decide
-theorem instr_835_externalFaults :
-    externalFaults index instr_835 = [("body:6.2", "the Constitution Act, 1982")] := by decide
-theorem instr_835_defRefFaults :
-    defRefFaults instr_835 = [] := by decide
+theorem instr_833_internalFaults :
+    internalFaults instr_833 = [("body:6.2", "12")] := by decide
+theorem instr_833_externalFaults :
+    externalFaults index instr_833 = [("body:6.2", "the Constitution Act, 1982")] := by decide
+theorem instr_833_defRefFaults :
+    defRefFaults instr_833 = [] := by decide
 
-def instr_836 : Instr where
+def instr_834 : Instr where
   chapter := "S-56.01 Reg 1"
   title := "SPECIAL PAYMENT (DEPENDENT SPOUSES) ACT - Repealed Special Payment (Dependent Spouses) Regulations"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["def:Act"] }, { ctx := "body", label := "3", subs := ["p:(a)", "p:(b)"] }]
   defs := ["Act"]
   internalRefs := []
-  externalRefs := [("body:3", "S-56.01", 1125), ("body:3", "The Workers’ Compensation General Regulations, 1985", 1125)]
+  externalRefs := [("body:3", "S-56.01", 1123), ("body:3", "The Workers’ Compensation General Regulations, 1985", 1123)]
   defRefs := []
 
-theorem instr_836_internalFaults :
-    internalFaults instr_836 = [] := by decide
-theorem instr_836_externalFaults :
-    externalFaults index instr_836 = [("body:3", "S-56.01"), ("body:3", "The Workers’ Compensation General Regulations, 1985")] := by decide
-theorem instr_836_defRefFaults :
-    defRefFaults instr_836 = [] := by decide
+theorem instr_834_internalFaults :
+    internalFaults instr_834 = [] := by decide
+theorem instr_834_externalFaults :
+    externalFaults index instr_834 = [("body:3", "S-56.01"), ("body:3", "The Workers’ Compensation General Regulations, 1985")] := by decide
+theorem instr_834_defRefFaults :
+    defRefFaults instr_834 = [] := by decide
 
-def instr_837 : Instr where
+def instr_835 : Instr where
   chapter := "S-61.1 Reg 3"
   title := "Lender-fi nanced Saskatchewan Student Loans Regulations"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["ss:(1)", "p:(a)", "def:Act", "p:(b)", "p:(c)", "p:(d)", "def:Canada Student Financial Assistance Loan", "p:(e)", "def:Class A loan", "sp:(i)", "sp:(ii)", "sp:(iii)", "p:(f)", "def:Class B loan", "p:(g)", "def:consolidate", "p:(h)", "def:course", "p:(i)", "def:enrolled", "p:(j)", "def:family unit", "sp:(iv)", "p:(k)", "def:full-time", "p:(l)", "def:in default", "p:(m)", "def:interest-free certificate", "p:(n)", "def:interest-free status", "p:(o)", "def:interest relief", "p:(p)", "def:lender", "p:(q)", "def:lender-financed Saskatchewan Student Loan", "p:(r)", "def:loan certificate", "p:(r.1)", "def:monthly payment", "p:(s)", "def:parent", "p:(t)", "def:period of study end date", "p:(t.1)", "def:permanent disability", "p:(t.2)", "def:persistent or prolonged disability", "p:(u)", "def:program", "p:(v)", "def:risk premium", "p:(w)", "def:risk-sharing agreement", "p:(x)", "def:Saskatchewan Student Loan", "p:(x.1)", "def:Saskatchewan Student Loans assignment agreement", "p:(y)", "def:short course", "p:(z)", "def:sponsor", "def:spouse", "def:student", "def:table", "ss:(2)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "3", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "4", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "5", subs := ["p:(a)", "p:(b)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "p:(c)", "p:(d)"] }, { ctx := "body", label := "6", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "p:(c)", "p:(d)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "7", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "8", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "8.1", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "9", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "10", subs := ["ss:(1)", "p:(a)", "p:(b)", "sp:(i)", "sp:(ii)", "p:(c)", "ss:(2)"] }, { ctx := "body", label := "11", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "p:(c)", "ss:(3)"] }, { ctx := "body", label := "12", subs := ["p:(a)", "sp:(i)", "sp:(ii)", "p:(b)"] }, { ctx := "body", label := "13", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "14", subs := [] }, { ctx := "body", label := "15", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "ss:(2)"] }, { ctx := "body", label := "16", subs := [] }, { ctx := "body", label := "17", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)"] }, { ctx := "body", label := "18", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "19", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)"] }, { ctx := "body", label := "20", subs := [] }, { ctx := "body", label := "21", subs := ["ss:(1)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "22", subs := [] }, { ctx := "body", label := "23", subs := [] }, { ctx := "body", label := "24", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "25", subs := ["ss:(1)", "p:(a)", "def:actual monthly income", "p:(b)", "def:maximum monthly income", "p:(c)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)", "ss:(8)", "ss:(9)", "ss:(10)", "ss:(11)", "ss:(12)"] }, { ctx := "body", label := "25.1", subs := ["ss:(1)", "p:(a)", "def:monthly family income", "p:(b)", "def:monthly family income ceiling", "ss:(2)", "ss:(3)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "sp:(v)", "ss:(4)", "ss:(5)", "ss:(6)", "p:(c)"] }, { ctx := "body", label := "25.2", subs := ["ss:(1)", "def:severe permanent disability", "p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "25.21", subs := [] }, { ctx := "body", label := "25.3", subs := ["p:(a)", "sp:(i)", "sp:(ii)", "sp:(iii)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "26", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "ss:(2)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "27", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "28", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "29", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)"] }, { ctx := "body", label := "30", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "31", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "32", subs := [] }, { ctx := "body", label := "32.01", subs := [] }, { ctx := "body", label := "32.1", subs := ["p:(a)", "def:Part III loan", "sp:(i)", "sp:(ii)", "p:(b)", "def:prime rate", "p:(c)", "def:start date"] }, { ctx := "body", label := "32.2", subs := [] }, { ctx := "body", label := "32.3", subs := [] }, { ctx := "body", label := "32.4", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)", "ss:(4)"] }, { ctx := "body", label := "32.5", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)", "ss:(4)", "sp:(i)", "sp:(ii)"] }, { ctx := "body", label := "32.6", subs := [] }, { ctx := "body", label := "32.7", subs := [] }, { ctx := "body", label := "32.71", subs := ["p:(a)", "def:Part IV loan", "p:(b)", "def:start date"] }, { ctx := "body", label := "32.72", subs := [] }, { ctx := "body", label := "32.73", subs := [] }, { ctx := "body", label := "32.74", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "32.75", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "33", subs := [] }, { ctx := "sch1", label := "0", subs := [] }, { ctx := "sch1", label := "25.01", subs := [] }, { ctx := "sch1", label := "50.01", subs := [] }, { ctx := "sch1", label := "75.01", subs := [] }, { ctx := "sch1", label := "100.01", subs := [] }, { ctx := "sch1", label := "125.01", subs := [] }, { ctx := "sch1", label := "150.01", subs := [] }, { ctx := "sch1", label := "175.01", subs := [] }, { ctx := "sch1", label := "200.01", subs := [] }, { ctx := "sch1", label := "225.01", subs := [] }, { ctx := "sch1", label := "250.01", subs := [] }, { ctx := "sch1", label := "275.01", subs := [] }, { ctx := "sch1", label := "300.01", subs := [] }, { ctx := "sch1", label := "325.01", subs := [] }, { ctx := "sch1", label := "350.01", subs := [] }, { ctx := "sch1", label := "375.01", subs := [] }, { ctx := "sch1", label := "400.01", subs := [] }, { ctx := "sch1", label := "425.01", subs := [] }]
   defs := ["Act", "Canada Student Financial Assistance Loan", "Class A loan", "Class B loan", "consolidate", "course", "enrolled", "family unit", "full-time", "in default", "interest-free certificate", "interest-free status", "interest relief", "lender", "lender-financed Saskatchewan Student Loan", "loan certificate", "monthly payment", "parent", "period of study end date", "permanent disability", "persistent or prolonged disability", "program", "risk premium", "risk-sharing agreement", "Saskatchewan Student Loan", "Saskatchewan Student Loans assignment agreement", "short course", "sponsor", "spouse", "student", "table", "actual monthly income", "maximum monthly income", "monthly family income", "monthly family income ceiling", "severe permanent disability", "Part III loan", "prime rate", "start date", "Part IV loan"]
   internalRefs := [("body:8.1", "9", 9), ("body:8.1", "10", 10), ("body:9", "6", 5), ("body:11", "9", 9), ("body:11", "10", 10), ("body:12", "10", 10), ("body:21", "25", 25), ("body:31", "30", 34), ("body:32.4", "32.5", 42), ("body:32.6", "32.5", 42), ("body:32.74", "32.75", 49)]
-  externalRefs := [("body:2", "S-61.1", 319), ("body:25.2", "the Canada Pension Plan Regulations", 1125), ("body:32.01", "L-16.1", 175)]
+  externalRefs := [("body:2", "S-61.1", 319), ("body:25.2", "the Canada Pension Plan Regulations", 1123), ("body:32.01", "L-16.1", 175)]
   defRefs := []
 
-theorem instr_837_internalFaults :
-    internalFaults instr_837 = [] := by decide
-theorem instr_837_externalFaults :
-    externalFaults index instr_837 = [("body:25.2", "the Canada Pension Plan Regulations")] := by decide
-theorem instr_837_defRefFaults :
-    defRefFaults instr_837 = [] := by decide
+theorem instr_835_internalFaults :
+    internalFaults instr_835 = [] := by decide
+theorem instr_835_externalFaults :
+    externalFaults index instr_835 = [("body:25.2", "the Canada Pension Plan Regulations")] := by decide
+theorem instr_835_defRefFaults :
+    defRefFaults instr_835 = [] := by decide
 
-def instr_838 : Instr where
+def instr_836 : Instr where
   chapter := "S-61.1 Reg 1"
   title := "Saskatchewan Student Direct Loans Regulations"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["ss:(1)", "p:(a)", "def:Act", "p:(b)", "def:borrower", "p:(c)", "def:Canada direct loan", "p:(d)", "def:certificate of eligibility", "p:(e)", "def:consolidation", "p:(f)", "p:(g)", "def:designated educational institution", "p:(h)", "def:enrolled", "sp:(i)", "sp:(ii)", "p:(i)", "def:family unit", "sp:(iii)", "sp:(iv)", "p:(j)", "def:full-time student", "p:(k)", "def:in default", "p:(l)", "p:(m)", "def:interest-free certificate", "p:(n)", "def:interest free status", "p:(n.1)", "def:ministry", "p:(o)", "p:(p)", "p:(q)", "def:parent", "p:(r)", "def:past Saskatchewan student loan", "p:(s)", "def:period of study end date", "p:(t)", "def:period of study start date", "p:(u)", "def:permanent disability", "p:(u.1)", "def:persistent or prolonged disability", "p:(v)", "def:prime rate", "p:(v.1)", "def:private Canadian training school outside Saskatchewan", "sp:(v)", "sp:(vi)", "sp:(vii)", "sp:(viii)", "sp:(ix)", "p:(v.2)", "def:private vocational school", "p:(w)", "def:program of studies", "sp:(x)", "def:provincial loan agreement", "p:(y)", "def:Saskatchewan student direct loan", "p:(z)", "def:sponsor", "def:spouse", "def:study period", "ss:(2)", "ss:(2.1)", "ss:(3)"] }, { ctx := "body", label := "3", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "sp:(i)", "sp:(ii)"] }, { ctx := "body", label := "4", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "sp:(i)", "sp:(ii)", "sp:(iii)", "ss:(2)"] }, { ctx := "body", label := "4.01", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "4.1", subs := ["ss:(1)", "def:Saskatchewan Health Services card", "ss:(2)"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)", "p:(c)"] }, { ctx := "body", label := "5.1", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)"] }, { ctx := "body", label := "6", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "7", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)", "ss:(8)"] }, { ctx := "body", label := "8", subs := [] }, { ctx := "body", label := "9", subs := [] }, { ctx := "body", label := "10", subs := ["p:(a)", "sp:(i)", "sp:(ii)", "p:(b)"] }, { ctx := "body", label := "11", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)", "ss:(4)", "sp:(i)", "sp:(ii)"] }, { ctx := "body", label := "12", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)", "p:(c)", "ss:(4)"] }, { ctx := "body", label := "13", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)", "ss:(4)", "ss:(5)"] }, { ctx := "body", label := "14", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "15", subs := [] }, { ctx := "body", label := "16", subs := ["ss:(1)", "def:severe permanent disability", "p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "16.1", subs := [] }, { ctx := "body", label := "16.2", subs := ["ss:(1)", "def:medical leave", "def:parental leave", "def:period of postponement of repayment", "ss:(2)", "ss:(3)", "ss:(4)", "p:(a)", "p:(b)"] }, { ctx := "body", label := "17", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)", "ss:(4)", "ss:(5)"] }, { ctx := "body", label := "18", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "sp:(i)", "sp:(ii)", "p:(d)", "ss:(2)", "cl:(A)", "cl:(B)", "sp:(iii)", "sp:(iv)", "sp:(v)", "ss:(3)"] }, { ctx := "body", label := "19", subs := ["ss:(1)", "p:(a)", "sp:(i)", "sp:(ii)", "sp:(iii)", "p:(b)", "p:(c)", "ss:(2)"] }, { ctx := "body", label := "19.1", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)", "p:(c)", "ss:(4)", "ss:(5)"] }, { ctx := "body", label := "19.2", subs := [] }, { ctx := "body", label := "20", subs := [] }]
   defs := ["Act", "borrower", "Canada direct loan", "certificate of eligibility", "consolidation", "designated educational institution", "enrolled", "family unit", "full-time student", "in default", "interest-free certificate", "interest free status", "ministry", "parent", "past Saskatchewan student loan", "period of study end date", "period of study start date", "permanent disability", "persistent or prolonged disability", "prime rate", "private Canadian training school outside Saskatchewan", "private vocational school", "program of studies", "provincial loan agreement", "Saskatchewan student direct loan", "sponsor", "spouse", "study period", "Saskatchewan Health Services card", "severe permanent disability", "medical leave", "parental leave", "period of postponement of repayment"]
   internalRefs := [("body:2", "18", 22), ("body:2", "11", 13), ("body:4.01", "4", 3), ("body:5", "3", 2), ("body:5.1", "5", 6), ("body:6", "5.1", 7), ("body:10", "12", 14), ("body:10", "5", 6), ("body:10", "7", 9), ("body:10", "5.1", 7), ("body:11", "12", 14), ("body:12", "10", 12), ("body:12", "11", 13), ("body:16.2", "9", 11)]
-  externalRefs := [("body:4.1", "The Department of Health Act", 1125), ("body:16", "the Canada Pension Plan Regulations", 1125), ("body:18", "the Canada Student Financial Assistance Act", 1125), ("body:19.2", "L-16.1", 175)]
+  externalRefs := [("body:4.1", "The Department of Health Act", 1123), ("body:16", "the Canada Pension Plan Regulations", 1123), ("body:18", "the Canada Student Financial Assistance Act", 1123), ("body:19.2", "L-16.1", 175)]
   defRefs := []
 
-theorem instr_838_internalFaults :
-    internalFaults instr_838 = [] := by decide
-theorem instr_838_externalFaults :
-    externalFaults index instr_838 = [("body:4.1", "The Department of Health Act"), ("body:16", "the Canada Pension Plan Regulations"), ("body:18", "the Canada Student Financial Assistance Act")] := by decide
-theorem instr_838_defRefFaults :
-    defRefFaults instr_838 = [] := by decide
+theorem instr_836_internalFaults :
+    internalFaults instr_836 = [] := by decide
+theorem instr_836_externalFaults :
+    externalFaults index instr_836 = [("body:4.1", "The Department of Health Act"), ("body:16", "the Canada Pension Plan Regulations"), ("body:18", "the Canada Student Financial Assistance Act")] := by decide
+theorem instr_836_defRefFaults :
+    defRefFaults instr_836 = [] := by decide
 
-def instr_839 : Instr where
+def instr_837 : Instr where
   chapter := "S-61.1 Reg 5"
   title := "Student Assistance and Student Aid Fund Regulations, 2001"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["ss:(1)", "p:(a)", "def:Act", "p:(b)", "def:Canada Student Loan", "p:(c)", "def:educational institution", "sp:(i)", "sp:(ii)", "p:(d)", "def:family unit", "sp:(iii)", "sp:(iv)", "p:(e)", "p:(f)", "def:monthly family income", "p:(g)", "def:monthly payment", "p:(h)", "def:period of study end date", "p:(i)", "def:Saskatchewan student loan", "p:(j)", "def:spouse", "p:(k)", "def:student", "p:(l)", "def:table", "ss:(2)"] }, { ctx := "body", label := "3", subs := [] }, { ctx := "body", label := "4", subs := [] }, { ctx := "body", label := "5", subs := ["ss:(1)", "p:(a)", "p:(b)", "sp:(i)", "sp:(ii)", "p:(c)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)"] }, { ctx := "body", label := "6", subs := ["ss:(1)", "p:(a)", "p:(a.1)", "p:(b)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "cl:(A)", "cl:(B)", "ss:(6)", "ss:(7)", "ss:(8)", "ss:(9)", "p:(c)"] }, { ctx := "body", label := "7", subs := ["ss:(1)", "def:monthly family income ceiling", "ss:(2)", "ss:(3)", "p:(a)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "sp:(v)", "p:(b)", "ss:(4)", "ss:(5)", "ss:(6)", "p:(c)"] }, { ctx := "body", label := "8", subs := ["ss:(1)", "def:severe permanent disability", "p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "8.1", subs := [] }, { ctx := "body", label := "9", subs := ["p:(a)", "sp:(i)", "sp:(ii)", "sp:(iii)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "10", subs := ["p:(a)", "sp:(i)", "sp:(ii)", "sp:(iii)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "10.1", subs := [] }, { ctx := "body", label := "11", subs := [] }]
   defs := ["Act", "Canada Student Loan", "educational institution", "family unit", "monthly family income", "monthly payment", "period of study end date", "Saskatchewan student loan", "spouse", "student", "table", "monthly family income ceiling", "severe permanent disability"]
   internalRefs := [("body:5", "10", 10), ("body:5", "3", 2), ("body:5", "6", 5)]
-  externalRefs := [("body:2", "S-61.1", 319), ("body:8", "the Canada Pension Plan Regulations", 1125), ("body:10.1", "L-16.1", 175)]
+  externalRefs := [("body:2", "S-61.1", 319), ("body:8", "the Canada Pension Plan Regulations", 1123), ("body:10.1", "L-16.1", 175)]
   defRefs := []
 
-theorem instr_839_internalFaults :
-    internalFaults instr_839 = [] := by decide
-theorem instr_839_externalFaults :
-    externalFaults index instr_839 = [("body:8", "the Canada Pension Plan Regulations")] := by decide
-theorem instr_839_defRefFaults :
-    defRefFaults instr_839 = [] := by decide
+theorem instr_837_internalFaults :
+    internalFaults instr_837 = [] := by decide
+theorem instr_837_externalFaults :
+    externalFaults index instr_837 = [("body:8", "the Canada Pension Plan Regulations")] := by decide
+theorem instr_837_defRefFaults :
+    defRefFaults instr_837 = [] := by decide
 
-def instr_840 : Instr where
+def instr_838 : Instr where
   chapter := "S-63.1 Reg 2"
   title := "Fine Option Program Regulations, 2026 Summary Oﬀ ences Procedure Regulations, 1991 July 1, 2023."
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["p:(a)", "def:Act", "p:(b)", "def:ticket", "p:(c)", "def:ticket offence", "p:(d)", "def:voluntary payment offence"] }, { ctx := "body", label := "3", subs := [] }, { ctx := "body", label := "4", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "p:(h)", "p:(h.1)", "sp:(i)", "sp:(ii)", "p:(i)", "p:(j)", "p:(k)", "p:(l)", "p:(m)", "p:(n)", "p:(o)", "p:(p)", "p:(q)", "p:(r)", "p:(s)", "p:(t)", "p:(u)", "p:(v)", "p:(w)", "p:(x)", "p:(y)", "p:(z)"] }, { ctx := "body", label := "4.1", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "5", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "p:(h)", "p:(i)", "p:(j)", "p:(k)", "p:(l)", "p:(m)", "p:(n)", "p:(o)", "p:(p)", "p:(q)", "p:(r)", "p:(s)", "p:(t)", "p:(u)", "p:(v)", "p:(w)", "p:(x)", "p:(y)", "p:(z)", "sp:(ii)", "p:(vv)", "sp:(xx)"] }, { ctx := "body", label := "6", subs := ["p:(a)", "p:(b)", "p:(c)", "sp:(i)", "sp:(ii)"] }, { ctx := "body", label := "6.1", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "7", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "8", subs := ["p:(a)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "sp:(v)", "sp:(vi)", "sp:(vii)", "sp:(viii)", "sp:(ix)", "sp:(x)", "sp:(xi)", "sp:(xii)", "sp:(xiii)", "sp:(xiv)", "sp:(xv)", "sp:(xvi)", "sp:(xvii)", "sp:(xviii)", "sp:(xix)", "sp:(xx)", "p:(xxi)", "p:(xxii)", "p:(xxiii)", "p:(xxiv)", "p:(xxv)", "p:(xxvi)", "p:(xxvii)", "p:(xxviii)", "p:(xxix)", "p:(xxx)", "p:(xxxi)", "p:(xxxii)", "p:(xxxiii)", "p:(xxxiv)", "p:(xxxv)", "p:(xxxvi)", "p:(xxxvii)", "p:(xxxviii)", "p:(xxxix)", "p:(l)", "p:(b)", "cl:(A)", "p:(A.1)", "cl:(B)", "cl:(C)", "cl:(D)", "cl:(E)", "cl:(F)", "cl:(G)", "cl:(H)"] }, { ctx := "body", label := "9", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)"] }, { ctx := "body", label := "9.1", subs := [] }, { ctx := "body", label := "10", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "p:(c)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "p:(d)", "p:(e)", "p:(f)", "p:(g)"] }, { ctx := "body", label := "11", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)"] }, { ctx := "body", label := "12", subs := ["ss:(1)", "p:(a)", "sp:(i)", "sp:(ii)", "sp:(iii)", "p:(b)", "ss:(1.1)", "ss:(2)", "ss:(3)", "p:(c)", "p:(d)", "ss:(4)"] }, { ctx := "body", label := "12.1", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "12.2", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)", "ss:(4)"] }, { ctx := "body", label := "12.21", subs := ["ss:(1)", "ss:(2)", "ss:(2.1)", "ss:(2.2)", "ss:(3)"] }, { ctx := "body", label := "12.3", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "ss:(2)"] }, { ctx := "body", label := "12.4", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)", "p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "12.5", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)", "ss:(4)"] }, { ctx := "body", label := "13", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "p:(c)", "p:(d)", "ss:(3)", "sp:(i)", "sp:(ii)", "ss:(4)"] }, { ctx := "body", label := "14", subs := ["ss:(1)", "ss:(1.1)", "ss:(2)"] }, { ctx := "body", label := "14.1", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "15", subs := [] }, { ctx := "body", label := "16", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(3.1)", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)"] }, { ctx := "body", label := "17", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)"] }, { ctx := "body", label := "17.01", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "17.1", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)", "ss:(3)", "sp:(i)", "sp:(ii)", "sp:(iii)"] }, { ctx := "body", label := "18", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)"] }, { ctx := "body", label := "19", subs := ["ss:(1)", "p:(a)", "def:fiscal year", "p:(b)", "def:municipality", "ss:(2)", "sp:(i)", "sp:(ii)", "ss:(3)", "ss:(3.1)", "ss:(4)", "def:fine imposed"] }, { ctx := "body", label := "19.1", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "19.2", subs := ["ss:(1)", "def:court", "def:court date", "p:(a)", "p:(b)", "p:(c)", "def:emergency period", "ss:(2)", "sp:(i)", "sp:(ii)", "ss:(3)", "ss:(4)", "ss:(5)"] }, { ctx := "body", label := "20", subs := [] }, { ctx := "sch8", label := "6", subs := [] }, { ctx := "sch8", label := "7", subs := [] }, { ctx := "sch8", label := "8", subs := [] }, { ctx := "sch8", label := "9", subs := [] }, { ctx := "sch8", label := "10", subs := [] }, { ctx := "sch8", label := "11", subs := [] }, { ctx := "sch8", label := "28", subs := [] }, { ctx := "sch8", label := "29", subs := [] }, { ctx := "sch8", label := "30", subs := [] }, { ctx := "sch8", label := "31", subs := [] }, { ctx := "sch8", label := "32", subs := [] }, { ctx := "sch8", label := "33", subs := [] }, { ctx := "sch8", label := "34", subs := [] }, { ctx := "sch8", label := "35", subs := [] }, { ctx := "sch8", label := "36", subs := [] }, { ctx := "sch8", label := "37", subs := [] }, { ctx := "sch8", label := "38", subs := [] }, { ctx := "sch8", label := "39", subs := [] }, { ctx := "sch8", label := "40", subs := [] }, { ctx := "sch8", label := "41", subs := [] }, { ctx := "sch8", label := "42", subs := [] }, { ctx := "sch8", label := "43", subs := [] }, { ctx := "sch8", label := "44", subs := [] }, { ctx := "sch8", label := "60.1", subs := [] }, { ctx := "sch8", label := "61", subs := [] }, { ctx := "sch8", label := "62", subs := [] }, { ctx := "sch8", label := "63", subs := [] }, { ctx := "sch8", label := "64", subs := [] }, { ctx := "sch8", label := "7", subs := ["p:(a)", "p:(b)"] }, { ctx := "sch8", label := "996-6666", subs := [] }, { ctx := "sch8", label := "6.2", subs := ["p:(a)", "p:(b)"] }, { ctx := "sch8", label := "10", subs := [] }, { ctx := "sch8", label := "12", subs := [] }, { ctx := "sch8", label := "13", subs := [] }, { ctx := "sch8", label := "14", subs := [] }, { ctx := "sch8", label := "15", subs := [] }, { ctx := "sch8", label := "16", subs := [] }, { ctx := "sch8", label := "17", subs := [] }, { ctx := "sch8", label := "18", subs := [] }, { ctx := "sch8", label := "19", subs := [] }, { ctx := "sch8", label := "20", subs := [] }, { ctx := "sch8", label := "21", subs := [] }, { ctx := "sch8", label := "10", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "sch8", label := "3", subs := [] }, { ctx := "sch8", label := "4", subs := [] }, { ctx := "sch8", label := "5", subs := [] }, { ctx := "sch9", label := "6", subs := [] }, { ctx := "sch9", label := "7", subs := [] }, { ctx := "sch9", label := "8", subs := [] }, { ctx := "sch9", label := "9", subs := [] }, { ctx := "sch9", label := "10", subs := [] }, { ctx := "sch9", label := "11", subs := [] }, { ctx := "sch9", label := "12", subs := [] }, { ctx := "sch9", label := "13", subs := [] }, { ctx := "sch9", label := "14", subs := [] }, { ctx := "sch9", label := "15", subs := [] }, { ctx := "sch9", label := "16", subs := [] }, { ctx := "sch9", label := "17", subs := [] }, { ctx := "sch9", label := "18", subs := [] }, { ctx := "sch9", label := "32", subs := [] }, { ctx := "sch9", label := "33", subs := [] }, { ctx := "sch9", label := "34", subs := [] }, { ctx := "sch9", label := "35", subs := [] }, { ctx := "sch9", label := "36", subs := [] }, { ctx := "sch9", label := "37", subs := [] }, { ctx := "sch9", label := "38", subs := [] }, { ctx := "sch9", label := "39", subs := [] }, { ctx := "sch9", label := "40", subs := [] }, { ctx := "sch9", label := "41", subs := [] }, { ctx := "sch9", label := "42", subs := [] }, { ctx := "sch9", label := "43", subs := [] }, { ctx := "sch9", label := "44", subs := [] }, { ctx := "sch9", label := "45", subs := [] }, { ctx := "sch9", label := "46", subs := [] }, { ctx := "sch9", label := "47", subs := [] }, { ctx := "sch9", label := "65", subs := [] }, { ctx := "sch9", label := "66", subs := [] }, { ctx := "sch9", label := "67", subs := [] }, { ctx := "sch9", label := "68", subs := [] }, { ctx := "sch9", label := "69", subs := [] }, { ctx := "sch9", label := "70", subs := [] }, { ctx := "sch9", label := "71", subs := [] }, { ctx := "sch9", label := "72", subs := [] }, { ctx := "sch9", label := "73", subs := [] }, { ctx := "sch9", label := "74", subs := [] }, { ctx := "sch9", label := "75", subs := [] }, { ctx := "sch9", label := "76", subs := [] }, { ctx := "sch9", label := "77", subs := [] }, { ctx := "sch9", label := "78", subs := [] }, { ctx := "sch9", label := "79", subs := [] }, { ctx := "sch9", label := "80", subs := [] }, { ctx := "sch9", label := "81", subs := [] }, { ctx := "sch9", label := "82", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "sch9", label := "15", subs := [] }, { ctx := "sch9", label := "19", subs := [] }, { ctx := "sch9", label := "20", subs := [] }, { ctx := "sch9", label := "21", subs := [] }, { ctx := "sch9", label := "22", subs := [] }, { ctx := "sch9", label := "22.1", subs := [] }, { ctx := "sch9", label := "23", subs := [] }, { ctx := "sch9", label := "24", subs := [] }, { ctx := "sch9", label := "25", subs := [] }, { ctx := "sch9", label := "26", subs := [] }, { ctx := "sch9", label := "27", subs := [] }, { ctx := "sch9", label := "28", subs := [] }, { ctx := "sch9", label := "29", subs := [] }, { ctx := "sch9", label := "30", subs := [] }, { ctx := "sch9", label := "48", subs := [] }, { ctx := "sch9", label := "49", subs := [] }, { ctx := "sch9", label := "50", subs := [] }, { ctx := "sch9", label := "51", subs := [] }, { ctx := "sch9", label := "52", subs := [] }, { ctx := "sch9", label := "53", subs := [] }, { ctx := "sch9", label := "54", subs := [] }, { ctx := "sch9", label := "55", subs := [] }, { ctx := "sch9", label := "56", subs := [] }, { ctx := "sch9", label := "57", subs := [] }, { ctx := "sch9", label := "58", subs := [] }, { ctx := "sch9", label := "59", subs := [] }, { ctx := "sch9", label := "60", subs := ["p:(b)", "p:(i)", "sp:(ii)"] }, { ctx := "sch9", label := "5", subs := [] }, { ctx := "sch10", label := "6", subs := [] }, { ctx := "sch10", label := "7", subs := [] }, { ctx := "sch10", label := "8", subs := [] }, { ctx := "sch10", label := "9", subs := [] }, { ctx := "sch10", label := "10", subs := [] }, { ctx := "sch10", label := "11", subs := [] }, { ctx := "sch10", label := "26", subs := [] }, { ctx := "sch10", label := "27", subs := [] }, { ctx := "sch10", label := "28", subs := [] }, { ctx := "sch10", label := "29", subs := [] }, { ctx := "sch10", label := "30", subs := [] }, { ctx := "sch10", label := "31", subs := [] }, { ctx := "sch10", label := "32", subs := [] }, { ctx := "sch10", label := "2", subs := [] }, { ctx := "sch10", label := "3", subs := [] }, { ctx := "sch10", label := "4", subs := [] }, { ctx := "sch10", label := "5", subs := [] }, { ctx := "sch11", label := "6", subs := [] }, { ctx := "sch11", label := "7", subs := [] }, { ctx := "sch11", label := "8", subs := [] }, { ctx := "sch11", label := "16", subs := [] }, { ctx := "sch11", label := "17", subs := [] }, { ctx := "sch11", label := "18", subs := [] }, { ctx := "sch11", label := "19", subs := [] }, { ctx := "sch11", label := "20", subs := [] }, { ctx := "sch11", label := "23", subs := [] }, { ctx := "sch11", label := "24", subs := [] }, { ctx := "sch11", label := "25", subs := [] }, { ctx := "sch11", label := "13", subs := [] }, { ctx := "sch11", label := "14", subs := [] }, { ctx := "sch11", label := "15", subs := [] }, { ctx := "sch11", label := "21", subs := [] }, { ctx := "sch11", label := "22", subs := [] }, { ctx := "sch11", label := "26", subs := [] }, { ctx := "sch11", label := "27", subs := [] }, { ctx := "sch11", label := "37", subs := [] }, { ctx := "sch11", label := "38", subs := [] }, { ctx := "sch11", label := "39", subs := [] }, { ctx := "sch11", label := "40", subs := [] }, { ctx := "sch11", label := "41", subs := [] }, { ctx := "sch11", label := "42", subs := [] }, { ctx := "sch11", label := "43", subs := [] }, { ctx := "sch11", label := "9", subs := [] }, { ctx := "sch11", label := "10", subs := [] }, { ctx := "sch11", label := "11", subs := [] }, { ctx := "sch11", label := "12", subs := [] }, { ctx := "sch11", label := "28", subs := [] }, { ctx := "sch11", label := "29", subs := [] }, { ctx := "sch11", label := "30", subs := [] }, { ctx := "sch11", label := "31", subs := [] }, { ctx := "sch11", label := "32", subs := [] }, { ctx := "sch11", label := "33", subs := [] }, { ctx := "sch11", label := "34", subs := [] }, { ctx := "sch11", label := "35", subs := [] }, { ctx := "sch11", label := "36", subs := [] }, { ctx := "sch11", label := "8", subs := [] }, { ctx := "sch11", label := "24", subs := [] }, { ctx := "sch11", label := "50", subs := [] }, { ctx := "sch11", label := "51", subs := [] }, { ctx := "sch11", label := "52", subs := [] }, { ctx := "sch11", label := "53", subs := [] }, { ctx := "sch11", label := "54", subs := [] }, { ctx := "sch11", label := "55", subs := [] }, { ctx := "sch11", label := "56", subs := [] }, { ctx := "sch11", label := "57", subs := [] }, { ctx := "sch11", label := "58", subs := [] }, { ctx := "sch11", label := "59", subs := [] }, { ctx := "sch11", label := "60", subs := [] }, { ctx := "sch11", label := "61", subs := [] }, { ctx := "sch11", label := "62", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "sch11", label := "3", subs := [] }, { ctx := "sch11", label := "4", subs := [] }, { ctx := "sch11", label := "5", subs := [] }, { ctx := "sch12", label := "6", subs := [] }, { ctx := "sch12", label := "7", subs := [] }, { ctx := "sch12", label := "8", subs := [] }, { ctx := "sch12", label := "9", subs := [] }, { ctx := "sch12", label := "10", subs := [] }, { ctx := "sch12", label := "11", subs := [] }, { ctx := "sch12", label := "12", subs := [] }, { ctx := "sch12", label := "13", subs := [] }, { ctx := "sch12", label := "4", subs := [] }, { ctx := "sch12", label := "5", subs := [] }, { ctx := "sch13", label := "6", subs := [] }, { ctx := "sch13", label := "7", subs := [] }, { ctx := "sch13", label := "8", subs := [] }, { ctx := "sch13", label := "9", subs := [] }, { ctx := "sch13", label := "10", subs := [] }, { ctx := "sch13", label := "11", subs := [] }, { ctx := "sch13", label := "12", subs := [] }, { ctx := "sch13", label := "13", subs := [] }, { ctx := "sch13", label := "14", subs := [] }, { ctx := "sch13", label := "15", subs := [] }, { ctx := "sch13", label := "16", subs := [] }, { ctx := "sch13", label := "17", subs := [] }, { ctx := "sch13", label := "375", subs := [] }, { ctx := "sch13", label := "1", subs := [] }, { ctx := "sch13", label := "2", subs := [] }, { ctx := "sch13", label := "3", subs := [] }, { ctx := "sch13", label := "4", subs := [] }, { ctx := "sch13", label := "5", subs := [] }, { ctx := "sch14", label := "6", subs := [] }, { ctx := "sch14", label := "7", subs := [] }, { ctx := "sch14", label := "8", subs := [] }, { ctx := "sch14", label := "9", subs := [] }, { ctx := "sch14", label := "10", subs := [] }, { ctx := "sch14", label := "11", subs := [] }, { ctx := "sch14", label := "12", subs := [] }, { ctx := "sch14", label := "13", subs := [] }, { ctx := "sch14", label := "14", subs := [] }, { ctx := "sch14", label := "15", subs := [] }, { ctx := "sch14", label := "16", subs := [] }, { ctx := "sch14", label := "17", subs := [] }, { ctx := "sch14", label := "18", subs := [] }, { ctx := "sch14", label := "19", subs := [] }, { ctx := "sch14", label := "20", subs := [] }, { ctx := "sch14", label := "1", subs := [] }, { ctx := "sch14", label := "2", subs := [] }, { ctx := "sch14", label := "3", subs := [] }, { ctx := "sch14", label := "4", subs := [] }, { ctx := "sch14", label := "5", subs := [] }, { ctx := "sch15", label := "6", subs := [] }, { ctx := "sch15", label := "7", subs := [] }, { ctx := "sch15", label := "8", subs := [] }, { ctx := "sch15", label := "9", subs := [] }, { ctx := "sch15", label := "10", subs := [] }, { ctx := "sch15", label := "11", subs := [] }, { ctx := "sch15", label := "12", subs := [] }, { ctx := "sch15", label := "13", subs := [] }, { ctx := "sch15", label := "14", subs := [] }, { ctx := "sch15", label := "15", subs := [] }, { ctx := "sch15", label := "16", subs := [] }, { ctx := "sch15", label := "17", subs := [] }, { ctx := "sch15", label := "18", subs := [] }, { ctx := "sch15", label := "19", subs := [] }, { ctx := "sch15", label := "20", subs := [] }, { ctx := "sch15", label := "21", subs := [] }, { ctx := "sch15", label := "22", subs := [] }, { ctx := "sch15", label := "23", subs := [] }, { ctx := "sch15", label := "24", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "sch15", label := "21", subs := [] }]
   defs := ["Act", "ticket", "ticket offence", "voluntary payment offence", "fiscal year", "municipality", "fine imposed", "court", "court date", "emergency period"]
   internalRefs := [("body:2", "8", 9), ("body:2", "5", 5), ("body:2", "6", 6), ("body:5", "6", 6), ("body:6", "9", 10), ("body:6.1", "5", 5), ("body:6.1", "6", 6), ("body:6.1", "8", 9), ("body:7", "5", 5), ("body:7", "6", 6), ("body:9", "6", 6), ("body:10", "6", 6), ("body:10", "5", 5), ("body:12", "273", 296), ("body:12", "9", 10), ("body:12.1", "12.4", 19), ("body:12.1", "12.2", 16), ("body:12.21", "12.1", 15), ("body:12.21", "12.2", 16), ("body:12.3", "12.1", 15), ("body:12.3", "12.2", 16), ("body:12.4", "12.3", 18), ("body:12.5", "12.3", 18), ("body:14.1", "6", 6), ("body:19", "13", 21), ("body:19", "14", 22), ("body:19.1", "19", 30)]
-  externalRefs := [("body:4", "F-19.1", 992), ("body:4", "N-3.1", 206), ("body:4", "F-23.21", 995), ("body:4", "T-15.001", 329), ("body:4", "R-22.01", 278), ("body:4", "The Alcohol and Gaming Regulation", 1125), ("body:4", "T-14.1", 328), ("body:4", "E-10.22", 96), ("body:4", "A-34", 24), ("body:4", "C-4.01", 939), ("body:4", "C-6.2", 946), ("body:4", "The Collection Agents Act", 1125), ("body:4", "D-28", 75), ("body:4", "The Film and Video Classification Act, 2016", 1125), ("body:4", "C-30.2", 50), ("body:4", "The Sale of Training Courses Act", 1125), ("body:4", "U-6.1", 1084), ("body:4", "C-43.2", 61), ("body:4", "S-15.1", 289), ("body:5", "S-63.1", 320), ("body:6", "T-18.1", 332), ("body:7", "S-63.1", 320), ("body:8", "T-18.1", 332), ("body:9", "S-63.1", 320), ("body:9.1", "S-63.1", 320), ("body:10", "S-63.1", 320), ("body:12", "T-18.1", 332), ("body:12", "S-63.1", 320), ("body:12.3", "S-63.1", 320), ("body:13", "S-63.1", 320), ("body:14", "S-63.1", 320), ("body:14.1", "The Vehicle Administration Act", 1125), ("body:14.1", "the Criminal Code", 1125), ("body:16", "S-63.1", 320), ("body:17", "S-63.1", 320), ("body:17.1", "P-1.1 Reg 6", 691), ("body:18", "S-63.1", 320), ("body:19", "S-63.1", 320), ("body:19", "T-18.1", 332), ("body:19", "T-18.1 Reg 10", 867), ("body:19.2", "S-63.1", 320), ("body:19.2", "P-37.1", 251)]
+  externalRefs := [("body:4", "F-19.1", 990), ("body:4", "N-3.1", 206), ("body:4", "F-23.21", 993), ("body:4", "T-15.001", 329), ("body:4", "R-22.01", 278), ("body:4", "The Alcohol and Gaming Regulation", 1123), ("body:4", "T-14.1", 328), ("body:4", "E-10.22", 96), ("body:4", "A-34", 24), ("body:4", "C-4.01", 937), ("body:4", "C-6.2", 944), ("body:4", "The Collection Agents Act", 1123), ("body:4", "D-28", 75), ("body:4", "The Film and Video Classification Act, 2016", 1123), ("body:4", "C-30.2", 50), ("body:4", "The Sale of Training Courses Act", 1123), ("body:4", "U-6.1", 1082), ("body:4", "C-43.2", 61), ("body:4", "S-15.1", 289), ("body:5", "S-63.1", 320), ("body:6", "T-18.1", 332), ("body:7", "S-63.1", 320), ("body:8", "T-18.1", 332), ("body:9", "S-63.1", 320), ("body:9.1", "S-63.1", 320), ("body:10", "S-63.1", 320), ("body:12", "T-18.1", 332), ("body:12", "S-63.1", 320), ("body:12.3", "S-63.1", 320), ("body:13", "S-63.1", 320), ("body:14", "S-63.1", 320), ("body:14.1", "The Vehicle Administration Act", 1123), ("body:14.1", "the Criminal Code", 1123), ("body:16", "S-63.1", 320), ("body:17", "S-63.1", 320), ("body:17.1", "P-1.1 Reg 6", 689), ("body:18", "S-63.1", 320), ("body:19", "S-63.1", 320), ("body:19", "T-18.1", 332), ("body:19", "T-18.1 Reg 10", 865), ("body:19.2", "S-63.1", 320), ("body:19.2", "P-37.1", 251)]
   defRefs := []
 
-theorem instr_840_internalFaults :
-    internalFaults instr_840 = [("body:12", "273")] := by decide
-theorem instr_840_externalFaults :
-    externalFaults index instr_840 = [("body:4", "The Alcohol and Gaming Regulation"), ("body:4", "The Collection Agents Act"), ("body:4", "The Film and Video Classification Act, 2016"), ("body:4", "The Sale of Training Courses Act"), ("body:14.1", "The Vehicle Administration Act"), ("body:14.1", "the Criminal Code")] := by decide
-theorem instr_840_defRefFaults :
-    defRefFaults instr_840 = [] := by decide
+theorem instr_838_internalFaults :
+    internalFaults instr_838 = [("body:12", "273")] := by decide
+theorem instr_838_externalFaults :
+    externalFaults index instr_838 = [("body:4", "The Alcohol and Gaming Regulation"), ("body:4", "The Collection Agents Act"), ("body:4", "The Film and Video Classification Act, 2016"), ("body:4", "The Sale of Training Courses Act"), ("body:14.1", "The Vehicle Administration Act"), ("body:14.1", "the Criminal Code")] := by decide
+theorem instr_838_defRefFaults :
+    defRefFaults instr_838 = [] := by decide
 
-def instr_841 : Instr where
+def instr_839 : Instr where
   chapter := "S-64 Reg 10"
   title := "DirectWEST Publishers Ltd. Designation Regulations, 1996"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["def:Act"] }, { ctx := "body", label := "3", subs := [] }]
   defs := ["Act"]
   internalRefs := []
   externalRefs := [("body:3", "S-64", 321)]
+  defRefs := []
+
+theorem instr_839_internalFaults :
+    internalFaults instr_839 = [] := by decide
+theorem instr_839_externalFaults :
+    externalFaults index instr_839 = [] := by decide
+theorem instr_839_defRefFaults :
+    defRefFaults instr_839 = [] := by decide
+
+def instr_840 : Instr where
+  chapter := "S-64 Reg 7"
+  title := "District Health Boards Designation Regulations"
+  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["p:(a)", "def:Act", "p:(b)", "def:district health board"] }, { ctx := "body", label := "3", subs := [] }]
+  defs := ["Act", "district health board"]
+  internalRefs := []
+  externalRefs := [("body:3", "S-64", 321)]
+  defRefs := []
+
+theorem instr_840_internalFaults :
+    internalFaults instr_840 = [] := by decide
+theorem instr_840_externalFaults :
+    externalFaults index instr_840 = [] := by decide
+theorem instr_840_defRefFaults :
+    defRefFaults instr_840 = [] := by decide
+
+def instr_841 : Instr where
+  chapter := "S-64 Reg 12"
+  title := "Early Retirement Option Regulations"
+  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["def:Act"] }, { ctx := "body", label := "1992-94", subs := [] }, { ctx := "body", label := "3", subs := ["def:day"] }, { ctx := "body", label := "4", subs := ["def:date"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "ss:(2)"] }]
+  defs := ["Act", "day", "date"]
+  internalRefs := []
+  externalRefs := [("body:3", "S-64", 321), ("body:4", "S-64", 321)]
   defRefs := []
 
 theorem instr_841_internalFaults :
@@ -635,10 +667,10 @@ theorem instr_841_defRefFaults :
     defRefFaults instr_841 = [] := by decide
 
 def instr_842 : Instr where
-  chapter := "S-64 Reg 7"
-  title := "District Health Boards Designation Regulations"
-  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["p:(a)", "def:Act", "p:(b)", "def:district health board"] }, { ctx := "body", label := "3", subs := [] }]
-  defs := ["Act", "district health board"]
+  chapter := "S-64 Reg 11"
+  title := "Saskatchewan Trade and Export Partnership Inc. Designation"
+  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["def:Act"] }, { ctx := "body", label := "3", subs := [] }]
+  defs := ["Act"]
   internalRefs := []
   externalRefs := [("body:3", "S-64", 321)]
   defRefs := []
@@ -651,38 +683,6 @@ theorem instr_842_defRefFaults :
     defRefFaults instr_842 = [] := by decide
 
 def instr_843 : Instr where
-  chapter := "S-64 Reg 12"
-  title := "Early Retirement Option Regulations"
-  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["def:Act"] }, { ctx := "body", label := "1992-94", subs := [] }, { ctx := "body", label := "3", subs := ["def:day"] }, { ctx := "body", label := "4", subs := ["def:date"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "ss:(2)"] }]
-  defs := ["Act", "day", "date"]
-  internalRefs := []
-  externalRefs := [("body:3", "S-64", 321), ("body:4", "S-64", 321)]
-  defRefs := []
-
-theorem instr_843_internalFaults :
-    internalFaults instr_843 = [] := by decide
-theorem instr_843_externalFaults :
-    externalFaults index instr_843 = [] := by decide
-theorem instr_843_defRefFaults :
-    defRefFaults instr_843 = [] := by decide
-
-def instr_844 : Instr where
-  chapter := "S-64 Reg 11"
-  title := "Saskatchewan Trade and Export Partnership Inc. Designation"
-  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["def:Act"] }, { ctx := "body", label := "3", subs := [] }]
-  defs := ["Act"]
-  internalRefs := []
-  externalRefs := [("body:3", "S-64", 321)]
-  defRefs := []
-
-theorem instr_844_internalFaults :
-    internalFaults instr_844 = [] := by decide
-theorem instr_844_externalFaults :
-    externalFaults index instr_844 = [] := by decide
-theorem instr_844_defRefFaults :
-    defRefFaults instr_844 = [] := by decide
-
-def instr_845 : Instr where
   chapter := "S-64 Reg 9"
   title := "SaskEnergy Incorporated Designation Regulations"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["p:(a)", "def:Act", "p:(b)", "def:Public Employees (Government Contributory) Superannuation
@@ -693,30 +693,30 @@ Plan", "SaskEnergy Incorporated"]
   externalRefs := [("body:2", "S-64", 321), ("body:3", "S-64", 321), ("body:5", "S-64", 321)]
   defRefs := []
 
-theorem instr_845_internalFaults :
-    internalFaults instr_845 = [] := by decide
-theorem instr_845_externalFaults :
-    externalFaults index instr_845 = [] := by decide
-theorem instr_845_defRefFaults :
-    defRefFaults instr_845 = [] := by decide
+theorem instr_843_internalFaults :
+    internalFaults instr_843 = [] := by decide
+theorem instr_843_externalFaults :
+    externalFaults index instr_843 = [] := by decide
+theorem instr_843_defRefFaults :
+    defRefFaults instr_843 = [] := by decide
 
-def instr_846 : Instr where
+def instr_844 : Instr where
   chapter := "S-64 Reg 2"
   title := "Superannuation Acts Uniform Regulations"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["p:(a)", "def:Act", "p:(b)", "def:board", "p:(c)", "def:employee", "p:(d)", "def:superannuate", "p:(e)", "def:superannuation Act", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "sp:(v)", "sp:(vi)", "p:(f)", "def:superannuation allowance"] }, { ctx := "body", label := "2.1", subs := [] }, { ctx := "body", label := "3", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "4", subs := [] }, { ctx := "body", label := "5", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)"] }, { ctx := "body", label := "6", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "p:(c)", "ss:(3)"] }, { ctx := "body", label := "7", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "8", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "9", subs := [] }, { ctx := "body", label := "10", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "11", subs := ["ss:(1)", "def:additional allowance", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)", "sp:(i)", "sp:(ii)", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)"] }, { ctx := "body", label := "12", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "13", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "14", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)"] }, { ctx := "body", label := "15", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "16", subs := [] }, { ctx := "body", label := "17", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "17.1", subs := [] }, { ctx := "body", label := "18", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "19", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "20", subs := ["ss:(1)", "ss:(2)", "p:(a)", "sp:(i)", "sp:(ii)", "cl:(A)", "cl:(B)", "p:(b)", "ss:(2.1)", "ss:(3)", "ss:(4)", "p:(c)", "ss:(5)"] }, { ctx := "body", label := "21", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "p:(c)"] }, { ctx := "body", label := "22", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "23", subs := [] }, { ctx := "body", label := "24", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "25", subs := ["ss:(1)", "def:agency", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "26", subs := [] }, { ctx := "body", label := "27", subs := [] }, { ctx := "body", label := "28", subs := [] }]
   defs := ["Act", "board", "employee", "superannuate", "superannuation Act", "superannuation allowance", "additional allowance", "agency"]
   internalRefs := [("body:20", "7", 7), ("body:20", "8", 8)]
-  externalRefs := [("body:2.1", "S-64", 321), ("body:7", "S-64", 321), ("body:8", "S-64", 321), ("body:10", "S-64", 321), ("body:17.1", "S-64", 321), ("body:23", "the Act under a reciprocal agreement", 1125), ("body:27", "S-64", 321), ("body:28", "S-64", 321)]
+  externalRefs := [("body:2.1", "S-64", 321), ("body:7", "S-64", 321), ("body:8", "S-64", 321), ("body:10", "S-64", 321), ("body:17.1", "S-64", 321), ("body:23", "the Act under a reciprocal agreement", 1123), ("body:27", "S-64", 321), ("body:28", "S-64", 321)]
   defRefs := []
 
-theorem instr_846_internalFaults :
-    internalFaults instr_846 = [] := by decide
-theorem instr_846_externalFaults :
-    externalFaults index instr_846 = [("body:23", "the Act under a reciprocal agreement")] := by decide
-theorem instr_846_defRefFaults :
-    defRefFaults instr_846 = [] := by decide
+theorem instr_844_internalFaults :
+    internalFaults instr_844 = [] := by decide
+theorem instr_844_externalFaults :
+    externalFaults index instr_844 = [("body:23", "the Act under a reciprocal agreement")] := by decide
+theorem instr_844_defRefFaults :
+    defRefFaults instr_844 = [] := by decide
 
-def instr_847 : Instr where
+def instr_845 : Instr where
   chapter := "S-64 Reg 8"
   title := "Tourism Authority Designation Regulations"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["p:(a)", "def:Act", "p:(b)", "def:Tourism Authority"] }, { ctx := "body", label := "3", subs := [] }]
@@ -725,68 +725,100 @@ def instr_847 : Instr where
   externalRefs := [("body:3", "S-64", 321)]
   defRefs := []
 
-theorem instr_847_internalFaults :
-    internalFaults instr_847 = [] := by decide
-theorem instr_847_externalFaults :
-    externalFaults index instr_847 = [] := by decide
-theorem instr_847_defRefFaults :
-    defRefFaults instr_847 = [] := by decide
+theorem instr_845_internalFaults :
+    internalFaults instr_845 = [] := by decide
+theorem instr_845_externalFaults :
+    externalFaults index instr_845 = [] := by decide
+theorem instr_845_defRefFaults :
+    defRefFaults instr_845 = [] := by decide
 
-def instr_848 : Instr where
+def instr_846 : Instr where
   chapter := "S-64 Reg 5"
   title := "Wanuskewin Heritage Park Corporation Designation Regulations"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["p:(a)", "def:Act", "p:(b)", "def:Wanuskewin Heritage Park Corporation"] }, { ctx := "body", label := "3", subs := [] }]
   defs := ["Act", "Wanuskewin Heritage Park Corporation"]
   internalRefs := []
-  externalRefs := [("body:2", "W-1.3", 1085)]
+  externalRefs := [("body:2", "W-1.3", 1083)]
+  defRefs := []
+
+theorem instr_846_internalFaults :
+    internalFaults instr_846 = [] := by decide
+theorem instr_846_externalFaults :
+    externalFaults index instr_846 = [] := by decide
+theorem instr_846_defRefFaults :
+    defRefFaults instr_846 = [] := by decide
+
+def instr_847 : Instr where
+  chapter := "S-65 Reg 2"
+  title := "Surface Rights Acquisition and Compensation Regulations, 2023"
+  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["def:Act", "def:minister"] }, { ctx := "body", label := "3", subs := ["def:mineral", "p:(a)", "p:(b)"] }, { ctx := "body", label := "4", subs := [] }, { ctx := "body", label := "5", subs := [] }, { ctx := "body", label := "6", subs := [] }, { ctx := "body", label := "7", subs := ["ss:(1)", "ss:(2)"] }]
+  defs := ["Act", "minister", "mineral"]
+  internalRefs := []
+  externalRefs := [("body:3", "S-65", 322), ("body:4", "S-65", 322), ("body:5", "S-65", 322), ("body:7", "The Surface Rights Acquisition and Compensation Amendment Act, 2023", 1123)]
+  defRefs := []
+
+theorem instr_847_internalFaults :
+    internalFaults instr_847 = [] := by decide
+theorem instr_847_externalFaults :
+    externalFaults index instr_847 = [("body:7", "The Surface Rights Acquisition and Compensation Amendment Act, 2023")] := by decide
+theorem instr_847_defRefFaults :
+    defRefFaults instr_847 = [] := by decide
+
+def instr_848 : Instr where
+  chapter := "T-2 Reg 2"
+  title := "Tax Enforcement Regulations, 2015"
+  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["def:Act"] }, { ctx := "body", label := "3", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "4", subs := [] }, { ctx := "body", label := "5", subs := [] }, { ctx := "body", label := "6", subs := [] }, { ctx := "body", label := "7", subs := [] }, { ctx := "body", label := "8", subs := [] }, { ctx := "body", label := "9", subs := [] }, { ctx := "body", label := "10", subs := [] }, { ctx := "body", label := "11", subs := [] }, { ctx := "body", label := "12", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "13", subs := ["ss:(1)", "def:value", "ss:(2)"] }, { ctx := "body", label := "14", subs := [] }, { ctx := "body", label := "15", subs := [] }]
+  defs := ["Act", "value"]
+  internalRefs := [("body:12", "19", 15)]
+  externalRefs := [("body:3", "T-2", 1077), ("body:4", "T-2", 1077), ("body:5", "T-2", 1077), ("body:6", "T-2", 1077), ("body:7", "T-2", 1077), ("body:8", "T-2", 1077), ("body:9", "T-2", 1077), ("body:10", "T-2", 1077), ("body:11", "T-2", 1077), ("body:12", "T-2", 1077), ("body:13", "M-36.1", 203), ("body:13", "T-2", 1077)]
   defRefs := []
 
 theorem instr_848_internalFaults :
-    internalFaults instr_848 = [] := by decide
+    internalFaults instr_848 = [("body:12", "19")] := by decide
 theorem instr_848_externalFaults :
     externalFaults index instr_848 = [] := by decide
 theorem instr_848_defRefFaults :
     defRefFaults instr_848 = [] := by decide
 
 def instr_849 : Instr where
-  chapter := "S-65 Reg 2"
-  title := "Surface Rights Acquisition and Compensation Regulations, 2023"
-  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["def:Act", "def:minister"] }, { ctx := "body", label := "3", subs := ["def:mineral", "p:(a)", "p:(b)"] }, { ctx := "body", label := "4", subs := [] }, { ctx := "body", label := "5", subs := [] }, { ctx := "body", label := "6", subs := [] }, { ctx := "body", label := "7", subs := ["ss:(1)", "ss:(2)"] }]
-  defs := ["Act", "minister", "mineral"]
-  internalRefs := []
-  externalRefs := [("body:3", "S-65", 322), ("body:4", "S-65", 322), ("body:5", "S-65", 322), ("body:7", "The Surface Rights Acquisition and Compensation Amendment Act, 2023", 1125)]
-  defRefs := []
-
-theorem instr_849_internalFaults :
-    internalFaults instr_849 = [] := by decide
-theorem instr_849_externalFaults :
-    externalFaults index instr_849 = [("body:7", "The Surface Rights Acquisition and Compensation Amendment Act, 2023")] := by decide
-theorem instr_849_defRefFaults :
-    defRefFaults instr_849 = [] := by decide
-
-def instr_850 : Instr where
-  chapter := "T-2 Reg 2"
-  title := "Tax Enforcement Regulations, 2015"
-  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["def:Act"] }, { ctx := "body", label := "3", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "4", subs := [] }, { ctx := "body", label := "5", subs := [] }, { ctx := "body", label := "6", subs := [] }, { ctx := "body", label := "7", subs := [] }, { ctx := "body", label := "8", subs := [] }, { ctx := "body", label := "9", subs := [] }, { ctx := "body", label := "10", subs := [] }, { ctx := "body", label := "11", subs := [] }, { ctx := "body", label := "12", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "13", subs := ["ss:(1)", "def:value", "ss:(2)"] }, { ctx := "body", label := "14", subs := [] }, { ctx := "body", label := "15", subs := [] }]
-  defs := ["Act", "value"]
-  internalRefs := [("body:12", "19", 15)]
-  externalRefs := [("body:3", "T-2", 1079), ("body:4", "T-2", 1079), ("body:5", "T-2", 1079), ("body:6", "T-2", 1079), ("body:7", "T-2", 1079), ("body:8", "T-2", 1079), ("body:9", "T-2", 1079), ("body:10", "T-2", 1079), ("body:11", "T-2", 1079), ("body:12", "T-2", 1079), ("body:13", "M-36.1", 203), ("body:13", "T-2", 1079)]
-  defRefs := []
-
-theorem instr_850_internalFaults :
-    internalFaults instr_850 = [("body:12", "19")] := by decide
-theorem instr_850_externalFaults :
-    externalFaults index instr_850 = [] := by decide
-theorem instr_850_defRefFaults :
-    defRefFaults instr_850 = [] := by decide
-
-def instr_851 : Instr where
   chapter := "T-13.1 Reg 1"
   title := "Ticket Sales Regulations"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["ss:(1)", "p:(a)", "def:Act", "p:(b)", "def:packaged tour", "sp:(i)", "sp:(ii)", "sp:(iii)", "p:(c)", "def:paperless ticket", "p:(d)", "def:prescribed event centre", "sp:(iv)", "sp:(v)", "sp:(vi)", "sp:(vii)", "p:(e)", "def:ticket exchange", "p:(f)", "def:tour operator", "ss:(2)", "def:event"] }, { ctx := "body", label := "3", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "sp:(i)", "sp:(ii)", "sp:(iii)", "p:(e)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "4", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "sp:(i)", "sp:(ii)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "ss:(2)"] }]
   defs := ["Act", "packaged tour", "paperless ticket", "prescribed event centre", "ticket exchange", "tour operator", "event"]
   internalRefs := []
   externalRefs := [("body:3", "T-13.1", 327), ("body:4", "T-13.1", 327), ("body:5", "T-13.1", 327)]
+  defRefs := []
+
+theorem instr_849_internalFaults :
+    internalFaults instr_849 = [] := by decide
+theorem instr_849_externalFaults :
+    externalFaults index instr_849 = [] := by decide
+theorem instr_849_defRefFaults :
+    defRefFaults instr_849 = [] := by decide
+
+def instr_850 : Instr where
+  chapter := "T-14 Reg 2"
+  title := "Time Act General Regulations"
+  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["p:(a)", "def:Act", "p:(b)", "def:court"] }, { ctx := "body", label := "3", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "4", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "5", subs := [] }, { ctx := "body", label := "6", subs := [] }]
+  defs := ["Act", "court"]
+  internalRefs := []
+  externalRefs := []
+  defRefs := []
+
+theorem instr_850_internalFaults :
+    internalFaults instr_850 = [] := by decide
+theorem instr_850_externalFaults :
+    externalFaults index instr_850 = [] := by decide
+theorem instr_850_defRefFaults :
+    defRefFaults instr_850 = [] := by decide
+
+def instr_851 : Instr where
+  chapter := "T-14.1 Reg 1"
+  title := "TOBACCO AND VAPOUR PRODUCTS CONTROL ACT (formerly Tobacco Tobacco and Vapour Products Control Regulations"
+  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["def:Act", "def:vapour product shop"] }, { ctx := "body", label := "2.1", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)", "p:(c)", "p:(d)"] }, { ctx := "body", label := "3", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "3.1", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "ss:(2)"] }, { ctx := "body", label := "3.2", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "4", subs := [] }, { ctx := "body", label := "4.1", subs := [] }, { ctx := "body", label := "5", subs := ["ss:(1)", "p:(a)", "def:personal care home", "p:(b)", "def:separate enclosed ventilated place", "p:(c)", "def:special-care home", "ss:(2)", "sp:(i)", "sp:(ii)", "sp:(iii)", "p:(d)", "sp:(iv)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "6", subs := ["ss:(1)"] }, { ctx := "sch1", label := "6.1", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)", "ss:(3)"] }, { ctx := "sch1", label := "7", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)", "sp:(i)", "sp:(ii)"] }, { ctx := "sch1", label := "8", subs := ["ss:(1)", "ss:(2)"] }]
+  defs := ["Act", "vapour product shop", "personal care home", "separate enclosed ventilated place", "special-care home"]
+  internalRefs := []
+  externalRefs := [("body:2.1", "T-14.1", 328), ("body:3", "T-14.1", 328), ("body:3.1", "T-14.1", 328), ("body:3.2", "T-14.1", 328), ("body:4", "T-14.1", 328), ("body:4.1", "T-14.1", 328), ("body:5", "T-14.1", 328), ("body:6", "T-14.1", 328), ("sch1:6.1", "T-14.1", 328), ("sch1:7", "T-14.1", 328)]
   defRefs := []
 
 theorem instr_851_internalFaults :
@@ -797,70 +829,38 @@ theorem instr_851_defRefFaults :
     defRefFaults instr_851 = [] := by decide
 
 def instr_852 : Instr where
-  chapter := "T-14 Reg 2"
-  title := "Time Act General Regulations"
-  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["p:(a)", "def:Act", "p:(b)", "def:court"] }, { ctx := "body", label := "3", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "4", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "5", subs := [] }, { ctx := "body", label := "6", subs := [] }]
-  defs := ["Act", "court"]
-  internalRefs := []
-  externalRefs := []
-  defRefs := []
-
-theorem instr_852_internalFaults :
-    internalFaults instr_852 = [] := by decide
-theorem instr_852_externalFaults :
-    externalFaults index instr_852 = [] := by decide
-theorem instr_852_defRefFaults :
-    defRefFaults instr_852 = [] := by decide
-
-def instr_853 : Instr where
-  chapter := "T-14.1 Reg 1"
-  title := "TOBACCO AND VAPOUR PRODUCTS CONTROL ACT (formerly Tobacco Tobacco and Vapour Products Control Regulations"
-  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["def:Act", "def:vapour product shop"] }, { ctx := "body", label := "2.1", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)", "p:(c)", "p:(d)"] }, { ctx := "body", label := "3", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "3.1", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "ss:(2)"] }, { ctx := "body", label := "3.2", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "4", subs := [] }, { ctx := "body", label := "4.1", subs := [] }, { ctx := "body", label := "5", subs := ["ss:(1)", "p:(a)", "def:personal care home", "p:(b)", "def:separate enclosed ventilated place", "p:(c)", "def:special-care home", "ss:(2)", "sp:(i)", "sp:(ii)", "sp:(iii)", "p:(d)", "sp:(iv)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "6", subs := ["ss:(1)"] }, { ctx := "sch1", label := "6.1", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)", "ss:(3)"] }, { ctx := "sch1", label := "7", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)", "sp:(i)", "sp:(ii)"] }, { ctx := "sch1", label := "8", subs := ["ss:(1)", "ss:(2)"] }]
-  defs := ["Act", "vapour product shop", "personal care home", "separate enclosed ventilated place", "special-care home"]
-  internalRefs := []
-  externalRefs := [("body:2.1", "T-14.1", 328), ("body:3", "T-14.1", 328), ("body:3.1", "T-14.1", 328), ("body:3.2", "T-14.1", 328), ("body:4", "T-14.1", 328), ("body:4.1", "T-14.1", 328), ("body:5", "T-14.1", 328), ("body:6", "T-14.1", 328), ("sch1:6.1", "T-14.1", 328), ("sch1:7", "T-14.1", 328)]
-  defRefs := []
-
-theorem instr_853_internalFaults :
-    internalFaults instr_853 = [] := by decide
-theorem instr_853_externalFaults :
-    externalFaults index instr_853 = [] := by decide
-theorem instr_853_defRefFaults :
-    defRefFaults instr_853 = [] := by decide
-
-def instr_854 : Instr where
   chapter := "T-15.001 Reg 1"
   title := "Tobacco Tax Regulations, 1998"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["ss:(1)", "p:(a)", "def:Act", "p:(b)", "def:identification card", "p:(c)", "def:reserve", "ss:(2)", "def:cigar", "sp:(i)", "sp:(ii)", "cl:(A)", "cl:(B)", "cl:(I)", "def:cigarette", "p:(b.1)", "def:excise stamp", "def:fine cut tobacco", "p:(d)", "def:interprovincial transporter", "sp:(iii)", "p:(e)", "def:reconstituted tobacco", "p:(e.1)", "def:Saskatchewan stamp", "p:(f)", "def:tax-exempt sale", "p:(g)", "def:tobacco stick", "p:(h)", "def:unit", "sp:(iv)", "sp:(v)", "p:(i)", "def:vehicle", "ss:(3)", "ss:(4)", "ss:(5)"] }, { ctx := "body", label := "3", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "4", subs := ["def:prescribed tobacco"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "p:(a)", "p:(b)", "sp:(i)", "sp:(ii)", "ss:(2)"] }, { ctx := "body", label := "6", subs := ["ss:(1)", "p:(a)", "def:eligible recipient", "p:(b)", "def:tobacco tax differential", "p:(c)", "def:Zone A", "sp:(i)", "sp:(ii)", "p:(d)", "def:Zone B", "p:(e)", "def:Zone C", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "6.1", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "p:(c)", "p:(d)", "p:(e)", "p:(f)"] }, { ctx := "body", label := "6.2", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "p:(c)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "sp:(v)", "p:(d)", "ss:(3)", "cl:(A)", "cl:(B)", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)"] }, { ctx := "body", label := "6.3", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)", "ss:(4)", "sp:(i)", "sp:(ii)", "cl:(A)", "cl:(B)"] }, { ctx := "body", label := "6.31", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)"] }, { ctx := "body", label := "6.4", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)", "ss:(4)", "ss:(5)", "ss:(6)", "p:(c)", "ss:(7)", "p:(d)", "p:(e)", "p:(f)", "ss:(8)", "ss:(9)", "ss:(10)", "ss:(11)"] }, { ctx := "body", label := "6.5", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)", "ss:(4)", "ss:(5)", "ss:(6)", "p:(c)", "ss:(7)", "ss:(8)", "ss:(9)", "ss:(10)"] }, { ctx := "body", label := "6.6", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "6.7", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)", "ss:(3)", "p:(d)", "ss:(4)", "ss:(5)", "ss:(6)"] }, { ctx := "body", label := "7", subs := [] }, { ctx := "body", label := "8", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "sp:(v)", "ss:(4)", "ss:(5)", "p:(c)", "ss:(6)", "p:(d)"] }, { ctx := "body", label := "8.1", subs := [] }, { ctx := "body", label := "9", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "10", subs := [] }, { ctx := "body", label := "11", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "p:(c)"] }, { ctx := "body", label := "11.1", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "p:(h)"] }, { ctx := "body", label := "11.2", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)"] }, { ctx := "body", label := "11.3", subs := ["p:(a)", "p:(b)", "sp:(i)", "sp:(ii)"] }, { ctx := "body", label := "11.4", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "11.5", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "11.6", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)"] }, { ctx := "body", label := "12", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "13", subs := [] }, { ctx := "body", label := "14", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "15", subs := [] }, { ctx := "body", label := "16", subs := ["ss:(1)", "ss:(2)"] }]
   defs := ["Act", "identification card", "reserve", "cigar", "cigarette", "excise stamp", "fine cut tobacco", "interprovincial transporter", "reconstituted tobacco", "Saskatchewan stamp", "tax-exempt sale", "tobacco stick", "unit", "vehicle", "prescribed tobacco", "eligible recipient", "tobacco tax differential", "Zone A", "Zone B", "Zone C"]
   internalRefs := [("body:6.2", "6.1", 6), ("body:6.3", "6.1", 6), ("body:6.3", "6.2", 7), ("body:6.7", "4", 3), ("body:6.7", "6.1", 6), ("body:6.7", "6.3", 8), ("body:6.7", "6.2", 7), ("body:11.3", "11.4", 23)]
-  externalRefs := [("body:2", "the Excise Act, 2001 (Canada)", 1125), ("body:3", "T-15.001", 329), ("body:4", "T-15.001", 329), ("body:5", "T-15.001", 329), ("body:6", "T-15.001", 329), ("body:6.1", "T-15.001", 329), ("body:6.3", "T-15.001", 329), ("body:6.31", "T-15.001", 329), ("body:6.6", "T-15.001", 329), ("body:7", "T-15.001", 329), ("body:8", "the Excise Act, 2001 (Canada)", 1125), ("body:10", "T-15.001", 329), ("body:11", "T-15.001", 329), ("body:11.3", "T-15.001", 329), ("body:11.4", "T-15.001", 329), ("body:11.5", "T-15.001", 329), ("body:11.6", "R-22.01", 278), ("body:16", "T-15.001", 329)]
+  externalRefs := [("body:2", "the Excise Act, 2001 (Canada)", 1123), ("body:3", "T-15.001", 329), ("body:4", "T-15.001", 329), ("body:5", "T-15.001", 329), ("body:6", "T-15.001", 329), ("body:6.1", "T-15.001", 329), ("body:6.3", "T-15.001", 329), ("body:6.31", "T-15.001", 329), ("body:6.6", "T-15.001", 329), ("body:7", "T-15.001", 329), ("body:8", "the Excise Act, 2001 (Canada)", 1123), ("body:10", "T-15.001", 329), ("body:11", "T-15.001", 329), ("body:11.3", "T-15.001", 329), ("body:11.4", "T-15.001", 329), ("body:11.5", "T-15.001", 329), ("body:11.6", "R-22.01", 278), ("body:16", "T-15.001", 329)]
   defRefs := []
 
-theorem instr_854_internalFaults :
-    internalFaults instr_854 = [] := by decide
-theorem instr_854_externalFaults :
-    externalFaults index instr_854 = [("body:2", "the Excise Act, 2001 (Canada)"), ("body:8", "the Excise Act, 2001 (Canada)")] := by decide
-theorem instr_854_defRefFaults :
-    defRefFaults instr_854 = [] := by decide
+theorem instr_852_internalFaults :
+    internalFaults instr_852 = [] := by decide
+theorem instr_852_externalFaults :
+    externalFaults index instr_852 = [("body:2", "the Excise Act, 2001 (Canada)"), ("body:8", "the Excise Act, 2001 (Canada)")] := by decide
+theorem instr_852_defRefFaults :
+    defRefFaults instr_852 = [] := by decide
 
-def instr_855 : Instr where
+def instr_853 : Instr where
   chapter := "T-15.01 Reg 1"
   title := "Tourism Authority Regulations"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["p:(a)", "def:Act", "p:(b)", "def:organization"] }, { ctx := "body", label := "3", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "p:(h)", "p:(i)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "sp:(v)"] }, { ctx := "body", label := "4", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)"] }, { ctx := "body", label := "4.1", subs := ["p:(a)", "sp:(i)", "cl:(A)", "cl:(B)", "sp:(ii)", "sp:(iii)", "p:(b)"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)"] }, { ctx := "body", label := "6", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)", "ss:(4)", "ss:(5)"] }, { ctx := "body", label := "6.1", subs := [] }]
   defs := ["Act", "organization"]
   internalRefs := [("body:4.1", "4", 3)]
-  externalRefs := [("body:2", "T-15.01", 1125), ("body:3", "T-15.01", 1125), ("body:4", "T-15.01", 1125), ("body:4.1", "T-15.01", 1125), ("body:6", "T-15.01", 1125)]
+  externalRefs := [("body:2", "T-15.01", 1123), ("body:3", "T-15.01", 1123), ("body:4", "T-15.01", 1123), ("body:4.1", "T-15.01", 1123), ("body:6", "T-15.01", 1123)]
   defRefs := []
 
-theorem instr_855_internalFaults :
-    internalFaults instr_855 = [] := by decide
-theorem instr_855_externalFaults :
-    externalFaults index instr_855 = [("body:2", "T-15.01"), ("body:3", "T-15.01"), ("body:4", "T-15.01"), ("body:4.1", "T-15.01"), ("body:6", "T-15.01")] := by decide
-theorem instr_855_defRefFaults :
-    defRefFaults instr_855 = [] := by decide
+theorem instr_853_internalFaults :
+    internalFaults instr_853 = [] := by decide
+theorem instr_853_externalFaults :
+    externalFaults index instr_853 = [("body:2", "T-15.01"), ("body:3", "T-15.01"), ("body:4", "T-15.01"), ("body:4.1", "T-15.01"), ("body:6", "T-15.01")] := by decide
+theorem instr_853_defRefFaults :
+    defRefFaults instr_853 = [] := by decide
 
-def instr_856 : Instr where
+def instr_854 : Instr where
   chapter := "T-18.1 Reg 2"
   title := "Driver Licensing and Suspension Regulations"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["ss:(1)", "p:(a)", "def:Act", "p:(b)", "def:addictions counsellor", "sp:(i)", "sp:(ii)", "sp:(iii)", "p:(c)", "def:bus", "p:(d)", "def:child", "p:(e)", "def:class 1 motor vehicles", "p:(f)", "def:class 2 motor vehicles", "p:(g)", "def:class 3 motor vehicles", "p:(h)", "def:class 4 motor vehicles", "cl:(A)", "cl:(B)", "sp:(iv)", "p:(i)", "def:class 5 motor vehicles", "sp:(v)", "sp:(vi)", "sp:(vii)", "sp:(viii)", "sp:(ix)", "sp:(x)", "sp:(xi)", "sp:(xii)", "p:(i.1)", "def:class 7 motor vehicles", "p:(j)", "def:disability", "p:(k)", "def:driver training school", "p:(l)", "def:DWI course", "p:(m)", "def:fees regulations", "p:(m.1)", "def:golf cart", "p:(n)", "def:ignition interlock device", "p:(o)", "def:ignition interlock program", "p:(p)", "def:immediate family", "p:(p.1)", "def:imposed restrictions", "p:(p.2)", "def:learner’s licence", "p:(q)", "def:medical report", "p:(r)", "def:new driver", "p:(s)", "def:parent", "p:(t)", "p:(t.1)", "def:power-assisted bicycle", "p:(u)", "p:(v)", "def:registered", "p:(w)", "def:restricted driver’s licence", "p:(x)", "def:seating capacity", "p:(y)", "def:spouse", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "def:stunt", "cl:(C)", "ss:(6)", "ss:(7)", "ss:(8)", "ss:(9)"] }, { ctx := "body", label := "3", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "4", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "5", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "6", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "7", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "ss:(2)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "8", subs := ["ss:(1)", "def:European driver permit", "p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "9", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(1.1)", "ss:(1.2)", "ss:(2)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "10", subs := ["ss:(1)", "p:(a)", "def:accompanied and supervised", "p:(b)", "def:snowmobile", "ss:(2)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "11", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(5.1)", "ss:(6)", "ss:(7)", "ss:(8)", "ss:(9)", "p:(a)", "p:(b)", "ss:(9.1)", "ss:(9.2)", "ss:(10)", "p:(c)", "ss:(11)"] }, { ctx := "body", label := "11.1", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "sp:(i)", "sp:(ii)", "sp:(iii)", "p:(g)"] }, { ctx := "body", label := "12", subs := ["ss:(1)", "def:accompanied
@@ -868,23 +868,55 @@ and supervised", "p:(a)", "p:(b)", "p:(c)", "sp:(i)", "sp:(ii)", "ss:(2)", "p:(d
   defs := ["Act", "addictions counsellor", "bus", "child", "class 1 motor vehicles", "class 2 motor vehicles", "class 3 motor vehicles", "class 4 motor vehicles", "class 5 motor vehicles", "class 7 motor vehicles", "disability", "driver training school", "DWI course", "fees regulations", "golf cart", "ignition interlock device", "ignition interlock program", "immediate family", "imposed restrictions", "learner’s licence", "medical report", "new driver", "parent", "power-assisted bicycle", "registered", "restricted driver’s licence", "seating capacity", "spouse", "stunt", "European driver permit", "accompanied and supervised", "snowmobile", "accompanied
 and supervised", "new temporary driver’s licence", "demerit points", "offence", "operator", "administrative penalty", "assigned rating", "incident", "insurer", "motor vehicle accident", "designated notice", "commercial vehicle", "appellant", "ignition interlock service provider", "contravention", "conviction", "photo exemption", "signature exemption"]
   internalRefs := [("body:2", "39", 54), ("body:2", "39.1", 55), ("body:2", "40", 56), ("body:2", "40.1", 57), ("body:2", "40.2", 58), ("body:2", "40.3", 59), ("body:2", "41", 60), ("body:2", "12", 12), ("body:2", "11", 10), ("body:2", "42", 61), ("body:11", "2", 1), ("body:14", "219", 366), ("body:14", "220", 366), ("body:19.5", "19.4", 24), ("body:23", "24", 35), ("body:24", "23", 34), ("body:24", "13", 13), ("body:24", "14", 14), ("body:25", "33", 46), ("body:26", "30", 41), ("body:30", "320.14", 366), ("body:30", "26", 37), ("body:31", "146", 366), ("body:31", "146.1", 366), ("body:31", "146.2", 366), ("body:31", "148", 366), ("body:31", "150", 366), ("body:33", "32", 45), ("body:37", "30", 41), ("body:37", "42", 61), ("body:37", "36", 49), ("body:37.2", "37.1", 51), ("body:39.1", "146", 366), ("body:39.1", "146.1", 366), ("body:39.1", "148.1", 366), ("body:39.1", "150", 366), ("body:39.1", "150.1", 44), ("body:40", "39", 54), ("body:40", "36", 49), ("body:40.2", "39", 54), ("body:40.2", "40.1", 57), ("body:40.3", "39.1", 55), ("body:41", "39", 54), ("body:42", "37", 50), ("body:42", "36", 49), ("body:42", "150", 366), ("body:42", "150.1", 44), ("body:42", "150.11", 366), ("body:42.1", "39", 54), ("body:42.1", "40", 56), ("body:42.1", "40.1", 57), ("body:42.1", "40.2", 58), ("body:43", "47", 69), ("body:46", "45.1", 67), ("body:47", "45.1", 67), ("body:47", "46", 68), ("body:48", "49", 71), ("body:51", "50", 72)]
-  externalRefs := [("body:2", "T-18.1", 332), ("body:2", "M-10.1", 184), ("body:7", "T-18.1", 332), ("body:11", "T-18.1", 332), ("body:12", "T-18.1", 332), ("body:13", "the Criminal Code", 1125), ("body:13", "T-18.1", 332), ("body:221", "the Criminal Code", 1125), ("body:15", "the Criminal Code", 1125), ("body:19.1", "T-18.1", 332), ("body:19.2", "the Criminal Code", 1125), ("body:19.3", "the Criminal Code", 1125), ("body:19.4", "the Criminal Code", 1125), ("body:19.4", "T-18.1", 332), ("body:21", "T-18.1", 332), ("body:21", "the Criminal Code", 1125), ("body:22", "T-18.1", 332), ("body:22", "the Criminal Code", 1125), ("body:22", "the National Defence Act (Canada)", 1125), ("body:22", "The Alcohol and Gaming Regulations", 1125), ("body:22.1", "T-18.1", 332), ("body:25", "T-18.1", 332), ("body:26", "T-18.1", 332), ("body:26", "the Criminal Code", 1125), ("body:30", "T-18.1", 332), ("body:30", "the Criminal Code", 1125), ("body:31", "T-18.1", 332), ("body:150.1", "T-18.1", 332), ("body:32", "T-18.1", 332), ("body:33", "T-18.1", 332), ("body:33", "the Criminal Code", 1125), ("body:36", "T-18.1", 332), ("body:36", "the Criminal Code", 1125), ("body:36", "the National Defence Act (Canada)", 1125), ("body:37", "T-18.1", 332), ("body:37.1", "T-18.1", 332), ("body:37.1", "T-18.1 Reg 17", 868), ("body:37.2", "T-18.1", 332), ("body:39.1", "T-18.1", 332), ("body:39.1", "the Criminal Code", 1125), ("body:40", "T-18.1", 332), ("body:40.1", "the Criminal Code", 1125), ("body:40.1", "T-18.1", 332), ("body:40.2", "T-18.1", 332), ("body:42", "T-18.1", 332), ("body:42", "the Criminal Code", 1125), ("body:44", "T-18.1", 332), ("body:44.1", "T-18.1", 332), ("body:50", "T-18.1", 332), ("body:54", "T-18.1", 332), ("body:56", "T-18.1", 332)]
+  externalRefs := [("body:2", "T-18.1", 332), ("body:2", "M-10.1", 184), ("body:7", "T-18.1", 332), ("body:11", "T-18.1", 332), ("body:12", "T-18.1", 332), ("body:13", "the Criminal Code", 1123), ("body:13", "T-18.1", 332), ("body:221", "the Criminal Code", 1123), ("body:15", "the Criminal Code", 1123), ("body:19.1", "T-18.1", 332), ("body:19.2", "the Criminal Code", 1123), ("body:19.3", "the Criminal Code", 1123), ("body:19.4", "the Criminal Code", 1123), ("body:19.4", "T-18.1", 332), ("body:21", "T-18.1", 332), ("body:21", "the Criminal Code", 1123), ("body:22", "T-18.1", 332), ("body:22", "the Criminal Code", 1123), ("body:22", "the National Defence Act (Canada)", 1123), ("body:22", "The Alcohol and Gaming Regulations", 1123), ("body:22.1", "T-18.1", 332), ("body:25", "T-18.1", 332), ("body:26", "T-18.1", 332), ("body:26", "the Criminal Code", 1123), ("body:30", "T-18.1", 332), ("body:30", "the Criminal Code", 1123), ("body:31", "T-18.1", 332), ("body:150.1", "T-18.1", 332), ("body:32", "T-18.1", 332), ("body:33", "T-18.1", 332), ("body:33", "the Criminal Code", 1123), ("body:36", "T-18.1", 332), ("body:36", "the Criminal Code", 1123), ("body:36", "the National Defence Act (Canada)", 1123), ("body:37", "T-18.1", 332), ("body:37.1", "T-18.1", 332), ("body:37.1", "T-18.1 Reg 17", 866), ("body:37.2", "T-18.1", 332), ("body:39.1", "T-18.1", 332), ("body:39.1", "the Criminal Code", 1123), ("body:40", "T-18.1", 332), ("body:40.1", "the Criminal Code", 1123), ("body:40.1", "T-18.1", 332), ("body:40.2", "T-18.1", 332), ("body:42", "T-18.1", 332), ("body:42", "the Criminal Code", 1123), ("body:44", "T-18.1", 332), ("body:44.1", "T-18.1", 332), ("body:50", "T-18.1", 332), ("body:54", "T-18.1", 332), ("body:56", "T-18.1", 332)]
   defRefs := []
 
-theorem instr_856_internalFaults :
-    internalFaults instr_856 = [("body:14", "219"), ("body:14", "220"), ("body:30", "320.14"), ("body:31", "146"), ("body:31", "146.1"), ("body:31", "146.2"), ("body:31", "148"), ("body:31", "150"), ("body:39.1", "146"), ("body:39.1", "146.1"), ("body:39.1", "148.1"), ("body:39.1", "150"), ("body:42", "150"), ("body:42", "150.11")] := by decide
-theorem instr_856_externalFaults :
-    externalFaults index instr_856 = [("body:13", "the Criminal Code"), ("body:221", "the Criminal Code"), ("body:15", "the Criminal Code"), ("body:19.2", "the Criminal Code"), ("body:19.3", "the Criminal Code"), ("body:19.4", "the Criminal Code"), ("body:21", "the Criminal Code"), ("body:22", "the Criminal Code"), ("body:22", "the National Defence Act (Canada)"), ("body:22", "The Alcohol and Gaming Regulations"), ("body:26", "the Criminal Code"), ("body:30", "the Criminal Code"), ("body:33", "the Criminal Code"), ("body:36", "the Criminal Code"), ("body:36", "the National Defence Act (Canada)"), ("body:39.1", "the Criminal Code"), ("body:40.1", "the Criminal Code"), ("body:42", "the Criminal Code")] := by decide
-theorem instr_856_defRefFaults :
-    defRefFaults instr_856 = [] := by decide
+theorem instr_854_internalFaults :
+    internalFaults instr_854 = [("body:14", "219"), ("body:14", "220"), ("body:30", "320.14"), ("body:31", "146"), ("body:31", "146.1"), ("body:31", "146.2"), ("body:31", "148"), ("body:31", "150"), ("body:39.1", "146"), ("body:39.1", "146.1"), ("body:39.1", "148.1"), ("body:39.1", "150"), ("body:42", "150"), ("body:42", "150.11")] := by decide
+theorem instr_854_externalFaults :
+    externalFaults index instr_854 = [("body:13", "the Criminal Code"), ("body:221", "the Criminal Code"), ("body:15", "the Criminal Code"), ("body:19.2", "the Criminal Code"), ("body:19.3", "the Criminal Code"), ("body:19.4", "the Criminal Code"), ("body:21", "the Criminal Code"), ("body:22", "the Criminal Code"), ("body:22", "the National Defence Act (Canada)"), ("body:22", "The Alcohol and Gaming Regulations"), ("body:26", "the Criminal Code"), ("body:30", "the Criminal Code"), ("body:33", "the Criminal Code"), ("body:36", "the Criminal Code"), ("body:36", "the National Defence Act (Canada)"), ("body:39.1", "the Criminal Code"), ("body:40.1", "the Criminal Code"), ("body:42", "the Criminal Code")] := by decide
+theorem instr_854_defRefFaults :
+    defRefFaults instr_854 = [] := by decide
 
-def instr_857 : Instr where
+def instr_855 : Instr where
   chapter := "T-18.1 Reg 9"
   title := "Transitional Applications re: education and motorcycles. See SR 41/2014, s.16 & 17. Transitional re: Criminal Code oﬀ ences re: ignition interlock program Transitional re: Criminal Code oﬀ ences re: c.21/2018, Part 3. See SR 68/2018, s.25. Driver Training Regulations, 2011"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["p:(a)", "def:Act", "p:(b)", "def:applicant", "p:(c)", "def:certificate", "p:(d)", "def:class", "p:(e)", "def:driver instructor", "p:(f)", "def:driver instructor’s certificate", "p:(g)", "def:driver training school certificate", "p:(h)", "def:educational authority", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "sp:(v)", "p:(i)", "def:in-car instruction", "p:(j)", "def:retraining", "p:(k)", "def:simulation instruction", "p:(k.1)", "def:standards", "p:(l)", "def:student", "p:(m)", "def:upgrading"] }, { ctx := "body", label := "3", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "4", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)"] }, { ctx := "body", label := "4.1", subs := [] }, { ctx := "body", label := "5", subs := ["ss:(1)", "p:(a)", "p:(b)", "sp:(i)", "p:(i.1)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)", "p:(c)", "ss:(7)"] }, { ctx := "body", label := "6", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "7", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "8", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "9", subs := [] }, { ctx := "body", label := "10", subs := ["ss:(1)", "p:(a)", "p:(b)", "sp:(i)", "cl:(A)", "cl:(B)", "cl:(C)", "sp:(ii)", "sp:(iii)", "ss:(2)", "ss:(3)", "ss:(3.1)", "ss:(4)"] }, { ctx := "body", label := "11", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "12", subs := ["p:(a)", "p:(b)", "p:(c)", "sp:(i)", "sp:(ii)"] }, { ctx := "body", label := "13", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "p:(h)", "p:(i)", "p:(j)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)"] }, { ctx := "body", label := "14", subs := [] }, { ctx := "body", label := "15", subs := [] }, { ctx := "body", label := "16", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "17", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "18", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)"] }, { ctx := "body", label := "19", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "ss:(2)"] }, { ctx := "body", label := "20", subs := [] }, { ctx := "body", label := "21", subs := ["ss:(1)", "def:driver training program", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "21.1", subs := [] }, { ctx := "body", label := "22", subs := [] }, { ctx := "body", label := "23", subs := [] }]
   defs := ["Act", "applicant", "certificate", "class", "driver instructor", "driver instructor’s certificate", "driver training school certificate", "educational authority", "in-car instruction", "retraining", "simulation instruction", "standards", "student", "upgrading", "driver training program"]
   internalRefs := [("body:10", "11", 11), ("body:18", "17", 17), ("body:19", "17", 17), ("body:20", "18", 18), ("body:20", "19", 19)]
   externalRefs := [("body:2", "T-18.1", 332)]
+  defRefs := []
+
+theorem instr_855_internalFaults :
+    internalFaults instr_855 = [] := by decide
+theorem instr_855_externalFaults :
+    externalFaults index instr_855 = [] := by decide
+theorem instr_855_defRefFaults :
+    defRefFaults instr_855 = [] := by decide
+
+def instr_856 : Instr where
+  chapter := "T-18.1 Reg 16"
+  title := "Highway Worker and Flag Person Identifi cation Regulations"
+  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["ss:(1)", "p:(a)", "def:Act", "p:(b)", "def:highway worker", "ss:(2)", "def:highway equipment", "def:ministry issued warning lights", "sp:(i)", "sp:(ii)"] }, { ctx := "body", label := "3", subs := ["p:(a)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "p:(b)"] }, { ctx := "body", label := "4", subs := [] }, { ctx := "body", label := "5", subs := [] }]
+  defs := ["Act", "highway worker", "highway equipment", "ministry issued warning lights"]
+  internalRefs := []
+  externalRefs := [("body:2", "T-18.1", 332), ("body:3", "T-18.1", 332)]
+  defRefs := []
+
+theorem instr_856_internalFaults :
+    internalFaults instr_856 = [] := by decide
+theorem instr_856_externalFaults :
+    externalFaults index instr_856 = [] := by decide
+theorem instr_856_defRefFaults :
+    defRefFaults instr_856 = [] := by decide
+
+def instr_857 : Instr where
+  chapter := "T-18.1 Reg 19"
+  title := "Limited Speed Motor Vehicle Regulations"
+  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["ss:(1)", "def:Act", "def:electric kick scooter", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "p:(e)", "p:(f)", "p:(g)", "def:limited speed motor vehicle", "def:park", "ss:(2)"] }, { ctx := "body", label := "3", subs := [] }, { ctx := "body", label := "4", subs := [] }, { ctx := "body", label := "5", subs := [] }, { ctx := "body", label := "6", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)"] }, { ctx := "body", label := "7", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "sp:(i)", "sp:(ii)", "p:(c)", "ss:(3)"] }, { ctx := "body", label := "8", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "sp:(i)", "sp:(ii)", "p:(c)", "ss:(3)"] }, { ctx := "body", label := "9", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "10", subs := [] }, { ctx := "body", label := "11", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "12", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "13", subs := ["ss:(1)", "p:(a)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "sp:(v)", "sp:(vi)", "p:(b)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "14", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "p:(h)"] }, { ctx := "body", label := "15", subs := ["ss:(1)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "16", subs := [] }]
+  defs := ["Act", "electric kick scooter", "limited speed motor vehicle", "park"]
+  internalRefs := [("body:9", "7", 6), ("body:9", "8", 7)]
+  externalRefs := []
   defRefs := []
 
 theorem instr_857_internalFaults :
@@ -895,38 +927,6 @@ theorem instr_857_defRefFaults :
     defRefFaults instr_857 = [] := by decide
 
 def instr_858 : Instr where
-  chapter := "T-18.1 Reg 16"
-  title := "Highway Worker and Flag Person Identifi cation Regulations"
-  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["ss:(1)", "p:(a)", "def:Act", "p:(b)", "def:highway worker", "ss:(2)", "def:highway equipment", "def:ministry issued warning lights", "sp:(i)", "sp:(ii)"] }, { ctx := "body", label := "3", subs := ["p:(a)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "p:(b)"] }, { ctx := "body", label := "4", subs := [] }, { ctx := "body", label := "5", subs := [] }]
-  defs := ["Act", "highway worker", "highway equipment", "ministry issued warning lights"]
-  internalRefs := []
-  externalRefs := [("body:2", "T-18.1", 332), ("body:3", "T-18.1", 332)]
-  defRefs := []
-
-theorem instr_858_internalFaults :
-    internalFaults instr_858 = [] := by decide
-theorem instr_858_externalFaults :
-    externalFaults index instr_858 = [] := by decide
-theorem instr_858_defRefFaults :
-    defRefFaults instr_858 = [] := by decide
-
-def instr_859 : Instr where
-  chapter := "T-18.1 Reg 19"
-  title := "Limited Speed Motor Vehicle Regulations"
-  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["ss:(1)", "def:Act", "def:electric kick scooter", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "p:(e)", "p:(f)", "p:(g)", "def:limited speed motor vehicle", "def:park", "ss:(2)"] }, { ctx := "body", label := "3", subs := [] }, { ctx := "body", label := "4", subs := [] }, { ctx := "body", label := "5", subs := [] }, { ctx := "body", label := "6", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)"] }, { ctx := "body", label := "7", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "sp:(i)", "sp:(ii)", "p:(c)", "ss:(3)"] }, { ctx := "body", label := "8", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "sp:(i)", "sp:(ii)", "p:(c)", "ss:(3)"] }, { ctx := "body", label := "9", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "10", subs := [] }, { ctx := "body", label := "11", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "12", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "13", subs := ["ss:(1)", "p:(a)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "sp:(v)", "sp:(vi)", "p:(b)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "14", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "p:(h)"] }, { ctx := "body", label := "15", subs := ["ss:(1)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "16", subs := [] }]
-  defs := ["Act", "electric kick scooter", "limited speed motor vehicle", "park"]
-  internalRefs := [("body:9", "7", 6), ("body:9", "8", 7)]
-  externalRefs := []
-  defRefs := []
-
-theorem instr_859_internalFaults :
-    internalFaults instr_859 = [] := by decide
-theorem instr_859_externalFaults :
-    externalFaults index instr_859 = [] := by decide
-theorem instr_859_defRefFaults :
-    defRefFaults instr_859 = [] := by decide
-
-def instr_860 : Instr where
   chapter := "T-18.1 Reg 15"
   title := "Motor Carrier and Conditions of Carriage Regulations, 2014"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["ss:(1)", "p:(a)", "def:Act", "p:(b)", "def:Appendix", "p:(c)", "p:(d)", "def:Class", "p:(e)", "p:(f)", "def:commercial vehicle", "p:(g)", "def:express", "p:(h)", "def:express transporter", "p:(i)", "def:freight transporter", "p:(j)", "def:general merchandise", "p:(j.1)", "def:household goods", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "p:(j.2)", "def:materials used in the construction and maintenance of a road
@@ -937,78 +937,78 @@ or bridge", "ore concentrate", "transportation of passengers"]
   externalRefs := [("body:2", "T-18.1", 332)]
   defRefs := []
 
-theorem instr_860_internalFaults :
-    internalFaults instr_860 = [] := by decide
-theorem instr_860_externalFaults :
-    externalFaults index instr_860 = [] := by decide
-theorem instr_860_defRefFaults :
-    defRefFaults instr_860 = [] := by decide
+theorem instr_858_internalFaults :
+    internalFaults instr_858 = [] := by decide
+theorem instr_858_externalFaults :
+    externalFaults index instr_858 = [] := by decide
+theorem instr_858_defRefFaults :
+    defRefFaults instr_858 = [] := by decide
 
-def instr_861 : Instr where
+def instr_859 : Instr where
   chapter := "T-18.1 Reg 13"
   title := "Registration Exemption and Reciprocity Regulations, 2014"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["ss:(1)", "p:(a)", "def:Act", "p:(b)", "def:CAVR", "p:(c)", "def:commercial vehicle", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "p:(d)", "def:farm vehicle", "p:(e)", "def:golf cart", "sp:(v)", "sp:(vi)", "p:(f)", "def:power-assisted bicycle", "cl:(A)", "cl:(B)", "cl:(C)", "cl:(D)", "p:(g)", "def:public service vehicle", "p:(h)", "def:special mobile machine", "p:(i)", "def:towed mobile equipment", "ss:(2)", "p:(j)", "p:(k)", "ss:(3)", "ss:(4)", "def:registration permit", "ss:(5)"] }, { ctx := "body", label := "3", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "4", subs := [] }, { ctx := "body", label := "5", subs := [] }, { ctx := "body", label := "6", subs := ["ss:(1)", "def:resident", "p:(a)", "p:(b)", "ss:(2)", "p:(c)", "p:(d)", "p:(e)"] }, { ctx := "body", label := "7", subs := ["ss:(1)", "p:(a)", "def:resident", "sp:(i)", "sp:(ii)", "sp:(iii)", "p:(b)", "def:vehicle", "ss:(2)", "p:(c)", "p:(d)", "p:(e)"] }, { ctx := "body", label := "8", subs := [] }, { ctx := "body", label := "9", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "10", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "11", subs := [] }, { ctx := "body", label := "12", subs := [] }, { ctx := "body", label := "12.1", subs := ["ss:(1)", "def:breakdown permit", "ss:(2)"] }, { ctx := "body", label := "13", subs := [] }, { ctx := "body", label := "14", subs := ["ss:(1)", "ss:(2)"] }]
   defs := ["Act", "CAVR", "commercial vehicle", "farm vehicle", "golf cart", "power-assisted bicycle", "public service vehicle", "special mobile machine", "towed mobile equipment", "registration permit", "resident", "vehicle", "breakdown permit"]
   internalRefs := []
-  externalRefs := [("body:2", "A-18.02", 14), ("body:2", "T-18.1", 332), ("body:3", "T-18.1", 332), ("body:4", "T-18.1", 332), ("body:5", "T-18.1", 332), ("body:6", "T-18.1", 332), ("body:7", "T-18.1", 332), ("body:9", "T-18.1", 332), ("body:10", "T-18.1", 332), ("body:11", "T-18.1", 332), ("body:12", "T-18.1", 332), ("body:12.1", "T-18.1", 332), ("body:14", "The Traffic Safety Amendment Act, 2014", 1125)]
+  externalRefs := [("body:2", "A-18.02", 14), ("body:2", "T-18.1", 332), ("body:3", "T-18.1", 332), ("body:4", "T-18.1", 332), ("body:5", "T-18.1", 332), ("body:6", "T-18.1", 332), ("body:7", "T-18.1", 332), ("body:9", "T-18.1", 332), ("body:10", "T-18.1", 332), ("body:11", "T-18.1", 332), ("body:12", "T-18.1", 332), ("body:12.1", "T-18.1", 332), ("body:14", "The Traffic Safety Amendment Act, 2014", 1123)]
   defRefs := []
 
-theorem instr_861_internalFaults :
-    internalFaults instr_861 = [] := by decide
-theorem instr_861_externalFaults :
-    externalFaults index instr_861 = [("body:14", "The Traffic Safety Amendment Act, 2014")] := by decide
-theorem instr_861_defRefFaults :
-    defRefFaults instr_861 = [] := by decide
+theorem instr_859_internalFaults :
+    internalFaults instr_859 = [] := by decide
+theorem instr_859_externalFaults :
+    externalFaults index instr_859 = [("body:14", "The Traffic Safety Amendment Act, 2014")] := by decide
+theorem instr_859_defRefFaults :
+    defRefFaults instr_859 = [] := by decide
 
-def instr_862 : Instr where
+def instr_860 : Instr where
   chapter := "T-18.1 Reg 18"
   title := "Safety Fitness Regulations"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["ss:(1)", "p:(a)", "def:Act", "p:(b)", "def:Appendix", "p:(c)", "def:Class", "ss:(2)", "def:carrier", "sp:(i)", "sp:(ii)", "def:commercial vehicle", "cl:(A)", "cl:(B)", "cl:(C)", "cl:(I)", "sp:(iii)"] }, { ctx := "body", label := "3", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "sp:(i)", "sp:(ii)", "ss:(2)"] }, { ctx := "body", label := "3.1", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "4", subs := ["def:transportation legislation", "p:(a)", "p:(b)", "p:(c)", "p:(d)"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "ss:(3)", "ss:(4)", "ss:(5)"] }, { ctx := "body", label := "6", subs := ["ss:(1)", "def:motor vehicle liability policy", "ss:(2)", "ss:(3)", "p:(a)", "sp:(i)", "cl:(A)", "cl:(B)", "sp:(ii)", "p:(b)", "ss:(4)", "ss:(5)"] }, { ctx := "body", label := "7", subs := ["ss:(1)", "def:motor vehicle liability policy", "ss:(2)", "ss:(3)", "p:(a)", "sp:(i)", "cl:(A)", "cl:(B)", "sp:(ii)", "p:(b)", "ss:(4)", "ss:(5)"] }, { ctx := "body", label := "8", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "9", subs := ["ss:(1)", "p:(a)", "def:monetary penalty", "p:(b)", "def:safety violation", "sp:(i)", "sp:(ii)", "ss:(2)"] }, { ctx := "body", label := "10", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)", "p:(a)", "p:(b)", "ss:(5)", "ss:(6)"] }, { ctx := "body", label := "11", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)", "p:(a)", "p:(b)", "ss:(5)"] }, { ctx := "body", label := "12", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "sch2", label := "1", subs := [] }, { ctx := "sch2", label := "2", subs := [] }, { ctx := "sch2", label := "3", subs := [] }, { ctx := "sch2", label := "4", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "p:(h)"] }, { ctx := "sch2", label := "5", subs := [] }, { ctx := "sch2", label := "6", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "p:(h)", "sp:(i)", "sp:(ii)", "sp:(iii)", "p:(i)", "p:(j)", "p:(k)", "p:(l)", "p:(m)", "p:(n)"] }, { ctx := "sch3", label := "1", subs := [] }, { ctx := "sch3", label := "2", subs := [] }, { ctx := "sch3", label := "3", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)"] }, { ctx := "sch3", label := "4", subs := ["ss:(1)", "ss:(2)", "ss:(3)"] }, { ctx := "sch3", label := "5", subs := [] }, { ctx := "sch3", label := "6", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "sch3", label := "7", subs := [] }, { ctx := "sch3", label := "8", subs := [] }, { ctx := "sch3", label := "9", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)", "ss:(4)"] }, { ctx := "sch3", label := "10", subs := [] }, { ctx := "sch3", label := "11", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "sch3", label := "12", subs := [] }, { ctx := "sch3", label := "13", subs := [] }, { ctx := "sch3", label := "1-1", subs := [] }, { ctx := "sch3", label := "1-2", subs := [] }, { ctx := "sch3", label := "1-3", subs := [] }, { ctx := "sch3", label := "1-4", subs := [] }, { ctx := "sch3", label := "1-5", subs := [] }, { ctx := "sch3", label := "1-6", subs := [] }, { ctx := "sch3", label := "1-7", subs := [] }, { ctx := "sch3", label := "1-8", subs := [] }, { ctx := "sch3", label := "1-9", subs := [] }, { ctx := "sch3", label := "1-10", subs := [] }, { ctx := "sch3", label := "2-1", subs := [] }, { ctx := "sch3", label := "2-2", subs := [] }, { ctx := "sch3", label := "2-3", subs := [] }, { ctx := "sch3", label := "2-4", subs := [] }, { ctx := "sch3", label := "2-5", subs := [] }, { ctx := "sch3", label := "3-1", subs := [] }, { ctx := "sch3", label := "3-2", subs := [] }, { ctx := "sch3", label := "3-3", subs := [] }, { ctx := "sch3", label := "3-4", subs := [] }, { ctx := "sch3", label := "3-5", subs := [] }, { ctx := "sch3", label := "3-6", subs := [] }, { ctx := "sch3", label := "3-7", subs := ["p:(a)", "p:(b)", "ss:(613)"] }, { ctx := "sch3", label := "6.2", subs := [] }, { ctx := "sch3", label := "4-1", subs := [] }, { ctx := "sch3", label := "4-2", subs := [] }, { ctx := "sch3", label := "4-3", subs := [] }, { ctx := "sch3", label := "4-4", subs := [] }, { ctx := "sch3", label := "4-5", subs := [] }, { ctx := "sch3", label := "4-6", subs := [] }, { ctx := "sch3", label := "4-7", subs := [] }, { ctx := "sch3", label := "5-17", subs := [] }, { ctx := "sch3", label := "5-18", subs := [] }, { ctx := "sch3", label := "5-19", subs := [] }, { ctx := "sch3", label := "5-20", subs := [] }, { ctx := "sch3", label := "5-21", subs := [] }, { ctx := "sch3", label := "5-22", subs := [] }, { ctx := "sch3", label := "5-23", subs := [] }, { ctx := "sch3", label := "5-24", subs := [] }, { ctx := "sch3", label := "5-25", subs := [] }, { ctx := "sch3", label := "5-26", subs := [] }, { ctx := "sch3", label := "5-27", subs := [] }, { ctx := "sch3", label := "5-28", subs := [] }, { ctx := "sch3", label := "5-29", subs := [] }, { ctx := "sch3", label := "5-30", subs := [] }, { ctx := "sch3", label := "5-31", subs := [] }, { ctx := "sch3", label := "5-32", subs := [] }, { ctx := "sch3", label := "5-33", subs := [] }, { ctx := "sch3", label := "5-34", subs := [] }, { ctx := "sch3", label := "5-35", subs := [] }, { ctx := "sch3", label := "5-36", subs := [] }, { ctx := "sch3", label := "5-37", subs := [] }, { ctx := "sch3", label := "5-38", subs := [] }]
   defs := ["Act", "Appendix", "Class", "carrier", "commercial vehicle", "transportation legislation", "motor vehicle liability policy", "monetary penalty", "safety violation"]
   internalRefs := [("body:8", "6", 6), ("body:8", "7", 7), ("sch2:1", "4", 16), ("sch3:3-1", "6", 24), ("sch3:3-2", "6", 24), ("sch3:3-3", "6", 24), ("sch3:3-4", "6", 24), ("sch3:3-5", "6", 24), ("sch3:3-6", "6", 24), ("sch3:6.2", "6", 24), ("sch3:5-21", "84", 84), ("sch3:5-22", "84", 84), ("sch3:5-23", "84", 84), ("sch3:5-25", "85", 84)]
-  externalRefs := [("body:3.1", "T-18.1", 332), ("body:5", "T-18.1", 332), ("body:9", "T-18.1", 332), ("body:10", "T-18.1", 332), ("body:11", "T-18.1", 332), ("body:12", "The Traffic Safety Amendment Act, 2014", 1125)]
+  externalRefs := [("body:3.1", "T-18.1", 332), ("body:5", "T-18.1", 332), ("body:9", "T-18.1", 332), ("body:10", "T-18.1", 332), ("body:11", "T-18.1", 332), ("body:12", "The Traffic Safety Amendment Act, 2014", 1123)]
   defRefs := []
 
-theorem instr_862_internalFaults :
-    internalFaults instr_862 = [("sch3:5-21", "84"), ("sch3:5-22", "84"), ("sch3:5-23", "84"), ("sch3:5-25", "85")] := by decide
-theorem instr_862_externalFaults :
-    externalFaults index instr_862 = [("body:12", "The Traffic Safety Amendment Act, 2014")] := by decide
-theorem instr_862_defRefFaults :
-    defRefFaults instr_862 = [] := by decide
+theorem instr_860_internalFaults :
+    internalFaults instr_860 = [("sch3:5-21", "84"), ("sch3:5-22", "84"), ("sch3:5-23", "84"), ("sch3:5-25", "85")] := by decide
+theorem instr_860_externalFaults :
+    externalFaults index instr_860 = [("body:12", "The Traffic Safety Amendment Act, 2014")] := by decide
+theorem instr_860_defRefFaults :
+    defRefFaults instr_860 = [] := by decide
 
-def instr_863 : Instr where
+def instr_861 : Instr where
   chapter := "T-18.1 Reg 14"
   title := "Seat Belt Exemption Regulations, 2014"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["p:(a)", "def:Act", "p:(b)", "def:Class"] }, { ctx := "body", label := "3", subs := ["p:(a)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "4", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "5", subs := ["p:(a)", "p:(b)", "sp:(i)", "sp:(ii)", "p:(c)"] }, { ctx := "body", label := "6", subs := ["p:(a)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "p:(b)", "cl:(A)", "cl:(B)", "cl:(C)"] }, { ctx := "body", label := "7", subs := [] }, { ctx := "body", label := "8", subs := [] }, { ctx := "body", label := "9", subs := ["ss:(1)", "ss:(2)"] }]
   defs := ["Act", "Class"]
   internalRefs := []
-  externalRefs := [("body:3", "T-18.1", 332), ("body:4", "T-18.1", 332), ("body:6", "V-2.1 Reg 10", 876), ("body:9", "The Traffic Safety Amendment Act, 2014", 1125)]
+  externalRefs := [("body:3", "T-18.1", 332), ("body:4", "T-18.1", 332), ("body:6", "V-2.1 Reg 10", 874), ("body:9", "The Traffic Safety Amendment Act, 2014", 1123)]
   defRefs := []
 
-theorem instr_863_internalFaults :
-    internalFaults instr_863 = [] := by decide
-theorem instr_863_externalFaults :
-    externalFaults index instr_863 = [("body:9", "The Traffic Safety Amendment Act, 2014")] := by decide
-theorem instr_863_defRefFaults :
-    defRefFaults instr_863 = [] := by decide
+theorem instr_861_internalFaults :
+    internalFaults instr_861 = [] := by decide
+theorem instr_861_externalFaults :
+    externalFaults index instr_861 = [("body:9", "The Traffic Safety Amendment Act, 2014")] := by decide
+theorem instr_861_defRefFaults :
+    defRefFaults instr_861 = [] := by decide
 
-def instr_864 : Instr where
+def instr_862 : Instr where
   chapter := "T-18.1 Reg 3"
   title := "Traﬃ c Safety Act Fees Regulations"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["ss:(1)", "p:(a)", "def:Act", "p:(b)", "p:(c)", "def:DWI course", "p:(d)", "def:ignition interlock program", "p:(e)", "def:passenger kilometre", "p:(f)", "def:perpetual trailer registration", "p:(g)", "def:Table", "p:(h)", "def:tonne kilometre", "ss:(2)"] }, { ctx := "body", label := "2.1", subs := ["def:rounded as necessary"] }, { ctx := "body", label := "3", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "sp:(i)", "sp:(ii)"] }, { ctx := "body", label := "4", subs := ["p:(a)", "p:(b)", "sp:(i)", "sp:(ii)"] }, { ctx := "body", label := "5", subs := [] }, { ctx := "body", label := "6", subs := [] }, { ctx := "body", label := "7", subs := [] }, { ctx := "body", label := "8", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "sp:(i)", "sp:(ii)", "sp:(iii)", "p:(e)"] }, { ctx := "body", label := "9", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "sp:(i)", "sp:(ii)"] }, { ctx := "body", label := "10", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "11", subs := ["ss:(1)", "p:(a)", "sp:(i)", "sp:(ii)", "p:(b)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "12", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "13", subs := ["p:(a)", "sp:(i)", "sp:(ii)", "p:(b)", "p:(c)", "p:(d)", "p:(e)"] }, { ctx := "body", label := "14", subs := [] }, { ctx := "body", label := "14.1", subs := ["ss:(1)", "p:(a)", "def:co-owner", "p:(b)", "def:eligible green vehicle", "p:(c)", "def:eligible period", "p:(d)", "def:green vehicle rebate", "p:(e)", "def:outstanding indebtedness", "sp:(i)", "sp:(ii)", "cl:(A)", "cl:(B)", "cl:(C)", "p:(f)", "def:owner’s certificate", "p:(g)", "def:rebate", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)"] }, { ctx := "body", label := "14.2", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "14.3", subs := ["ss:(1)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "15", subs := [] }, { ctx := "body", label := "16", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "17", subs := ["ss:(1)", "def:five-year driver’s licence", "ss:(2)", "ss:(2.1)", "ss:(2.2)", "ss:(3)", "p:(a)", "p:(b)", "ss:(4)", "ss:(5)"] }, { ctx := "body", label := "17.1", subs := ["ss:(1)", "def:driver’s licence", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "ss:(4)", "ss:(5)", "ss:(6)", "sp:(i)", "sp:(ii)", "sp:(iii)"] }, { ctx := "body", label := "17.2", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "18", subs := ["ss:(1)", "ss:(1.1)", "ss:(2)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "ss:(2.1)", "ss:(3)"] }, { ctx := "body", label := "19", subs := ["ss:(1)", "p:(a)", "p:(b)", "sp:(i)", "sp:(ii)", "sp:(iii)", "p:(c)", "p:(d)", "p:(e)", "sp:(iv)", "p:(f)", "p:(g)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)"] }, { ctx := "body", label := "20", subs := ["ss:(1)", "def:winter weight season", "ss:(2)"] }, { ctx := "body", label := "21", subs := [] }, { ctx := "body", label := "22", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)", "ss:(4)", "p:(c)", "ss:(4.1)", "ss:(5)", "ss:(5.1)", "ss:(6)", "sp:(i)", "sp:(ii)", "ss:(6.1)", "ss:(7)", "ss:(7.1)", "ss:(8)", "ss:(9)", "ss:(10)", "ss:(11)", "ss:(12)"] }, { ctx := "body", label := "23", subs := ["ss:(1)", "def:outstanding indebtedness", "p:(a)", "p:(b)", "sp:(i)", "sp:(ii)", "sp:(iii)", "ss:(2)", "p:(c)", "p:(d)", "ss:(3)", "ss:(4)", "ss:(5)"] }, { ctx := "body", label := "24", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)"] }, { ctx := "body", label := "25", subs := [] }, { ctx := "body", label := "26", subs := ["p:(a)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "sp:(v)", "sp:(vi)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "p:(h)", "p:(i)"] }, { ctx := "body", label := "27", subs := ["ss:(1)", "def:photo identification card", "ss:(2)", "ss:(3)", "p:(a)", "sp:(i)", "sp:(ii)", "sp:(iii)", "p:(b)", "p:(c)", "p:(d)", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)", "ss:(8)", "ss:(9)", "ss:(10)"] }, { ctx := "body", label := "27.1", subs := [] }, { ctx := "body", label := "27.2", subs := [] }, { ctx := "body", label := "28", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "p:(c)", "p:(d)"] }, { ctx := "body", label := "28.1", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)"] }, { ctx := "body", label := "29", subs := [] }, { ctx := "body", label := "29.1", subs := [] }, { ctx := "body", label := "29.2", subs := [] }, { ctx := "body", label := "30", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "p:(h)"] }, { ctx := "body", label := "31", subs := ["ss:(1)", "p:(a)", "def:collector’s licence plate", "p:(b)", "def:memorial cross licence plate", "p:(c)", "def:non-personalized licence plate", "p:(d)", "def:personalized licence plate", "p:(e)", "def:regular licence plate", "p:(f)", "def:Rider Pride licence plate", "p:(g)", "def:special design licence plate", "p:(g.1)", "def:Support our Troops licence plate", "p:(h)", "def:veteran’s licence plate", "p:(i)", "def:vintage Rider licence plate", "ss:(2)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "p:(h.1)", "p:(j)", "p:(j.1)", "p:(j.2)", "p:(k)", "p:(l)", "p:(m)", "p:(n)", "p:(o)", "p:(p)", "p:(q)"] }, { ctx := "body", label := "32", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(4.1)", "p:(a)", "p:(b)", "ss:(5)", "ss:(6)", "ss:(7)", "ss:(8)", "ss:(9)"] }, { ctx := "body", label := "33", subs := [] }, { ctx := "body", label := "34", subs := [] }, { ctx := "body", label := "35", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)"] }, { ctx := "body", label := "36", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "ss:(2)"] }, { ctx := "body", label := "36.1", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "ss:(2)"] }, { ctx := "body", label := "37", subs := ["p:(a)", "p:(a.1)", "p:(b)", "p:(c)", "p:(d)", "p:(e)"] }, { ctx := "body", label := "38", subs := [] }, { ctx := "body", label := "39", subs := ["ss:(1)", "def:financial institution", "ss:(2)"] }, { ctx := "body", label := "39.1", subs := [] }, { ctx := "body", label := "39.2", subs := ["ss:(1)", "def:person in default", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)"] }, { ctx := "body", label := "40", subs := [] }, { ctx := "body", label := "41", subs := [] }, { ctx := "body", label := "42", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "sch1", label := "5", subs := [] }, { ctx := "sch1", label := "6", subs := [] }, { ctx := "sch1", label := "7", subs := [] }, { ctx := "sch1", label := "8", subs := [] }, { ctx := "sch1", label := "9", subs := [] }, { ctx := "sch1", label := "10", subs := [] }, { ctx := "sch1", label := "11", subs := [] }, { ctx := "sch1", label := "12", subs := [] }, { ctx := "sch1", label := "13", subs := [] }, { ctx := "sch1", label := "14", subs := [] }, { ctx := "sch1", label := "15", subs := [] }, { ctx := "sch1", label := "16", subs := [] }, { ctx := "sch1", label := "17", subs := [] }, { ctx := "sch1", label := "18", subs := [] }, { ctx := "sch1", label := "19", subs := [] }, { ctx := "sch1", label := "20", subs := [] }, { ctx := "sch1", label := "21", subs := [] }, { ctx := "sch1", label := "22", subs := [] }, { ctx := "sch1", label := "23", subs := [] }, { ctx := "sch1", label := "24", subs := [] }, { ctx := "sch1", label := "25", subs := [] }, { ctx := "sch1", label := "26", subs := [] }, { ctx := "sch1", label := "27", subs := [] }, { ctx := "sch1", label := "28", subs := [] }, { ctx := "sch1", label := "29", subs := [] }, { ctx := "sch1", label := "30", subs := [] }, { ctx := "sch1", label := "31", subs := [] }, { ctx := "sch1", label := "32", subs := [] }, { ctx := "sch1", label := "33", subs := [] }, { ctx := "sch1", label := "34", subs := [] }, { ctx := "sch1", label := "35", subs := [] }, { ctx := "sch1", label := "36", subs := [] }, { ctx := "sch1", label := "37", subs := [] }, { ctx := "sch1", label := "38", subs := [] }, { ctx := "sch1", label := "39", subs := [] }, { ctx := "sch1", label := "40", subs := [] }, { ctx := "sch1", label := "41", subs := [] }, { ctx := "sch1", label := "42", subs := [] }, { ctx := "sch1", label := "43", subs := [] }, { ctx := "sch1", label := "44", subs := [] }, { ctx := "sch1", label := "45", subs := [] }, { ctx := "sch1", label := "46", subs := [] }, { ctx := "sch1", label := "47", subs := [] }, { ctx := "sch1", label := "48", subs := [] }, { ctx := "sch1", label := "49", subs := [] }, { ctx := "sch1", label := "50", subs := [] }, { ctx := "sch1", label := "51", subs := [] }, { ctx := "sch1", label := "52", subs := [] }, { ctx := "sch1", label := "53", subs := [] }, { ctx := "sch1", label := "54", subs := [] }, { ctx := "sch1", label := "55", subs := [] }, { ctx := "sch1", label := "56", subs := [] }, { ctx := "sch1", label := "57", subs := [] }, { ctx := "sch1", label := "58", subs := [] }, { ctx := "sch1", label := "59", subs := [] }, { ctx := "sch1", label := "60", subs := [] }, { ctx := "sch1", label := "61", subs := [] }, { ctx := "sch1", label := "62", subs := [] }, { ctx := "sch1", label := "63", subs := [] }, { ctx := "sch2", label := "5", subs := [] }, { ctx := "sch2", label := "6", subs := [] }, { ctx := "sch2", label := "7", subs := [] }, { ctx := "sch2", label := "8", subs := [] }, { ctx := "sch2", label := "9", subs := [] }, { ctx := "sch2", label := "10", subs := [] }, { ctx := "sch2", label := "11", subs := [] }, { ctx := "sch2", label := "12", subs := [] }, { ctx := "sch2", label := "13", subs := [] }, { ctx := "sch2", label := "14", subs := [] }, { ctx := "sch2", label := "15", subs := [] }, { ctx := "sch2", label := "16", subs := [] }, { ctx := "sch2", label := "17", subs := [] }, { ctx := "sch2", label := "18", subs := [] }, { ctx := "sch2", label := "19", subs := [] }, { ctx := "sch2", label := "20", subs := [] }, { ctx := "sch2", label := "21", subs := [] }, { ctx := "sch2", label := "22", subs := [] }, { ctx := "sch2", label := "23", subs := [] }, { ctx := "sch2", label := "24", subs := [] }, { ctx := "sch2", label := "25", subs := [] }, { ctx := "sch2", label := "26", subs := [] }, { ctx := "sch2", label := "27", subs := [] }, { ctx := "sch2", label := "28", subs := [] }, { ctx := "sch2", label := "29", subs := [] }, { ctx := "sch2", label := "30", subs := [] }, { ctx := "sch2", label := "31", subs := [] }, { ctx := "sch2", label := "32", subs := [] }, { ctx := "sch2", label := "33", subs := [] }, { ctx := "sch2", label := "34", subs := [] }, { ctx := "sch2", label := "35", subs := [] }, { ctx := "sch2", label := "36", subs := [] }, { ctx := "sch2", label := "37", subs := [] }, { ctx := "sch2", label := "38", subs := [] }, { ctx := "sch2", label := "39", subs := [] }, { ctx := "sch2", label := "40", subs := [] }, { ctx := "sch2", label := "41", subs := [] }, { ctx := "sch2", label := "42", subs := [] }, { ctx := "sch2", label := "43", subs := [] }, { ctx := "sch2", label := "44", subs := [] }, { ctx := "sch2", label := "45", subs := [] }, { ctx := "sch2", label := "46", subs := [] }, { ctx := "sch2", label := "47", subs := [] }, { ctx := "sch2", label := "48", subs := [] }, { ctx := "sch2", label := "49", subs := [] }, { ctx := "sch2", label := "50", subs := [] }, { ctx := "sch2", label := "51", subs := [] }, { ctx := "sch2", label := "52", subs := [] }, { ctx := "sch2", label := "53", subs := [] }, { ctx := "sch2", label := "54", subs := [] }, { ctx := "sch2", label := "55", subs := [] }, { ctx := "sch2", label := "56", subs := [] }, { ctx := "sch2", label := "57", subs := [] }, { ctx := "sch2", label := "58", subs := [] }, { ctx := "sch2", label := "59", subs := [] }, { ctx := "sch2", label := "60", subs := [] }, { ctx := "sch2", label := "61", subs := [] }, { ctx := "sch2", label := "62", subs := [] }, { ctx := "sch2", label := "63", subs := [] }, { ctx := "sch3", label := "5", subs := [] }, { ctx := "sch3", label := "6", subs := [] }, { ctx := "sch3", label := "7", subs := [] }, { ctx := "sch3", label := "8", subs := [] }, { ctx := "sch3", label := "9", subs := [] }, { ctx := "sch3", label := "10", subs := [] }, { ctx := "sch3", label := "11", subs := [] }, { ctx := "sch3", label := "12", subs := [] }, { ctx := "sch3", label := "13", subs := [] }, { ctx := "sch3", label := "14", subs := [] }, { ctx := "sch3", label := "15", subs := [] }, { ctx := "sch3", label := "16", subs := [] }, { ctx := "sch3", label := "17", subs := [] }, { ctx := "sch3", label := "18", subs := [] }, { ctx := "sch3", label := "19", subs := [] }, { ctx := "sch3", label := "20", subs := [] }, { ctx := "sch3", label := "21", subs := [] }, { ctx := "sch3", label := "22", subs := [] }, { ctx := "sch3", label := "23", subs := [] }, { ctx := "sch3", label := "24", subs := [] }, { ctx := "sch3", label := "25", subs := [] }, { ctx := "sch3", label := "26", subs := [] }, { ctx := "sch3", label := "27", subs := [] }, { ctx := "sch3", label := "28", subs := [] }, { ctx := "sch3", label := "29", subs := [] }, { ctx := "sch3", label := "30", subs := [] }, { ctx := "sch3", label := "31", subs := [] }, { ctx := "sch4", label := "5", subs := [] }, { ctx := "sch4", label := "6", subs := [] }, { ctx := "sch4", label := "7", subs := [] }, { ctx := "sch4", label := "8", subs := [] }, { ctx := "sch4", label := "9", subs := [] }, { ctx := "sch4", label := "10", subs := [] }, { ctx := "sch4", label := "11", subs := [] }, { ctx := "sch4", label := "12", subs := [] }, { ctx := "sch4", label := "13", subs := [] }, { ctx := "sch4", label := "14", subs := [] }, { ctx := "sch4", label := "15", subs := [] }, { ctx := "sch4", label := "16", subs := [] }, { ctx := "sch4", label := "17", subs := [] }, { ctx := "sch4", label := "18", subs := [] }, { ctx := "sch4", label := "19", subs := [] }, { ctx := "sch4", label := "20", subs := [] }, { ctx := "sch4", label := "21", subs := [] }, { ctx := "sch4", label := "22", subs := [] }, { ctx := "sch4", label := "23", subs := [] }, { ctx := "sch4", label := "24", subs := [] }, { ctx := "sch4", label := "25", subs := [] }, { ctx := "sch4", label := "26", subs := [] }, { ctx := "sch4", label := "27", subs := [] }, { ctx := "sch4", label := "28", subs := [] }, { ctx := "sch4", label := "29", subs := [] }, { ctx := "sch4", label := "30", subs := [] }, { ctx := "sch4", label := "31", subs := [] }, { ctx := "sch4", label := "32", subs := [] }, { ctx := "sch4", label := "33", subs := [] }, { ctx := "sch4", label := "34", subs := [] }, { ctx := "sch4", label := "35", subs := [] }, { ctx := "sch4", label := "36", subs := [] }, { ctx := "sch4", label := "37", subs := [] }, { ctx := "sch4", label := "38", subs := [] }, { ctx := "sch4", label := "39", subs := [] }, { ctx := "sch4", label := "40", subs := [] }, { ctx := "sch4", label := "41", subs := [] }, { ctx := "sch4", label := "42", subs := [] }, { ctx := "sch4", label := "43", subs := [] }, { ctx := "sch4", label := "44", subs := [] }, { ctx := "sch4", label := "45", subs := [] }, { ctx := "sch4", label := "46", subs := [] }, { ctx := "sch4", label := "47", subs := [] }, { ctx := "sch4", label := "48", subs := [] }, { ctx := "sch4", label := "49", subs := [] }, { ctx := "sch4", label := "50", subs := [] }, { ctx := "sch4", label := "51", subs := [] }, { ctx := "sch4", label := "52", subs := [] }, { ctx := "sch4", label := "53", subs := [] }, { ctx := "sch4", label := "54", subs := [] }, { ctx := "sch4", label := "55", subs := [] }, { ctx := "sch4", label := "56", subs := [] }, { ctx := "sch4", label := "57", subs := [] }, { ctx := "sch4", label := "58", subs := [] }, { ctx := "sch4", label := "59", subs := [] }, { ctx := "sch4", label := "60", subs := [] }, { ctx := "sch4", label := "61", subs := [] }, { ctx := "sch4", label := "62", subs := [] }, { ctx := "sch4", label := "63", subs := [] }, { ctx := "sch5", label := "5", subs := [] }, { ctx := "sch5", label := "6", subs := [] }, { ctx := "sch5", label := "7", subs := [] }, { ctx := "sch5", label := "8", subs := [] }, { ctx := "sch5", label := "9", subs := [] }, { ctx := "sch5", label := "10", subs := [] }, { ctx := "sch5", label := "11", subs := [] }, { ctx := "sch5", label := "12", subs := [] }, { ctx := "sch5", label := "13", subs := [] }, { ctx := "sch5", label := "14", subs := [] }, { ctx := "sch5", label := "15", subs := [] }, { ctx := "sch5", label := "16", subs := [] }, { ctx := "sch5", label := "17", subs := [] }, { ctx := "sch5", label := "18", subs := [] }, { ctx := "sch5", label := "19", subs := [] }, { ctx := "sch5", label := "20", subs := [] }, { ctx := "sch5", label := "21", subs := [] }, { ctx := "sch5", label := "22", subs := [] }, { ctx := "sch5", label := "23", subs := [] }, { ctx := "sch5", label := "24", subs := [] }, { ctx := "sch5", label := "25", subs := [] }, { ctx := "sch5", label := "26", subs := [] }, { ctx := "sch5", label := "27", subs := [] }, { ctx := "sch5", label := "28", subs := [] }, { ctx := "sch5", label := "29", subs := [] }, { ctx := "sch5", label := "30", subs := [] }, { ctx := "sch5", label := "31", subs := [] }, { ctx := "sch5", label := "32", subs := [] }, { ctx := "sch5", label := "33", subs := [] }, { ctx := "sch5", label := "34", subs := [] }, { ctx := "sch5", label := "35", subs := [] }, { ctx := "sch5", label := "36", subs := [] }, { ctx := "sch5", label := "37", subs := [] }, { ctx := "sch5", label := "38", subs := [] }, { ctx := "sch5", label := "39", subs := [] }, { ctx := "sch5", label := "40", subs := [] }, { ctx := "sch5", label := "41", subs := [] }, { ctx := "sch5", label := "42", subs := [] }, { ctx := "sch5", label := "43", subs := [] }, { ctx := "sch5", label := "44", subs := [] }, { ctx := "sch5", label := "45", subs := [] }, { ctx := "sch5", label := "46", subs := [] }, { ctx := "sch5", label := "47", subs := [] }, { ctx := "sch5", label := "48", subs := [] }, { ctx := "sch5", label := "49", subs := [] }, { ctx := "sch5", label := "50", subs := [] }, { ctx := "sch5", label := "51", subs := [] }, { ctx := "sch5", label := "52", subs := [] }, { ctx := "sch5", label := "53", subs := [] }, { ctx := "sch5", label := "54", subs := [] }, { ctx := "sch5", label := "55", subs := [] }, { ctx := "sch5", label := "56", subs := [] }, { ctx := "sch5", label := "57", subs := [] }, { ctx := "sch5", label := "58", subs := [] }, { ctx := "sch5", label := "59", subs := [] }, { ctx := "sch5", label := "60", subs := [] }, { ctx := "sch5", label := "61", subs := [] }, { ctx := "sch5", label := "62", subs := [] }, { ctx := "sch5", label := "63", subs := [] }, { ctx := "sch6", label := "5", subs := [] }, { ctx := "sch6", label := "6", subs := [] }, { ctx := "sch6", label := "7", subs := [] }, { ctx := "sch6", label := "8", subs := [] }, { ctx := "sch6", label := "9", subs := [] }, { ctx := "sch6", label := "10", subs := [] }, { ctx := "sch6", label := "11", subs := [] }, { ctx := "sch6", label := "12", subs := [] }, { ctx := "sch6", label := "13", subs := [] }, { ctx := "sch6", label := "14", subs := [] }]
   defs := ["Act", "DWI course", "ignition interlock program", "passenger kilometre", "perpetual trailer registration", "Table", "tonne kilometre", "rounded as necessary", "co-owner", "eligible green vehicle", "eligible period", "green vehicle rebate", "outstanding indebtedness", "owner’s certificate", "rebate", "five-year driver’s licence", "driver’s licence", "winter weight season", "photo identification card", "collector’s licence plate", "memorial cross licence plate", "non-personalized licence plate", "personalized licence plate", "regular licence plate", "Rider Pride licence plate", "special design licence plate", "Support our Troops licence plate", "veteran’s licence plate", "vintage Rider licence plate", "financial institution", "person in default"]
   internalRefs := [("body:14.1", "14.2", 16), ("body:14.2", "14.1", 15), ("body:17.1", "17.2", 22), ("body:17.1", "17", 20), ("body:17.2", "17.1", 21), ("body:19", "18", 23), ("body:24", "10", 10), ("body:24", "11", 11), ("body:27", "17", 20)]
-  externalRefs := [("body:2", "T-18.1", 332), ("body:14.3", "T-18.1", 332), ("body:15", "T-18.1", 332), ("body:16", "T-18.1", 332), ("body:17", "T-18.1", 332), ("body:17.1", "T-18.1", 332), ("body:19", "H-3.01 Reg 8", 605), ("body:22", "A-35 Reg 4", 928), ("body:27", "T-18.1", 332), ("body:27", "The Traffic Safety Court Saskatchewan Act, 1988", 1125), ("body:27", "T-18.1 Reg 2", 856), ("body:27.1", "T-18.1", 332), ("body:27.2", "T-18.1 Reg 2", 856), ("body:30", "T-18.1", 332), ("body:30", "T-18.1 Reg 2", 856), ("body:36.1", "T-18.1", 332), ("body:42", "T-18.1", 332)]
+  externalRefs := [("body:2", "T-18.1", 332), ("body:14.3", "T-18.1", 332), ("body:15", "T-18.1", 332), ("body:16", "T-18.1", 332), ("body:17", "T-18.1", 332), ("body:17.1", "T-18.1", 332), ("body:19", "H-3.01 Reg 8", 603), ("body:22", "A-35 Reg 4", 926), ("body:27", "T-18.1", 332), ("body:27", "The Traffic Safety Court Saskatchewan Act, 1988", 1123), ("body:27", "T-18.1 Reg 2", 854), ("body:27.1", "T-18.1", 332), ("body:27.2", "T-18.1 Reg 2", 854), ("body:30", "T-18.1", 332), ("body:30", "T-18.1 Reg 2", 854), ("body:36.1", "T-18.1", 332), ("body:42", "T-18.1", 332)]
   defRefs := []
 
-theorem instr_864_internalFaults :
-    internalFaults instr_864 = [] := by decide
-theorem instr_864_externalFaults :
-    externalFaults index instr_864 = [("body:27", "The Traffic Safety Court Saskatchewan Act, 1988")] := by decide
-theorem instr_864_defRefFaults :
-    defRefFaults instr_864 = [] := by decide
+theorem instr_862_internalFaults :
+    internalFaults instr_862 = [] := by decide
+theorem instr_862_externalFaults :
+    externalFaults index instr_862 = [("body:27", "The Traffic Safety Court Saskatchewan Act, 1988")] := by decide
+theorem instr_862_defRefFaults :
+    defRefFaults instr_862 = [] := by decide
 
-def instr_865 : Instr where
+def instr_863 : Instr where
   chapter := "T-18.1 Reg 7"
   title := "Traﬃ c Safety (Hand-held Electronic Communications Equipment)"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["def:Act"] }, { ctx := "body", label := "3", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "4", subs := ["ss:(1)", "ss:(2)"] }]
@@ -1017,68 +1017,100 @@ def instr_865 : Instr where
   externalRefs := [("body:3", "T-18.1", 332)]
   defRefs := []
 
-theorem instr_865_internalFaults :
-    internalFaults instr_865 = [("body:4", "11"), ("body:4", "12")] := by decide
-theorem instr_865_externalFaults :
-    externalFaults index instr_865 = [] := by decide
-theorem instr_865_defRefFaults :
-    defRefFaults instr_865 = [] := by decide
+theorem instr_863_internalFaults :
+    internalFaults instr_863 = [("body:4", "11"), ("body:4", "12")] := by decide
+theorem instr_863_externalFaults :
+    externalFaults index instr_863 = [] := by decide
+theorem instr_863_defRefFaults :
+    defRefFaults instr_863 = [] := by decide
 
-def instr_866 : Instr where
+def instr_864 : Instr where
   chapter := "T-18.1 Reg 11"
   title := "Regulations Traﬃ c Safety (Residency) Regulations"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["ss:(1)", "p:(a)", "def:Act", "p:(b)", "def:business operator", "p:(c)", "def:educational institution", "sp:(i)", "sp:(ii)", "p:(d)", "def:immediate family member", "p:(e)", "def:Indian band", "p:(f)", "def:parent", "sp:(iii)", "p:(g)", "def:permanent residence", "p:(h)", "def:place of business", "p:(i)", "def:resident", "p:(j)", "def:spouse", "cl:(A)", "cl:(B)", "p:(k)", "def:student", "p:(l)", "def:temporary residence", "sp:(iv)", "sp:(v)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "3", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "p:(a)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "sp:(v)", "sp:(vi)", "sp:(vii)", "cl:(A)", "cl:(B)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "4", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)", "p:(c)", "p:(d)", "sp:(i)", "sp:(ii)", "ss:(4)"] }, { ctx := "body", label := "4.1", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "p:(c)", "ss:(3)", "ss:(4)", "sp:(i)", "cl:(A)", "cl:(B)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "sp:(v)", "sp:(vi)"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "def:group", "p:(a)", "p:(b)", "p:(c)", "ss:(2)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "6", subs := ["ss:(1)", "p:(a)", "sp:(i)", "sp:(ii)", "p:(b)", "p:(c)", "sp:(iii)", "ss:(2)"] }, { ctx := "body", label := "7", subs := ["ss:(1)", "ss:(2)"] }]
   defs := ["Act", "business operator", "educational institution", "immediate family member", "Indian band", "parent", "permanent residence", "place of business", "resident", "spouse", "student", "temporary residence", "group"]
   internalRefs := [("body:4", "3", 2)]
-  externalRefs := [("body:4.1", "T-18.1", 332), ("body:4.1", "T-18.1 Reg 18", 862)]
+  externalRefs := [("body:4.1", "T-18.1", 332), ("body:4.1", "T-18.1 Reg 18", 860)]
   defRefs := []
 
-theorem instr_866_internalFaults :
-    internalFaults instr_866 = [] := by decide
-theorem instr_866_externalFaults :
-    externalFaults index instr_866 = [] := by decide
-theorem instr_866_defRefFaults :
-    defRefFaults instr_866 = [] := by decide
+theorem instr_864_internalFaults :
+    internalFaults instr_864 = [] := by decide
+theorem instr_864_externalFaults :
+    externalFaults index instr_864 = [] := by decide
+theorem instr_864_defRefFaults :
+    defRefFaults instr_864 = [] := by decide
 
-def instr_867 : Instr where
+def instr_865 : Instr where
   chapter := "T-18.1 Reg 10"
   title := "Traﬃ c Safety (Speed Monitoring) Regulations"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["p:(a)", "def:Act", "p:(a.1)", "def:ministry issued warning lights", "p:(b)", "def:speed monitored zone", "sp:(i)", "sp:(ii)", "sp:(iii)", "cl:(A)", "cl:(B)", "cl:(C)", "cl:(D)", "cl:(E)", "sp:(iv)", "sp:(v)", "sp:(vi)", "sp:(vii)", "sp:(viii)", "sp:(ix)"] }, { ctx := "body", label := "3", subs := ["p:(a)", "sp:(i)", "sp:(ii)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)"] }, { ctx := "body", label := "3.1", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)"] }, { ctx := "body", label := "3.2", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "ss:(2)"] }, { ctx := "body", label := "3.3", subs := [] }, { ctx := "body", label := "4", subs := ["p:(a)", "p:(b)", "sp:(i)", "sp:(ii)", "cl:(A)", "cl:(B)", "cl:(C)"] }, { ctx := "body", label := "5", subs := ["p:(a)", "p:(b)", "sp:(i)", "sp:(ii)", "sp:(iii)", "p:(c)", "cl:(A)", "cl:(B)", "cl:(C)"] }, { ctx := "body", label := "5.1", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "6", subs := ["ss:(1)", "ss:(2)"] }]
   defs := ["Act", "ministry issued warning lights", "speed monitored zone"]
   internalRefs := [("body:2", "4", 6), ("body:3", "2", 1), ("body:5", "2", 1), ("body:5.1", "2", 1)]
-  externalRefs := [("body:3.1", "T-18.1", 332), ("body:3.2", "T-18.1", 332), ("body:3.3", "T-18.1", 332), ("body:4", "T-18.1", 332), ("body:5", "T-18.1", 332), ("body:5.1", "T-18.1", 332), ("body:5.1", "S-63.1 Reg 2", 840), ("body:6", "The Traffic Safety Amendment Act, 2013", 1125)]
+  externalRefs := [("body:3.1", "T-18.1", 332), ("body:3.2", "T-18.1", 332), ("body:3.3", "T-18.1", 332), ("body:4", "T-18.1", 332), ("body:5", "T-18.1", 332), ("body:5.1", "T-18.1", 332), ("body:5.1", "S-63.1 Reg 2", 838), ("body:6", "The Traffic Safety Amendment Act, 2013", 1123)]
   defRefs := []
 
-theorem instr_867_internalFaults :
-    internalFaults instr_867 = [] := by decide
-theorem instr_867_externalFaults :
-    externalFaults index instr_867 = [("body:6", "The Traffic Safety Amendment Act, 2013")] := by decide
-theorem instr_867_defRefFaults :
-    defRefFaults instr_867 = [] := by decide
+theorem instr_865_internalFaults :
+    internalFaults instr_865 = [] := by decide
+theorem instr_865_externalFaults :
+    externalFaults index instr_865 = [("body:6", "The Traffic Safety Amendment Act, 2013")] := by decide
+theorem instr_865_defRefFaults :
+    defRefFaults instr_865 = [] := by decide
 
-def instr_868 : Instr where
+def instr_866 : Instr where
   chapter := "T-18.1 Reg 17"
   title := "Regulations, 2006. See SR 45/2013, s.4. Vehicle Impoundment (General) Regulations, 2014"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["ss:(1)", "p:(a)", "def:Act", "p:(b)", "def:Form", "p:(c)", "def:hearing officer", "p:(d)", "def:licence issuer", "p:(e)", "def:owner", "p:(f)", "def:Table", "p:(g)", "def:tow truck operator", "ss:(2)", "def:unauthorized driver"] }, { ctx := "body", label := "3", subs := [] }, { ctx := "body", label := "4", subs := [] }, { ctx := "body", label := "4.1", subs := [] }, { ctx := "body", label := "5", subs := [] }, { ctx := "body", label := "6", subs := [] }, { ctx := "body", label := "7", subs := [] }, { ctx := "body", label := "8", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "9", subs := [] }, { ctx := "body", label := "10", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)"] }, { ctx := "body", label := "11", subs := [] }, { ctx := "body", label := "11.1", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "p:(c)", "ss:(3)"] }, { ctx := "body", label := "12", subs := [] }, { ctx := "body", label := "13", subs := [] }, { ctx := "body", label := "14", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "15", subs := [] }, { ctx := "body", label := "16", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "17", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)"] }, { ctx := "body", label := "18", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)"] }, { ctx := "body", label := "19", subs := ["def:Criminal Code offence", "p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "20", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "sp:(i)", "cl:(A)", "cl:(B)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "p:(d)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "21", subs := [] }, { ctx := "body", label := "22", subs := [] }, { ctx := "body", label := "23", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "23.1", subs := ["ss:(1)", "def:commercial vehicle", "p:(a)", "sp:(i)", "sp:(ii)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "ss:(1.1)", "ss:(2)", "ss:(3)", "ss:(3.1)", "ss:(4)"] }, { ctx := "body", label := "23.2", subs := ["ss:(1)", "def:appellant", "ss:(1.1)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)", "p:(a)", "p:(b)", "p:(c)", "ss:(7)", "ss:(8)"] }, { ctx := "body", label := "24", subs := [] }, { ctx := "body", label := "25", subs := [] }, { ctx := "body", label := "26", subs := [] }, { ctx := "body", label := "27", subs := [] }, { ctx := "body", label := "28", subs := [] }, { ctx := "body", label := "29", subs := [] }, { ctx := "body", label := "30", subs := [] }, { ctx := "body", label := "31", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)"] }, { ctx := "body", label := "31.1", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)", "p:(a)", "p:(b)", "p:(c)", "ss:(5)"] }, { ctx := "body", label := "31.2", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "31.3", subs := [] }, { ctx := "body", label := "31.4", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)"] }, { ctx := "body", label := "32", subs := [] }, { ctx := "body", label := "33", subs := ["ss:(1)", "ss:(2)"] }]
   defs := ["Act", "Form", "hearing officer", "licence issuer", "owner", "Table", "tow truck operator", "unauthorized driver", "Criminal Code offence", "commercial vehicle", "appellant"]
   internalRefs := [("body:8", "146", 41), ("body:8", "146.1", 41), ("body:8", "146.2", 41), ("body:8", "150", 41), ("body:8", "150.1", 41), ("body:10", "146", 41), ("body:10", "146.1", 41), ("body:10", "146.2", 41), ("body:10", "148", 41), ("body:10", "150", 41), ("body:10", "150.1", 41), ("body:10", "150.11", 41), ("body:20", "25", 28), ("body:23", "23.1", 25), ("body:23", "20", 21), ("body:23.1", "23", 24), ("body:23.1", "20", 21), ("body:23.2", "23", 24), ("body:31.1", "23", 24), ("body:31.4", "23", 24)]
-  externalRefs := [("body:2", "T-18.1", 332), ("body:2", "the Criminal Code", 1125), ("body:3", "T-18.1", 332), ("body:8", "T-18.1", 332), ("body:10", "T-18.1", 332), ("body:11.1", "T-18.1", 332), ("body:14", "T-18.1", 332), ("body:16", "T-18.1", 332), ("body:17", "T-18.1", 332), ("body:18", "T-18.1", 332), ("body:19", "the Criminal Code", 1125), ("body:20", "T-18.1", 332), ("body:31", "T-18.1", 332), ("body:31.1", "T-18.1", 332), ("body:31.2", "T-18.1", 332), ("body:31.3", "T-18.1", 332), ("body:31.4", "T-18.1", 332), ("body:33", "The Traffic Safety Amendment Act, 2014", 1125)]
+  externalRefs := [("body:2", "T-18.1", 332), ("body:2", "the Criminal Code", 1123), ("body:3", "T-18.1", 332), ("body:8", "T-18.1", 332), ("body:10", "T-18.1", 332), ("body:11.1", "T-18.1", 332), ("body:14", "T-18.1", 332), ("body:16", "T-18.1", 332), ("body:17", "T-18.1", 332), ("body:18", "T-18.1", 332), ("body:19", "the Criminal Code", 1123), ("body:20", "T-18.1", 332), ("body:31", "T-18.1", 332), ("body:31.1", "T-18.1", 332), ("body:31.2", "T-18.1", 332), ("body:31.3", "T-18.1", 332), ("body:31.4", "T-18.1", 332), ("body:33", "The Traffic Safety Amendment Act, 2014", 1123)]
   defRefs := []
 
-theorem instr_868_internalFaults :
-    internalFaults instr_868 = [("body:8", "146"), ("body:8", "146.1"), ("body:8", "146.2"), ("body:8", "150"), ("body:8", "150.1"), ("body:10", "146"), ("body:10", "146.1"), ("body:10", "146.2"), ("body:10", "148"), ("body:10", "150"), ("body:10", "150.1"), ("body:10", "150.11")] := by decide
-theorem instr_868_externalFaults :
-    externalFaults index instr_868 = [("body:2", "the Criminal Code"), ("body:19", "the Criminal Code"), ("body:33", "The Traffic Safety Amendment Act, 2014")] := by decide
-theorem instr_868_defRefFaults :
-    defRefFaults instr_868 = [] := by decide
+theorem instr_866_internalFaults :
+    internalFaults instr_866 = [("body:8", "146"), ("body:8", "146.1"), ("body:8", "146.2"), ("body:8", "150"), ("body:8", "150.1"), ("body:10", "146"), ("body:10", "146.1"), ("body:10", "146.2"), ("body:10", "148"), ("body:10", "150"), ("body:10", "150.1"), ("body:10", "150.11")] := by decide
+theorem instr_866_externalFaults :
+    externalFaults index instr_866 = [("body:2", "the Criminal Code"), ("body:19", "the Criminal Code"), ("body:33", "The Traffic Safety Amendment Act, 2014")] := by decide
+theorem instr_866_defRefFaults :
+    defRefFaults instr_866 = [] := by decide
 
-def instr_869 : Instr where
+def instr_867 : Instr where
   chapter := "T-18.1 Reg 4"
   title := "Vehicle Impoundment (Public Order) Regulations, 2007"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["ss:(1)", "p:(a)", "def:Act", "p:(b)", "def:Form", "p:(c)", "def:tow truck operator", "ss:(2)", "def:owner"] }, { ctx := "body", label := "3", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "4", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "6", subs := [] }, { ctx := "body", label := "7", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "8", subs := [] }, { ctx := "body", label := "9", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "p:(a)", "sp:(i)", "sp:(ii)", "p:(b)", "ss:(4)"] }, { ctx := "body", label := "10", subs := [] }, { ctx := "body", label := "11", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "12", subs := [] }, { ctx := "body", label := "13", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "14", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "sp:(v)", "p:(c)", "p:(d)", "p:(e)", "ss:(3)", "ss:(4)", "ss:(5)"] }, { ctx := "body", label := "15", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "16", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "17", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "18", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)"] }, { ctx := "body", label := "19", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "20", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)"] }, { ctx := "body", label := "21", subs := [] }, { ctx := "body", label := "22", subs := [] }, { ctx := "sch1", label := "1", subs := [] }, { ctx := "sch2", label := "1", subs := [] }, { ctx := "sch3", label := "1", subs := [] }, { ctx := "sch3", label := "2", subs := [] }, { ctx := "sch3", label := "3", subs := [] }, { ctx := "sch3", label := "4", subs := [] }, { ctx := "sch3", label := "1-2", subs := [] }]
   defs := ["Act", "Form", "tow truck operator", "owner"]
   internalRefs := [("body:7", "5", 4), ("body:15", "19", 18), ("body:16", "19", 18), ("body:19", "16", 15)]
   externalRefs := [("body:4", "T-18.1", 332), ("body:5", "T-18.1", 332), ("body:7", "T-18.1", 332), ("body:8", "T-18.1", 332), ("body:9", "T-18.1", 332), ("body:11", "T-18.1", 332), ("body:12", "T-18.1", 332), ("body:14", "T-18.1", 332), ("body:17", "T-18.1", 332), ("body:18", "T-18.1", 332), ("body:20", "T-18.1", 332), ("sch3:1", "T-18.1", 332), ("sch3:4", "T-18.1", 332)]
+  defRefs := []
+
+theorem instr_867_internalFaults :
+    internalFaults instr_867 = [] := by decide
+theorem instr_867_externalFaults :
+    externalFaults index instr_867 = [] := by decide
+theorem instr_867_defRefFaults :
+    defRefFaults instr_867 = [] := by decide
+
+def instr_868 : Instr where
+  chapter := "T-18.1 Reg 6"
+  title := "Vehicle Inspection Procedure Regulations, 2007"
+  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["ss:(1)", "p:(a)", "def:Act", "p:(b)", "def:applicable type of vehicle", "p:(c)", "def:class", "p:(d)", "def:first-time registered vehicle", "p:(e)", "def:gross vehicle weight", "sp:(i)", "sp:(ii)", "p:(f)", "def:inspection mechanic", "p:(g)", "def:inspection mechanic certificate", "p:(h)", "def:inspection station", "p:(i)", "def:instructions", "p:(j)", "def:new vehicle", "p:(k)", "def:pressurized fuel", "p:(l)", "def:registered", "p:(m)", "def:safety officer", "p:(n)", "def:signing officer", "p:(n.1)", "def:signing officer certificate", "p:(o)", "def:stage 1 inspection", "p:(p)", "def:stage 1 inspection certificate", "p:(q)", "def:stage 1 inspection station certificate", "p:(r)", "def:stage 2 inspection", "p:(s)", "def:stage 2 inspection certificate", "p:(t)", "def:stage 2 inspection station certificate", "p:(u)", "def:total loss vehicle", "ss:(2)"] }, { ctx := "body", label := "3", subs := [] }, { ctx := "body", label := "4", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "6", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)"] }, { ctx := "body", label := "7", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)", "ss:(8)"] }, { ctx := "body", label := "10", subs := ["p:(b)"] }, { ctx := "body", label := "8", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "ss:(2)", "sp:(i)", "sp:(ii)", "p:(f)", "ss:(3)"] }, { ctx := "body", label := "9", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "p:(h)", "p:(i)", "p:(j)"] }, { ctx := "body", label := "11", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)"] }, { ctx := "body", label := "12", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "sp:(i)", "sp:(ii)"] }, { ctx := "body", label := "13", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "14", subs := [] }, { ctx := "body", label := "15", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "sp:(i)", "sp:(ii)", "sp:(iii)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "15.1", subs := [] }, { ctx := "body", label := "16", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)", "ss:(4)", "ss:(5)", "ss:(6)"] }, { ctx := "body", label := "17", subs := ["ss:(1)", "p:(a)", "p:(b)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "sp:(v)", "sp:(vi)", "sp:(vii)", "sp:(viii)", "p:(c)", "p:(d)", "ss:(2)"] }, { ctx := "body", label := "18", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "19", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)"] }, { ctx := "body", label := "20", subs := [] }, { ctx := "body", label := "21", subs := [] }]
+  defs := ["Act", "applicable type of vehicle", "class", "first-time registered vehicle", "gross vehicle weight", "inspection mechanic", "inspection mechanic certificate", "inspection station", "instructions", "new vehicle", "pressurized fuel", "registered", "safety officer", "signing officer", "signing officer certificate", "stage 1 inspection", "stage 1 inspection certificate", "stage 1 inspection station certificate", "stage 2 inspection", "stage 2 inspection certificate", "stage 2 inspection station certificate", "total loss vehicle"]
+  internalRefs := [("body:2", "8", 8), ("body:2", "6", 5), ("body:2", "7", 6), ("body:2", "9", 9), ("body:4", "6", 5), ("body:4", "7", 6), ("body:6", "8", 8), ("body:6", "9", 9), ("body:7", "8", 8), ("body:7", "9", 9), ("body:15.1", "15", 14), ("body:16", "3", 2)]
+  externalRefs := [("body:2", "T-18.1 Reg 12", 869), ("body:3", "T-18.1", 332)]
+  defRefs := []
+
+theorem instr_868_internalFaults :
+    internalFaults instr_868 = [] := by decide
+theorem instr_868_externalFaults :
+    externalFaults index instr_868 = [] := by decide
+theorem instr_868_defRefFaults :
+    defRefFaults instr_868 = [] := by decide
+
+def instr_869 : Instr where
+  chapter := "T-18.1 Reg 12"
+  title := "Vehicle Inspection Regulations, 2013"
+  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["ss:(1)", "p:(a)", "def:Act", "p:(b)", "def:class", "p:(c)", "def:first-time registered vehicle", "sp:(i)", "sp:(ii)", "p:(d)", "def:gross vehicle weight", "p:(e)", "def:new vehicle", "p:(f)", "def:pressurized fuel", "p:(g)", "def:registered", "p:(h)", "def:stage 1 inspection certificate", "def:stage 2 inspection certificate", "p:(j)", "def:total loss vehicle", "ss:(2)", "sp:(iii)", "sp:(iv)", "cl:(A)", "cl:(B)"] }, { ctx := "body", label := "3", subs := [] }, { ctx := "body", label := "4", subs := ["p:(a)", "sp:(i)", "sp:(ii)", "p:(a.1)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "cl:(A)", "cl:(B)", "sp:(iii)", "sp:(iv)", "p:(f)", "p:(g)", "p:(h)", "p:(i)"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "6", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "7", subs := [] }, { ctx := "body", label := "8", subs := [] }]
+  defs := ["Act", "class", "first-time registered vehicle", "gross vehicle weight", "new vehicle", "pressurized fuel", "registered", "stage 1 inspection certificate", "stage 2 inspection certificate", "total loss vehicle"]
+  internalRefs := [("body:3", "6", 5), ("body:4", "6", 5), ("body:6", "4", 3), ("body:6", "3", 2)]
+  externalRefs := [("body:3", "T-18.1", 332), ("body:4", "T-18.1", 332), ("body:5", "T-18.1", 332)]
   defRefs := []
 
 theorem instr_869_internalFaults :
@@ -1089,12 +1121,12 @@ theorem instr_869_defRefFaults :
     defRefFaults instr_869 = [] := by decide
 
 def instr_870 : Instr where
-  chapter := "T-18.1 Reg 6"
-  title := "Vehicle Inspection Procedure Regulations, 2007"
-  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["ss:(1)", "p:(a)", "def:Act", "p:(b)", "def:applicable type of vehicle", "p:(c)", "def:class", "p:(d)", "def:first-time registered vehicle", "p:(e)", "def:gross vehicle weight", "sp:(i)", "sp:(ii)", "p:(f)", "def:inspection mechanic", "p:(g)", "def:inspection mechanic certificate", "p:(h)", "def:inspection station", "p:(i)", "def:instructions", "p:(j)", "def:new vehicle", "p:(k)", "def:pressurized fuel", "p:(l)", "def:registered", "p:(m)", "def:safety officer", "p:(n)", "def:signing officer", "p:(n.1)", "def:signing officer certificate", "p:(o)", "def:stage 1 inspection", "p:(p)", "def:stage 1 inspection certificate", "p:(q)", "def:stage 1 inspection station certificate", "p:(r)", "def:stage 2 inspection", "p:(s)", "def:stage 2 inspection certificate", "p:(t)", "def:stage 2 inspection station certificate", "p:(u)", "def:total loss vehicle", "ss:(2)"] }, { ctx := "body", label := "3", subs := [] }, { ctx := "body", label := "4", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "6", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)"] }, { ctx := "body", label := "7", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)", "ss:(8)"] }, { ctx := "body", label := "10", subs := ["p:(b)"] }, { ctx := "body", label := "8", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "ss:(2)", "sp:(i)", "sp:(ii)", "p:(f)", "ss:(3)"] }, { ctx := "body", label := "9", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "p:(h)", "p:(i)", "p:(j)"] }, { ctx := "body", label := "11", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)"] }, { ctx := "body", label := "12", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "sp:(i)", "sp:(ii)"] }, { ctx := "body", label := "13", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "14", subs := [] }, { ctx := "body", label := "15", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "sp:(i)", "sp:(ii)", "sp:(iii)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "15.1", subs := [] }, { ctx := "body", label := "16", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)", "ss:(4)", "ss:(5)", "ss:(6)"] }, { ctx := "body", label := "17", subs := ["ss:(1)", "p:(a)", "p:(b)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "sp:(v)", "sp:(vi)", "sp:(vii)", "sp:(viii)", "p:(c)", "p:(d)", "ss:(2)"] }, { ctx := "body", label := "18", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "19", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)"] }, { ctx := "body", label := "20", subs := [] }, { ctx := "body", label := "21", subs := [] }]
-  defs := ["Act", "applicable type of vehicle", "class", "first-time registered vehicle", "gross vehicle weight", "inspection mechanic", "inspection mechanic certificate", "inspection station", "instructions", "new vehicle", "pressurized fuel", "registered", "safety officer", "signing officer", "signing officer certificate", "stage 1 inspection", "stage 1 inspection certificate", "stage 1 inspection station certificate", "stage 2 inspection", "stage 2 inspection certificate", "stage 2 inspection station certificate", "total loss vehicle"]
-  internalRefs := [("body:2", "8", 8), ("body:2", "6", 5), ("body:2", "7", 6), ("body:2", "9", 9), ("body:4", "6", 5), ("body:4", "7", 6), ("body:6", "8", 8), ("body:6", "9", 9), ("body:7", "8", 8), ("body:7", "9", 9), ("body:15.1", "15", 14), ("body:16", "3", 2)]
-  externalRefs := [("body:2", "T-18.1 Reg 12", 871), ("body:3", "T-18.1", 332)]
+  chapter := "T-20.2 Reg 1"
+  title := "Trespass to Property Regulations"
+  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["ss:(1)", "def:Act", "ss:(2)", "def:person"] }, { ctx := "body", label := "3", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "3.1", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)"] }, { ctx := "body", label := "4", subs := [] }]
+  defs := ["Act", "person"]
+  internalRefs := []
+  externalRefs := [("body:3", "T-20.2", 1079), ("body:3.1", "T-20.2", 1079)]
   defRefs := []
 
 theorem instr_870_internalFaults :
@@ -1105,28 +1137,28 @@ theorem instr_870_defRefFaults :
     defRefFaults instr_870 = [] := by decide
 
 def instr_871 : Instr where
-  chapter := "T-18.1 Reg 12"
-  title := "Vehicle Inspection Regulations, 2013"
-  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["ss:(1)", "p:(a)", "def:Act", "p:(b)", "def:class", "p:(c)", "def:first-time registered vehicle", "sp:(i)", "sp:(ii)", "p:(d)", "def:gross vehicle weight", "p:(e)", "def:new vehicle", "p:(f)", "def:pressurized fuel", "p:(g)", "def:registered", "p:(h)", "def:stage 1 inspection certificate", "def:stage 2 inspection certificate", "p:(j)", "def:total loss vehicle", "ss:(2)", "sp:(iii)", "sp:(iv)", "cl:(A)", "cl:(B)"] }, { ctx := "body", label := "3", subs := [] }, { ctx := "body", label := "4", subs := ["p:(a)", "sp:(i)", "sp:(ii)", "p:(a.1)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "cl:(A)", "cl:(B)", "sp:(iii)", "sp:(iv)", "p:(f)", "p:(g)", "p:(h)", "p:(i)"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "6", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "7", subs := [] }, { ctx := "body", label := "8", subs := [] }]
-  defs := ["Act", "class", "first-time registered vehicle", "gross vehicle weight", "new vehicle", "pressurized fuel", "registered", "stage 1 inspection certificate", "stage 2 inspection certificate", "total loss vehicle"]
-  internalRefs := [("body:3", "6", 5), ("body:4", "6", 5), ("body:6", "4", 3), ("body:6", "3", 2)]
-  externalRefs := [("body:3", "T-18.1", 332), ("body:4", "T-18.1", 332), ("body:5", "T-18.1", 332)]
+  chapter := "T-22.2 Reg 1"
+  title := "Trust and Loan Corporations Regulations, 1999"
+  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["ss:(1)", "p:(a)", "def:Act", "p:(b)", "def:beneficial ownership", "p:(c)", "def:deposit", "sp:(i)", "sp:(ii)", "p:(d)", "def:entity", "p:(e)", "p:(f)", "def:regulatory capital", "ss:(2)"] }, { ctx := "body", label := "3", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(2.1)", "ss:(3)", "ss:(3.1)", "ss:(4)"] }, { ctx := "body", label := "4", subs := ["p:(a)", "def:agreement", "p:(b)", "def:property", "p:(c)", "def:security agreement"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "6", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "sp:(i)", "sp:(ii)", "ss:(2)"] }, { ctx := "body", label := "7", subs := ["p:(a)", "p:(b)", "sp:(i)", "sp:(ii)", "sp:(iii)"] }, { ctx := "body", label := "8", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "9", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "10", subs := [] }, { ctx := "body", label := "11", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "12", subs := [] }, { ctx := "body", label := "13", subs := ["p:(a)", "sp:(i)", "sp:(ii)", "p:(b)"] }, { ctx := "body", label := "14", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)"] }, { ctx := "body", label := "15", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)"] }, { ctx := "body", label := "16", subs := ["p:(a)", "def:applicable date", "p:(b)", "def:assets of little or no realizable value", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "sp:(v)", "p:(c)", "def:book value", "p:(d)", "def:eligible financial institution", "p:(e)", "def:financial institution", "sp:(vi)", "sp:(vii)", "p:(f)", "def:liquid assets", "p:(g)", "def:OECD country", "p:(h)", "def:OECD government", "p:(i)", "def:off-balance sheet assets", "p:(j)", "def:on-balance sheet assets", "p:(k)", "def:short-term liabilities", "p:(l)", "def:tier 1 capital", "p:(m)", "def:tier 2 capital", "p:(n)", "def:tier 2A capital", "p:(o)", "def:tier 2B capital", "p:(p)", "def:total assets", "p:(q)", "def:total capital"] }, { ctx := "body", label := "17", subs := [] }, { ctx := "body", label := "18", subs := [] }, { ctx := "body", label := "19", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "20", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "p:(c)", "p:(d)"] }, { ctx := "body", label := "21", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "22", subs := [] }, { ctx := "body", label := "23", subs := [] }, { ctx := "body", label := "24", subs := [] }, { ctx := "body", label := "25", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "26", subs := ["ss:(1)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "27", subs := ["ss:(1)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "28", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "29", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "sp:(i)", "sp:(ii)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "p:(h)", "p:(i)", "p:(j)", "p:(k)", "p:(l)"] }, { ctx := "body", label := "30", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "p:(h)"] }, { ctx := "body", label := "31", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)"] }, { ctx := "body", label := "32", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)"] }, { ctx := "body", label := "33", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "34", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "35", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "36", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "p:(h)", "p:(i)", "p:(j)", "p:(k)", "p:(l)", "p:(m)", "p:(n)", "p:(o)"] }, { ctx := "body", label := "37", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "38", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)"] }, { ctx := "body", label := "39", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "39.1", subs := [] }, { ctx := "body", label := "40", subs := [] }, { ctx := "body", label := "41", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "42", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "43", subs := [] }, { ctx := "body", label := "44", subs := ["ss:(2)"] }, { ctx := "sch1", label := "1.1", subs := [] }, { ctx := "sch1", label := "1.2", subs := ["p:(a)", "p:(b)", "sp:(i)", "sp:(ii)"] }, { ctx := "sch1", label := "1.3", subs := [] }, { ctx := "sch1", label := "1.4", subs := [] }, { ctx := "sch1", label := "1.5", subs := [] }, { ctx := "sch1", label := "1.6", subs := [] }, { ctx := "sch1", label := "1.7", subs := [] }, { ctx := "sch1", label := "1.8", subs := [] }, { ctx := "sch1", label := "2", subs := [] }, { ctx := "sch1", label := "2.1", subs := [] }, { ctx := "sch1", label := "2.2", subs := [] }, { ctx := "sch1", label := "2.3", subs := [] }, { ctx := "sch1", label := "2.4", subs := [] }, { ctx := "sch1", label := "2.5", subs := [] }]
+  defs := ["Act", "beneficial ownership", "deposit", "entity", "regulatory capital", "agreement", "property", "security agreement", "applicable date", "assets of little or no realizable value", "book value", "eligible financial institution", "financial institution", "liquid assets", "OECD country", "OECD government", "off-balance sheet assets", "on-balance sheet assets", "short-term liabilities", "tier 1 capital", "tier 2 capital", "tier 2A capital", "tier 2B capital", "total assets", "total capital"]
+  internalRefs := [("body:5", "6", 5), ("body:8", "6", 5), ("body:21", "20", 19), ("body:26", "20", 19), ("body:27", "20", 19), ("body:27", "28", 27), ("body:28", "20", 19), ("body:31", "29", 28), ("body:42", "41", 41), ("sch1:1.1", "body:39", 38), ("sch1:1.5", "body:26", 25), ("sch1:1.5", "body:27", 26), ("sch1:1.8", "body:33", 32)]
+  externalRefs := [("body:2", "the federal Act", 1123), ("body:13", "the federal Act", 1123), ("body:35", "T-22.2", 1080), ("body:37", "T-22.2", 1080), ("body:38", "T-22.2", 1080), ("body:39", "T-22.2", 1080), ("body:39.1", "T-22.2", 1080), ("body:41", "T-22.2", 1080), ("body:44", "T-22.2", 1080), ("sch1:1.3", "T-22.2", 1080), ("sch1:2.5", "T-22.2", 1080)]
   defRefs := []
 
 theorem instr_871_internalFaults :
     internalFaults instr_871 = [] := by decide
 theorem instr_871_externalFaults :
-    externalFaults index instr_871 = [] := by decide
+    externalFaults index instr_871 = [("body:2", "the federal Act"), ("body:13", "the federal Act")] := by decide
 theorem instr_871_defRefFaults :
     defRefFaults instr_871 = [] := by decide
 
 def instr_872 : Instr where
-  chapter := "T-20.2 Reg 1"
-  title := "Trespass to Property Regulations"
-  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["ss:(1)", "def:Act", "ss:(2)", "def:person"] }, { ctx := "body", label := "3", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "3.1", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)"] }, { ctx := "body", label := "4", subs := [] }]
-  defs := ["Act", "person"]
+  chapter := "U-11 Reg 21"
+  title := "Prisoner Escort and Prisoner Security Regulations, 2002"
+  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "3", subs := [] }, { ctx := "body", label := "4", subs := [] }, { ctx := "body", label := "5", subs := [] }, { ctx := "body", label := "6", subs := ["ss:(1)", "ss:(2)"] }]
+  defs := []
   internalRefs := []
-  externalRefs := [("body:3", "T-20.2", 1081), ("body:3.1", "T-20.2", 1081)]
+  externalRefs := [("body:2", "U-11", 338)]
   defRefs := []
 
 theorem instr_872_internalFaults :
@@ -1137,38 +1169,6 @@ theorem instr_872_defRefFaults :
     defRefFaults instr_872 = [] := by decide
 
 def instr_873 : Instr where
-  chapter := "T-22.2 Reg 1"
-  title := "Trust and Loan Corporations Regulations, 1999"
-  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["ss:(1)", "p:(a)", "def:Act", "p:(b)", "def:beneficial ownership", "p:(c)", "def:deposit", "sp:(i)", "sp:(ii)", "p:(d)", "def:entity", "p:(e)", "p:(f)", "def:regulatory capital", "ss:(2)"] }, { ctx := "body", label := "3", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(2.1)", "ss:(3)", "ss:(3.1)", "ss:(4)"] }, { ctx := "body", label := "4", subs := ["p:(a)", "def:agreement", "p:(b)", "def:property", "p:(c)", "def:security agreement"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "6", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "sp:(i)", "sp:(ii)", "ss:(2)"] }, { ctx := "body", label := "7", subs := ["p:(a)", "p:(b)", "sp:(i)", "sp:(ii)", "sp:(iii)"] }, { ctx := "body", label := "8", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "9", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "10", subs := [] }, { ctx := "body", label := "11", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "12", subs := [] }, { ctx := "body", label := "13", subs := ["p:(a)", "sp:(i)", "sp:(ii)", "p:(b)"] }, { ctx := "body", label := "14", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)"] }, { ctx := "body", label := "15", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)"] }, { ctx := "body", label := "16", subs := ["p:(a)", "def:applicable date", "p:(b)", "def:assets of little or no realizable value", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "sp:(v)", "p:(c)", "def:book value", "p:(d)", "def:eligible financial institution", "p:(e)", "def:financial institution", "sp:(vi)", "sp:(vii)", "p:(f)", "def:liquid assets", "p:(g)", "def:OECD country", "p:(h)", "def:OECD government", "p:(i)", "def:off-balance sheet assets", "p:(j)", "def:on-balance sheet assets", "p:(k)", "def:short-term liabilities", "p:(l)", "def:tier 1 capital", "p:(m)", "def:tier 2 capital", "p:(n)", "def:tier 2A capital", "p:(o)", "def:tier 2B capital", "p:(p)", "def:total assets", "p:(q)", "def:total capital"] }, { ctx := "body", label := "17", subs := [] }, { ctx := "body", label := "18", subs := [] }, { ctx := "body", label := "19", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "20", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "p:(c)", "p:(d)"] }, { ctx := "body", label := "21", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "22", subs := [] }, { ctx := "body", label := "23", subs := [] }, { ctx := "body", label := "24", subs := [] }, { ctx := "body", label := "25", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "26", subs := ["ss:(1)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "27", subs := ["ss:(1)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "28", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "29", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "sp:(i)", "sp:(ii)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "p:(h)", "p:(i)", "p:(j)", "p:(k)", "p:(l)"] }, { ctx := "body", label := "30", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "p:(h)"] }, { ctx := "body", label := "31", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)"] }, { ctx := "body", label := "32", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)"] }, { ctx := "body", label := "33", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "34", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "35", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "36", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "p:(h)", "p:(i)", "p:(j)", "p:(k)", "p:(l)", "p:(m)", "p:(n)", "p:(o)"] }, { ctx := "body", label := "37", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "38", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)"] }, { ctx := "body", label := "39", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "39.1", subs := [] }, { ctx := "body", label := "40", subs := [] }, { ctx := "body", label := "41", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "42", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "43", subs := [] }, { ctx := "body", label := "44", subs := ["ss:(2)"] }, { ctx := "sch1", label := "1.1", subs := [] }, { ctx := "sch1", label := "1.2", subs := ["p:(a)", "p:(b)", "sp:(i)", "sp:(ii)"] }, { ctx := "sch1", label := "1.3", subs := [] }, { ctx := "sch1", label := "1.4", subs := [] }, { ctx := "sch1", label := "1.5", subs := [] }, { ctx := "sch1", label := "1.6", subs := [] }, { ctx := "sch1", label := "1.7", subs := [] }, { ctx := "sch1", label := "1.8", subs := [] }, { ctx := "sch1", label := "2", subs := [] }, { ctx := "sch1", label := "2.1", subs := [] }, { ctx := "sch1", label := "2.2", subs := [] }, { ctx := "sch1", label := "2.3", subs := [] }, { ctx := "sch1", label := "2.4", subs := [] }, { ctx := "sch1", label := "2.5", subs := [] }]
-  defs := ["Act", "beneficial ownership", "deposit", "entity", "regulatory capital", "agreement", "property", "security agreement", "applicable date", "assets of little or no realizable value", "book value", "eligible financial institution", "financial institution", "liquid assets", "OECD country", "OECD government", "off-balance sheet assets", "on-balance sheet assets", "short-term liabilities", "tier 1 capital", "tier 2 capital", "tier 2A capital", "tier 2B capital", "total assets", "total capital"]
-  internalRefs := [("body:5", "6", 5), ("body:8", "6", 5), ("body:21", "20", 19), ("body:26", "20", 19), ("body:27", "20", 19), ("body:27", "28", 27), ("body:28", "20", 19), ("body:31", "29", 28), ("body:42", "41", 41), ("sch1:1.1", "body:39", 38), ("sch1:1.5", "body:26", 25), ("sch1:1.5", "body:27", 26), ("sch1:1.8", "body:33", 32)]
-  externalRefs := [("body:2", "the federal Act", 1125), ("body:13", "the federal Act", 1125), ("body:35", "T-22.2", 1082), ("body:37", "T-22.2", 1082), ("body:38", "T-22.2", 1082), ("body:39", "T-22.2", 1082), ("body:39.1", "T-22.2", 1082), ("body:41", "T-22.2", 1082), ("body:44", "T-22.2", 1082), ("sch1:1.3", "T-22.2", 1082), ("sch1:2.5", "T-22.2", 1082)]
-  defRefs := []
-
-theorem instr_873_internalFaults :
-    internalFaults instr_873 = [] := by decide
-theorem instr_873_externalFaults :
-    externalFaults index instr_873 = [("body:2", "the federal Act"), ("body:13", "the federal Act")] := by decide
-theorem instr_873_defRefFaults :
-    defRefFaults instr_873 = [] := by decide
-
-def instr_874 : Instr where
-  chapter := "U-11 Reg 21"
-  title := "Prisoner Escort and Prisoner Security Regulations, 2002"
-  sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "3", subs := [] }, { ctx := "body", label := "4", subs := [] }, { ctx := "body", label := "5", subs := [] }, { ctx := "body", label := "6", subs := ["ss:(1)", "ss:(2)"] }]
-  defs := []
-  internalRefs := []
-  externalRefs := [("body:2", "U-11", 338)]
-  defRefs := []
-
-theorem instr_874_internalFaults :
-    internalFaults instr_874 = [] := by decide
-theorem instr_874_externalFaults :
-    externalFaults index instr_874 = [] := by decide
-theorem instr_874_defRefFaults :
-    defRefFaults instr_874 = [] := by decide
-
-def instr_875 : Instr where
   chapter := "V-2.1 Reg 21"
   title := "Licence Plate Display Regulation"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["def:authority"] }, { ctx := "body", label := "3", subs := ["ss:(1)", "p:(a)", "sp:(i)", "sp:(ii)", "sp:(iii)", "p:(b)", "p:(c)", "p:(d)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "3.1", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "4", subs := [] }, { ctx := "body", label := "5", subs := [] }]
@@ -1177,62 +1177,62 @@ def instr_875 : Instr where
   externalRefs := []
   defRefs := []
 
-theorem instr_875_internalFaults :
-    internalFaults instr_875 = [] := by decide
-theorem instr_875_externalFaults :
-    externalFaults index instr_875 = [] := by decide
-theorem instr_875_defRefFaults :
-    defRefFaults instr_875 = [] := by decide
+theorem instr_873_internalFaults :
+    internalFaults instr_873 = [] := by decide
+theorem instr_873_externalFaults :
+    externalFaults index instr_873 = [] := by decide
+theorem instr_873_defRefFaults :
+    defRefFaults instr_873 = [] := by decide
 
-def instr_876 : Instr where
+def instr_874 : Instr where
   chapter := "V-2.1 Reg 10"
   title := "Vehicle Equipment Regulations, 1987"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["ss:(1)", "p:(a)", "def:Act", "p:(b)", "def:all-terrain vehicle", "p:(c)", "def:ambulance", "p:(d)", "p:(d.1)", "def:ASAE", "p:(e)", "def:beacon", "p:(e.1)", "p:(f)", "def:bus", "p:(g)", "def:car", "p:(h)", "def:chassis cab", "sp:(i)", "sp:(ii)", "sp:(iii)", "p:(i)", "def:CCA", "p:(j)", "def:CMVTSS", "p:(k)", "def:CMVSS", "p:(k.1)", "def:commercial vehicle", "p:(l)", "def:converter dolly", "p:(m)", "def:CSA", "p:(n)", "def:dangerous goods", "p:(o)", "def:DOT", "p:(p)", "def:emergency light", "p:(q)", "def:emergency vehicle", "sp:(iv)", "sp:(v)", "cl:(A)", "cl:(B)", "p:(r)", "p:(s)", "p:(s.1)", "def:flashing lamp", "p:(t)", "def:FM", "p:(u)", "def:GAWR", "p:(v)", "p:(w)", "p:(w.1)", "def:instructions", "p:(x)", "def:LPG", "p:(y)", "def:label of compliance", "p:(z)", "def:limited speed motorcyle", "p:(z.1)", "def:loading lamp", "def:mobile home dolly", "def:modified vintage vehicle", "def:motor home", "def:motorcycle", "def:multipurpose passenger vehicle", "def:power-assisted bicycle", "def:power unit", "def:recreational trailer", "def:SAE", "def:school bus", "def:semi-trailer", "def:slow moving vehicle warning device", "def:snowmobile", "def:special mobile machine", "def:spotlamp", "def:stationary lamp", "def:three-wheeled vehicle", "def:tow dolly", "def:towed mobile equipment", "sp:(vi)", "sp:(vii)", "sp:(viii)", "def:trailer", "def:truck", "def:type A vehicle", "def:type A-1 vehicle", "def:type A-2 vehicle", "def:type A-3 vehicle", "def:type M vehicle", "def:type S vehicle", "def:type T vehicle", "def:type T-1 vehicle", "p:(vv)", "def:type T-2 vehicle", "def:type T-3 vehicle", "sp:(xx)", "def:type V vehicle", "def:UL", "def:ULC", "def:van", "def:vintage vehicle", "def:work area", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)"] }, { ctx := "body", label := "3", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "4", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "5", subs := [] }, { ctx := "body", label := "6", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)"] }, { ctx := "body", label := "6.1", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "ss:(1.1)", "ss:(1.2)", "ss:(2)", "ss:(2.1)", "ss:(2.2)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)", "ss:(8)"] }, { ctx := "body", label := "7", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "ss:(3)", "ss:(3.1)", "ss:(4)", "ss:(4.1)", "sp:(i)", "sp:(ii)", "ss:(4.2)", "ss:(5)", "ss:(6)", "ss:(7)", "ss:(7.1)", "ss:(8)", "ss:(9)"] }, { ctx := "body", label := "7.1", subs := [] }, { ctx := "body", label := "8", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "9", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "9.1", subs := [] }, { ctx := "body", label := "10", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)"] }, { ctx := "body", label := "11", subs := [] }, { ctx := "body", label := "12", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "13", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "14", subs := ["ss:(1)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "15", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "16", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)", "ss:(4)", "ss:(5)"] }, { ctx := "body", label := "17", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)"] }, { ctx := "body", label := "18", subs := [] }, { ctx := "body", label := "19", subs := ["ss:(1)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "20", subs := [] }, { ctx := "body", label := "21", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "ss:(2)"] }, { ctx := "body", label := "21.1", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "22", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)", "ss:(4)", "ss:(5)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "sp:(v)", "ss:(6)", "ss:(7)", "p:(c)", "p:(d)", "p:(e)", "ss:(8)", "ss:(9)", "ss:(10)", "ss:(11)", "ss:(12)", "ss:(13)", "ss:(14)", "ss:(15)", "ss:(16)", "ss:(17)", "ss:(18)"] }, { ctx := "body", label := "22.1", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)", "p:(c)", "sp:(i)", "sp:(ii)", "sp:(iii)"] }, { ctx := "body", label := "23", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "24", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)", "p:(c)", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)", "ss:(8)", "ss:(9)", "ss:(10)", "ss:(11)"] }, { ctx := "body", label := "25", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "sp:(i)", "sp:(ii)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)"] }, { ctx := "body", label := "26", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "27", subs := [] }, { ctx := "body", label := "28", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "29", subs := ["ss:(1)", "p:(a)", "p:(b)", "sp:(i)", "sp:(ii)", "p:(c)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "30", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "31", subs := [] }, { ctx := "body", label := "32", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)", "ss:(4)", "ss:(5)", "ss:(6)"] }, { ctx := "body", label := "32.1", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "p:(c)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "33", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "34", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "ss:(2)", "sp:(i)", "sp:(ii)"] }, { ctx := "body", label := "35", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)"] }, { ctx := "body", label := "36", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "37", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "ss:(2)"] }, { ctx := "body", label := "37.1", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "38", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)"] }, { ctx := "body", label := "39", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)", "p:(c)", "ss:(4)", "ss:(5)"] }, { ctx := "body", label := "40", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "41", subs := [] }, { ctx := "body", label := "42", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "43", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "44", subs := ["ss:(1)", "p:(a)", "sp:(i)", "sp:(ii)", "sp:(iii)", "p:(b)", "p:(c)", "ss:(2)"] }, { ctx := "body", label := "44.1", subs := [] }, { ctx := "body", label := "45", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)"] }, { ctx := "body", label := "46", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "47", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "47.1", subs := [] }, { ctx := "body", label := "47.2", subs := [] }, { ctx := "body", label := "48", subs := [] }, { ctx := "body", label := "49", subs := [] }, { ctx := "body", label := "50", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "51", subs := [] }, { ctx := "body", label := "52", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)"] }, { ctx := "body", label := "53", subs := [] }, { ctx := "body", label := "54", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "55", subs := ["ss:(1)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "56", subs := [] }, { ctx := "body", label := "57", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)"] }, { ctx := "body", label := "58", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(3)"] }, { ctx := "body", label := "58.1", subs := ["p:(a)", "p:(b)", "sp:(i)", "sp:(ii)", "sp:(iii)"] }, { ctx := "body", label := "59", subs := [] }, { ctx := "body", label := "60", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)", "p:(c)", "ss:(4)"] }, { ctx := "body", label := "60.1", subs := [] }, { ctx := "body", label := "61", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "sp:(i)", "sp:(ii)", "p:(e)", "p:(f)", "p:(g)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)"] }, { ctx := "body", label := "62", subs := [] }, { ctx := "body", label := "63", subs := [] }, { ctx := "body", label := "63.1", subs := ["ss:(1)", "p:(a)", "def:booster seat", "p:(b)", "def:child", "p:(c)", "def:infant", "p:(d)", "def:lower universal anchorage system", "p:(e)", "def:restraint system", "ss:(2)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "sp:(v)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)"] }, { ctx := "body", label := "64", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "ss:(4)", "ss:(5)", "ss:(6)"] }, { ctx := "body", label := "65", subs := [] }, { ctx := "body", label := "66", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "67", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)"] }, { ctx := "body", label := "68", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "69", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "70", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "71", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)", "p:(c)", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)", "ss:(8)", "ss:(9)", "ss:(10)", "ss:(11)"] }, { ctx := "body", label := "72", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "73", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)", "ss:(4)", "ss:(5)", "p:(c)", "ss:(6)"] }, { ctx := "body", label := "74", subs := [] }, { ctx := "body", label := "75", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "76", subs := ["ss:(1)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "77", subs := [] }, { ctx := "body", label := "78", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "79", subs := [] }, { ctx := "body", label := "80", subs := [] }, { ctx := "body", label := "81", subs := [] }, { ctx := "body", label := "82", subs := [] }, { ctx := "body", label := "83", subs := [] }, { ctx := "body", label := "84", subs := [] }, { ctx := "body", label := "85", subs := [] }, { ctx := "body", label := "86", subs := [] }, { ctx := "body", label := "87", subs := ["p:(a)", "p:(b)", "p:(c)", "ss:(2)"] }, { ctx := "body", label := "89", subs := [] }, { ctx := "body", label := "90", subs := ["ss:(1)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "91", subs := [] }, { ctx := "body", label := "91.1", subs := [] }, { ctx := "body", label := "92", subs := [] }, { ctx := "body", label := "93", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "94", subs := [] }, { ctx := "body", label := "95", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)"] }, { ctx := "body", label := "96", subs := [] }, { ctx := "body", label := "97", subs := [] }, { ctx := "body", label := "98", subs := [] }, { ctx := "body", label := "99", subs := [] }, { ctx := "body", label := "100", subs := [] }, { ctx := "body", label := "101", subs := [] }, { ctx := "body", label := "102", subs := [] }, { ctx := "body", label := "103", subs := [] }, { ctx := "body", label := "104", subs := [] }, { ctx := "body", label := "105", subs := [] }, { ctx := "body", label := "106", subs := [] }, { ctx := "body", label := "107", subs := [] }, { ctx := "body", label := "108", subs := [] }, { ctx := "body", label := "109", subs := [] }, { ctx := "body", label := "110", subs := [] }, { ctx := "body", label := "111", subs := [] }, { ctx := "body", label := "112", subs := [] }, { ctx := "body", label := "113", subs := [] }, { ctx := "body", label := "114", subs := [] }, { ctx := "body", label := "115", subs := [] }, { ctx := "body", label := "116", subs := [] }, { ctx := "body", label := "117", subs := [] }, { ctx := "body", label := "118", subs := [] }, { ctx := "body", label := "119", subs := [] }, { ctx := "body", label := "120", subs := [] }, { ctx := "body", label := "121", subs := [] }, { ctx := "body", label := "122", subs := [] }, { ctx := "body", label := "123", subs := [] }, { ctx := "body", label := "124", subs := [] }, { ctx := "body", label := "125", subs := [] }, { ctx := "body", label := "126", subs := [] }, { ctx := "body", label := "127", subs := [] }, { ctx := "body", label := "128", subs := [] }, { ctx := "body", label := "129", subs := [] }, { ctx := "body", label := "130", subs := [] }, { ctx := "body", label := "131", subs := [] }, { ctx := "body", label := "132", subs := [] }, { ctx := "body", label := "133", subs := [] }, { ctx := "body", label := "134", subs := [] }, { ctx := "body", label := "135", subs := [] }, { ctx := "body", label := "136", subs := [] }, { ctx := "body", label := "137", subs := [] }, { ctx := "body", label := "138", subs := [] }, { ctx := "body", label := "139", subs := [] }, { ctx := "body", label := "140", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "141", subs := [] }, { ctx := "body", label := "142", subs := [] }, { ctx := "body", label := "143", subs := [] }, { ctx := "body", label := "144", subs := [] }, { ctx := "body", label := "145", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "146", subs := ["ss:(1)", "p:(a)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)", "sp:(v)", "sp:(vi)", "sp:(vii)", "sp:(viii)", "sp:(ix)", "sp:(x)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "147", subs := [] }, { ctx := "body", label := "148", subs := [] }, { ctx := "body", label := "149", subs := [] }, { ctx := "body", label := "150", subs := [] }, { ctx := "body", label := "151", subs := [] }, { ctx := "body", label := "152", subs := [] }, { ctx := "body", label := "153", subs := [] }, { ctx := "body", label := "154", subs := [] }, { ctx := "body", label := "155", subs := [] }, { ctx := "body", label := "156", subs := [] }, { ctx := "body", label := "157", subs := [] }, { ctx := "body", label := "158", subs := [] }, { ctx := "body", label := "159", subs := [] }, { ctx := "body", label := "160", subs := [] }, { ctx := "body", label := "161", subs := [] }, { ctx := "body", label := "162", subs := [] }, { ctx := "body", label := "163", subs := [] }, { ctx := "body", label := "164", subs := [] }, { ctx := "body", label := "165", subs := [] }, { ctx := "body", label := "166", subs := [] }, { ctx := "body", label := "167", subs := ["ss:(1)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "168", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)"] }, { ctx := "body", label := "169", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "170", subs := [] }, { ctx := "body", label := "171", subs := [] }, { ctx := "body", label := "172", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)"] }, { ctx := "body", label := "173", subs := [] }, { ctx := "body", label := "174", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "ss:(1.1)", "ss:(1.2)", "sp:(i)", "sp:(ii)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)", "ss:(8)", "sp:(iii)", "sp:(iv)", "ss:(9)", "ss:(9.1)", "ss:(10)", "ss:(11)"] }, { ctx := "body", label := "175", subs := [] }, { ctx := "body", label := "176", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "177", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)"] }, { ctx := "body", label := "178", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)"] }, { ctx := "body", label := "179", subs := [] }, { ctx := "body", label := "180", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)"] }, { ctx := "body", label := "181", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "p:(c)", "ss:(3)"] }, { ctx := "body", label := "182", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)"] }, { ctx := "body", label := "183", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "184", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)"] }, { ctx := "body", label := "185", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "186", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)"] }, { ctx := "body", label := "187", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "188", subs := ["ss:(1)", "p:(a)", "sp:(i)", "sp:(ii)", "sp:(iii)", "p:(b)", "p:(c)", "ss:(2)"] }, { ctx := "body", label := "188.1", subs := [] }, { ctx := "body", label := "189", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)"] }, { ctx := "body", label := "190", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "190.1", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "sp:(i)", "sp:(ii)"] }, { ctx := "body", label := "191", subs := [] }, { ctx := "body", label := "192", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)"] }, { ctx := "body", label := "193", subs := [] }, { ctx := "body", label := "193.1", subs := [] }, { ctx := "body", label := "194", subs := [] }, { ctx := "body", label := "195", subs := [] }, { ctx := "body", label := "196", subs := ["ss:(1)", "ss:(1.1)", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)", "p:(c)", "ss:(4)", "ss:(5)", "ss:(6)"] }, { ctx := "body", label := "197", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "198", subs := [] }, { ctx := "body", label := "199", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "200", subs := [] }, { ctx := "body", label := "201", subs := [] }, { ctx := "body", label := "202", subs := [] }, { ctx := "body", label := "203", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)", "p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "204", subs := [] }, { ctx := "body", label := "205", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "206", subs := ["ss:(1)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "207", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "208", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "209", subs := [] }, { ctx := "body", label := "210", subs := [] }, { ctx := "body", label := "211", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)"] }, { ctx := "body", label := "212", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)"] }, { ctx := "body", label := "213", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)"] }, { ctx := "body", label := "214", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)"] }, { ctx := "body", label := "215", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)"] }, { ctx := "body", label := "216", subs := [] }, { ctx := "body", label := "217", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "218", subs := [] }, { ctx := "body", label := "219", subs := [] }, { ctx := "body", label := "220", subs := ["ss:(1)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "221", subs := [] }, { ctx := "body", label := "222", subs := [] }, { ctx := "body", label := "223", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "224", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "225", subs := [] }, { ctx := "body", label := "226", subs := [] }, { ctx := "body", label := "227", subs := [] }, { ctx := "body", label := "228", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)", "p:(c)", "ss:(4)"] }, { ctx := "body", label := "229", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "230", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "231", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "232", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "233", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "234", subs := [] }, { ctx := "body", label := "235", subs := [] }, { ctx := "body", label := "236", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "237", subs := [] }, { ctx := "body", label := "238", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)", "ss:(8)", "ss:(9)", "p:(a)", "p:(b)"] }, { ctx := "body", label := "239", subs := [] }, { ctx := "body", label := "240", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "241", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "242", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "243", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "244", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "245", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)"] }, { ctx := "body", label := "246", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "247", subs := [] }, { ctx := "body", label := "248", subs := [] }, { ctx := "body", label := "249", subs := [] }, { ctx := "body", label := "250", subs := ["ss:(1)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "251", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "252", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "253", subs := [] }, { ctx := "body", label := "254", subs := [] }, { ctx := "body", label := "255", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "255.1", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)", "ss:(4)"] }, { ctx := "body", label := "255.11", subs := [] }, { ctx := "body", label := "255.12", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)"] }, { ctx := "body", label := "255.21", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "255.22", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "255.31", subs := [] }, { ctx := "body", label := "255.32", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "255.4", subs := [] }, { ctx := "body", label := "255.41", subs := [] }, { ctx := "body", label := "255.42", subs := [] }, { ctx := "body", label := "255.5", subs := [] }, { ctx := "body", label := "255.51", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "255.6", subs := [] }, { ctx := "body", label := "255.61", subs := [] }, { ctx := "body", label := "255.7", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "255.71", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "255.8", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "255.81", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)"] }, { ctx := "body", label := "255.9", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "255.91", subs := [] }, { ctx := "body", label := "255.911", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "255.912", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)"] }, { ctx := "body", label := "255.913", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)"] }, { ctx := "body", label := "255.914", subs := [] }, { ctx := "body", label := "255.915", subs := [] }, { ctx := "body", label := "255.916", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "255.917", subs := [] }, { ctx := "body", label := "255.918", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)"] }, { ctx := "body", label := "255.919", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "255.920", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "255.921", subs := ["p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "255.922", subs := ["p:(a)", "p:(b)", "p:(c)", "sp:(i)", "sp:(ii)"] }, { ctx := "body", label := "255.923", subs := ["ss:(1)", "p:(a)", "sp:(i)", "sp:(ii)", "sp:(iii)", "p:(b)", "p:(c)", "ss:(2)"] }, { ctx := "body", label := "255.924", subs := [] }, { ctx := "body", label := "255.925", subs := [] }, { ctx := "body", label := "255.926", subs := [] }, { ctx := "body", label := "255.927", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "255.928", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "sch4", label := "0.80", subs := [] }, { ctx := "sch4", label := "1.50", subs := [] }, { ctx := "sch4", label := "1.60", subs := [] }, { ctx := "sch4", label := "2.25", subs := [] }, { ctx := "sch4", label := "3.00", subs := [] }, { ctx := "sch4", label := "3.20", subs := [] }, { ctx := "sch4", label := "4.70", subs := [] }, { ctx := "sch4", label := "4.80", subs := [] }, { ctx := "sch4", label := "6.40", subs := [] }, { ctx := "sch4", label := "8.00", subs := [] }, { ctx := "sch4", label := "9.60", subs := [] }, { ctx := "sch4", label := "12.80", subs := [] }, { ctx := "sch4", label := "25.60", subs := [] }, { ctx := "sch4", label := "32.00", subs := [] }, { ctx := "sch4", label := "38.40", subs := [] }, { ctx := "sch4", label := "40.00", subs := [] }, { ctx := "sch4", label := "44.80", subs := [] }, { ctx := "sch4", label := "51.20", subs := [] }, { ctx := "sch4", label := "64.00", subs := [] }, { ctx := "sch4", label := "15", subs := [] }, { ctx := "sch4", label := "20", subs := [] }, { ctx := "sch4", label := "30", subs := [] }, { ctx := "sch4", label := "35", subs := [] }, { ctx := "sch4", label := "80", subs := [] }, { ctx := "sch4", label := "160", subs := [] }, { ctx := "sch4", label := "315", subs := [] }, { ctx := "sch4", label := "350", subs := [] }, { ctx := "sch4", label := "600", subs := [] }, { ctx := "sch4", label := "3600", subs := [] }, { ctx := "sch4", label := "4", subs := [] }, { ctx := "sch4", label := "6", subs := [] }, { ctx := "sch4", label := "8", subs := [] }, { ctx := "sch4", label := "10", subs := [] }, { ctx := "sch4", label := "24", subs := [] }, { ctx := "sch4", label := "50", subs := [] }, { ctx := "sch4", label := "20", subs := [] }]
   defs := ["Act", "all-terrain vehicle", "ambulance", "ASAE", "beacon", "bus", "car", "chassis cab", "CCA", "CMVTSS", "CMVSS", "commercial vehicle", "converter dolly", "CSA", "dangerous goods", "DOT", "emergency light", "emergency vehicle", "flashing lamp", "FM", "GAWR", "instructions", "LPG", "label of compliance", "limited speed motorcyle", "loading lamp", "mobile home dolly", "modified vintage vehicle", "motor home", "motorcycle", "multipurpose passenger vehicle", "power-assisted bicycle", "power unit", "recreational trailer", "SAE", "school bus", "semi-trailer", "slow moving vehicle warning device", "snowmobile", "special mobile machine", "spotlamp", "stationary lamp", "three-wheeled vehicle", "tow dolly", "towed mobile equipment", "trailer", "truck", "type A vehicle", "type A-1 vehicle", "type A-2 vehicle", "type A-3 vehicle", "type M vehicle", "type S vehicle", "type T vehicle", "type T-1 vehicle", "type T-2 vehicle", "type T-3 vehicle", "type V vehicle", "UL", "ULC", "van", "vintage vehicle", "work area", "booster seat", "child", "infant", "lower universal anchorage system", "restraint system"]
   internalRefs := [("body:4", "3", 2), ("body:5", "6", 5), ("body:5", "8", 9), ("body:6.1", "64", 76), ("body:6.1", "287", 345), ("body:7", "2", 1), ("body:9", "91", 102), ("body:14", "146", 158), ("body:36", "34", 39), ("body:36", "35", 40), ("body:41", "39", 45), ("body:41", "40", 46), ("body:52", "3", 2), ("body:58", "57", 66), ("body:58.1", "3", 2), ("body:70", "6.1", 6), ("body:146", "21.1", 24), ("body:146", "22.1", 26), ("body:146", "24", 28), ("body:146", "32.1", 37), ("body:146", "34.1", 345), ("body:146", "37.1", 43), ("body:146", "61", 72), ("body:146", "63.1", 75), ("body:183", "181", 193), ("body:183", "182", 194), ("body:198", "168", 180), ("body:216", "211", 226), ("body:216", "212", 227), ("body:216", "213", 228), ("body:216", "214", 229), ("body:216", "215", 230), ("body:217", "199", 214), ("body:218", "73", 85), ("body:218", "168", 180), ("body:218", "200", 215), ("body:255.913", "22", 25), ("body:255.918", "255.919", 299), ("body:255.918", "255.920", 300), ("body:255.918", "255.921", 301), ("body:255.918", "255.922", 302)]
-  externalRefs := [("body:2", "A-35 Reg 4", 928), ("body:2", "T-18.1", 332), ("body:6.1", "T-18.1", 332)]
+  externalRefs := [("body:2", "A-35 Reg 4", 926), ("body:2", "T-18.1", 332), ("body:6.1", "T-18.1", 332)]
   defRefs := []
 
-theorem instr_876_internalFaults :
-    internalFaults instr_876 = [("body:6.1", "287"), ("body:146", "34.1")] := by decide
-theorem instr_876_externalFaults :
-    externalFaults index instr_876 = [] := by decide
-theorem instr_876_defRefFaults :
-    defRefFaults instr_876 = [] := by decide
+theorem instr_874_internalFaults :
+    internalFaults instr_874 = [("body:6.1", "287"), ("body:146", "34.1")] := by decide
+theorem instr_874_externalFaults :
+    externalFaults index instr_874 = [] := by decide
+theorem instr_874_defRefFaults :
+    defRefFaults instr_874 = [] := by decide
 
-def instr_877 : Instr where
+def instr_875 : Instr where
   chapter := "V-2.1 Reg 8"
   title := "Vehicle Impoundment (Financial Responsibility) Regulations"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := [] }]
   defs := []
   internalRefs := []
-  externalRefs := [("body:2", "The Vehicle Administration Act", 1125)]
+  externalRefs := [("body:2", "The Vehicle Administration Act", 1123)]
   defRefs := []
 
-theorem instr_877_internalFaults :
-    internalFaults instr_877 = [] := by decide
-theorem instr_877_externalFaults :
-    externalFaults index instr_877 = [("body:2", "The Vehicle Administration Act")] := by decide
-theorem instr_877_defRefFaults :
-    defRefFaults instr_877 = [] := by decide
+theorem instr_875_internalFaults :
+    internalFaults instr_875 = [] := by decide
+theorem instr_875_externalFaults :
+    externalFaults index instr_875 = [("body:2", "The Vehicle Administration Act")] := by decide
+theorem instr_875_defRefFaults :
+    defRefFaults instr_875 = [] := by decide
 
-def instr_878 : Instr where
+def instr_876 : Instr where
   chapter := "V-3.2 Reg 1"
   title := "Vehicles for Hire Regulations"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["ss:(1)", "def:Act", "def:insurance deposit", "ss:(2)", "def:affiliated driver", "def:certificate of insurance", "def:taxi service"] }, { ctx := "body", label := "3", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "sp:(i)", "sp:(ii)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)"] }, { ctx := "body", label := "4", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "p:(c)"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)"] }, { ctx := "body", label := "6", subs := ["ss:(1)", "def:billing period", "def:vehicle-for-hire kilometres", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)", "ss:(4)", "ss:(5)", "ss:(6)", "sp:(i)", "sp:(ii)", "p:(c)", "sp:(iii)", "p:(d)", "ss:(7)", "ss:(8)", "ss:(9)"] }, { ctx := "body", label := "7", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "sp:(i)", "sp:(ii)", "ss:(2)", "sp:(iii)", "sp:(iv)", "ss:(3)"] }, { ctx := "body", label := "8", subs := [] }, { ctx := "body", label := "9", subs := ["ss:(1)", "def:board", "def:notice of dispute", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)", "p:(c)", "ss:(4)", "ss:(5)", "ss:(6)", "ss:(7)", "ss:(8)", "ss:(9)", "ss:(10)", "ss:(11)", "ss:(12)"] }, { ctx := "body", label := "10", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "11", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "sch1", label := "1", subs := [] }, { ctx := "sch1", label := "2", subs := ["p:(a)", "p:(b)"] }, { ctx := "sch1", label := "2.1", subs := ["p:(a)", "p:(b)"] }, { ctx := "sch1", label := "3", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)"] }, { ctx := "sch1", label := "4", subs := [] }, { ctx := "sch1", label := "5", subs := [] }]
   defs := ["Act", "insurance deposit", "affiliated driver", "certificate of insurance", "taxi service", "billing period", "vehicle-for-hire kilometres", "board", "notice of dispute"]
   internalRefs := [("body:2", "6", 5), ("body:5", "3", 2)]
-  externalRefs := [("body:3", "T-18.1", 332), ("body:5", "V-3.2", 339), ("body:5", "T-18.1", 332), ("body:6", "V-3.2", 339), ("body:6", "A-35 Reg 4", 928), ("body:7", "V-3.2", 339), ("body:9", "A-35", 25), ("body:10", "V-3.2", 339), ("body:11", "V-3.2", 339), ("sch1:1", "the Criminal Code", 1125), ("sch1:2", "the Criminal Code", 1125), ("sch1:2.1", "the Criminal Code", 1125), ("sch1:3", "the Criminal Code", 1125)]
+  externalRefs := [("body:3", "T-18.1", 332), ("body:5", "V-3.2", 339), ("body:5", "T-18.1", 332), ("body:6", "V-3.2", 339), ("body:6", "A-35 Reg 4", 926), ("body:7", "V-3.2", 339), ("body:9", "A-35", 25), ("body:10", "V-3.2", 339), ("body:11", "V-3.2", 339), ("sch1:1", "the Criminal Code", 1123), ("sch1:2", "the Criminal Code", 1123), ("sch1:2.1", "the Criminal Code", 1123), ("sch1:3", "the Criminal Code", 1123)]
   defRefs := []
 
-theorem instr_878_internalFaults :
-    internalFaults instr_878 = [] := by decide
-theorem instr_878_externalFaults :
-    externalFaults index instr_878 = [("sch1:1", "the Criminal Code"), ("sch1:2", "the Criminal Code"), ("sch1:2.1", "the Criminal Code"), ("sch1:3", "the Criminal Code")] := by decide
-theorem instr_878_defRefFaults :
-    defRefFaults instr_878 = [] := by decide
+theorem instr_876_internalFaults :
+    internalFaults instr_876 = [] := by decide
+theorem instr_876_externalFaults :
+    externalFaults index instr_876 = [("sch1:1", "the Criminal Code"), ("sch1:2", "the Criminal Code"), ("sch1:2.1", "the Criminal Code"), ("sch1:3", "the Criminal Code")] := by decide
+theorem instr_876_defRefFaults :
+    defRefFaults instr_876 = [] := by decide
 
-def instr_879 : Instr where
+def instr_877 : Instr where
   chapter := "V-6 Reg 1"
   title := "Shaunavan Veterinary Service District Minister’s Order *NOTE: Formerly V-6 Reg 2. This instrument was incorrectly assigned a Regulation Number and does not meet the test of a Regulation pursuant Veterinary Services Grant Regulations"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["p:(a)", "def:animal hospital or clinic", "p:(b)", "def:fiscal year"] }, { ctx := "body", label := "3", subs := ["ss:(1)", "p:(a)", "sp:(i)", "sp:(ii)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "4", subs := ["ss:(1)", "ss:(2)"] }, { ctx := "body", label := "5", subs := [] }, { ctx := "body", label := "6", subs := [] }, { ctx := "body", label := "7", subs := [] }, { ctx := "body", label := "8", subs := [] }, { ctx := "body", label := "9", subs := [] }, { ctx := "body", label := "10", subs := [] }]
@@ -1241,14 +1241,14 @@ def instr_879 : Instr where
   externalRefs := []
   defRefs := []
 
-theorem instr_879_internalFaults :
-    internalFaults instr_879 = [] := by decide
-theorem instr_879_externalFaults :
-    externalFaults index instr_879 = [] := by decide
-theorem instr_879_defRefFaults :
-    defRefFaults instr_879 = [] := by decide
+theorem instr_877_internalFaults :
+    internalFaults instr_877 = [] := by decide
+theorem instr_877_externalFaults :
+    externalFaults index instr_877 = [] := by decide
+theorem instr_877_defRefFaults :
+    defRefFaults instr_877 = [] := by decide
 
-def instr_880 : Instr where
+def instr_878 : Instr where
   chapter := "V-6.011 Reg 1"
   title := "Victims of Crime Regulations, 1997/ Règlement de1997 sur victimes d’actes criminels"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["def:Act", "def:child exposed to violence", "p:(a)", "p:(b)", "sp:(i)", "sp:(ii)", "cl:(A)", "cl:(B)", "def:cohabitants", "def:criminal laws", "def:domestic violence", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "def:homicide witness", "def:injury"] }, { ctx := "body", label := "2.1", subs := ["def:counselling"] }, { ctx := "body", label := "3", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)"] }, { ctx := "body", label := "4", subs := [] }, { ctx := "body", label := "5", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "p:(f)", "p:(g)", "p:(h)", "p:(i)", "p:(j)", "p:(k)", "p:(l)", "p:(m)", "p:(n)", "p:(o)", "p:(p)", "p:(q)"] }, { ctx := "body", label := "6", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "7", subs := [] }, { ctx := "body", label := "8", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)", "p:(c)", "p:(d)", "p:(e)", "ss:(4)", "sp:(i)", "sp:(ii)"] }, { ctx := "body", label := "8.1", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)"] }, { ctx := "body", label := "8.2", subs := ["ss:(1)", "ss:(2)", "p:(a)", "sp:(i)", "sp:(ii)", "p:(b)"] }, { ctx := "body", label := "8.3", subs := ["ss:(1)", "ss:(2)", "p:(a)", "sp:(i)", "sp:(ii)", "p:(b)"] }, { ctx := "body", label := "8.4", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "ss:(3)"] }, { ctx := "body", label := "8.5", subs := [] }, { ctx := "body", label := "9", subs := [] }, { ctx := "sch1", label := "160", subs := ["ss:(2)"] }, { ctx := "sch1", label := "320.13", subs := ["ss:(2)"] }, { ctx := "sch1", label := "320.14", subs := ["ss:(2)"] }, { ctx := "sch1", label := "320.15", subs := ["ss:(2)"] }, { ctx := "sch1", label := "320.16", subs := ["ss:(2)"] }, { ctx := "sch2", label := "160", subs := ["ss:(2)"] }]
@@ -1257,14 +1257,14 @@ def instr_880 : Instr where
   externalRefs := [("body:2", "V-6.011", 341), ("body:2.1", "V-6.011", 341), ("body:3", "V-6.011", 341), ("body:6", "V-6.011", 341), ("body:8", "V-6.011", 341), ("body:8.1", "V-6.011", 341), ("body:8.2", "V-6.011", 341), ("body:8.3", "V-6.011", 341), ("body:8.4", "V-6.011", 341), ("body:8.5", "V-6.011", 341)]
   defRefs := [("body:2", "victim", 8)]
 
-theorem instr_880_internalFaults :
-    internalFaults instr_880 = [] := by decide
-theorem instr_880_externalFaults :
-    externalFaults index instr_880 = [] := by decide
-theorem instr_880_defRefFaults :
-    defRefFaults instr_880 = [("body:2", "victim")] := by decide
+theorem instr_878_internalFaults :
+    internalFaults instr_878 = [] := by decide
+theorem instr_878_externalFaults :
+    externalFaults index instr_878 = [] := by decide
+theorem instr_878_defRefFaults :
+    defRefFaults instr_878 = [("body:2", "victim")] := by decide
 
-def instr_881 : Instr where
+def instr_879 : Instr where
   chapter := "V-6.02 Reg 1"
   title := "Victims of Interpersonal Violence Regulations"
   sections := [{ ctx := "body", label := "1", subs := [] }, { ctx := "body", label := "2", subs := ["p:(a)", "def:Act", "p:(b)", "def:designated person", "p:(c)", "def:justice", "p:(d)", "def:peace officer", "sp:(i)", "sp:(ii)", "sp:(iii)", "p:(e)", "def:telecommunication"] }, { ctx := "body", label := "3", subs := ["p:(a)", "p:(b)", "sp:(i)", "sp:(ii)", "sp:(iii)", "p:(c)"] }, { ctx := "body", label := "4", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "ss:(3)"] }, { ctx := "body", label := "5", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "6", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)"] }, { ctx := "body", label := "7", subs := ["ss:(1)", "p:(a)", "p:(b)", "sp:(i)", "sp:(ii)", "ss:(2)"] }, { ctx := "body", label := "8", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)"] }, { ctx := "body", label := "9", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "10", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)", "p:(c)", "p:(d)"] }, { ctx := "body", label := "11", subs := ["p:(a)", "p:(b)", "sp:(i)", "sp:(ii)"] }, { ctx := "body", label := "12", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)", "p:(c)", "ss:(4)"] }, { ctx := "body", label := "13", subs := ["ss:(1)", "ss:(2)", "ss:(3)", "p:(a)", "p:(b)", "p:(c)", "p:(d)", "p:(e)", "ss:(4)", "ss:(5)"] }, { ctx := "body", label := "14", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "15", subs := [] }, { ctx := "body", label := "16", subs := ["p:(a)", "p:(b)", "p:(c)", "p:(d)"] }, { ctx := "body", label := "17", subs := ["p:(a)", "p:(b)"] }, { ctx := "body", label := "18", subs := ["ss:(1)", "p:(a)", "p:(b)", "ss:(2)", "sp:(i)", "sp:(ii)", "sp:(iii)", "sp:(iv)"] }, { ctx := "body", label := "19", subs := ["ss:(1)", "p:(a)", "p:(b)", "p:(c)", "ss:(2)", "ss:(3)", "ss:(4)"] }, { ctx := "body", label := "20", subs := ["ss:(1)", "ss:(2)", "p:(a)", "p:(b)"] }]
@@ -1273,11 +1273,11 @@ def instr_881 : Instr where
   externalRefs := [("body:3", "V-6.02", 342), ("body:3", "C-7.2", 34), ("body:5", "V-6.02", 342), ("body:7", "E-11.2", 100), ("body:14", "V-6.02", 342), ("body:16", "V-6.02", 342), ("body:17", "V-6.02", 342), ("body:19", "V-6.02", 342), ("body:20", "V-6.02", 342)]
   defRefs := []
 
-theorem instr_881_internalFaults :
-    internalFaults instr_881 = [] := by decide
-theorem instr_881_externalFaults :
-    externalFaults index instr_881 = [] := by decide
-theorem instr_881_defRefFaults :
-    defRefFaults instr_881 = [] := by decide
+theorem instr_879_internalFaults :
+    internalFaults instr_879 = [] := by decide
+theorem instr_879_externalFaults :
+    externalFaults index instr_879 = [] := by decide
+theorem instr_879_defRefFaults :
+    defRefFaults instr_879 = [] := by decide
 
 end SkLaw

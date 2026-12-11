@@ -343,3 +343,34 @@ independent verifier and a judge in fresh context:
   is stated in VERIFICATION.md. README.md, REPRODUCE.md,
   and VERIFICATION.md (generator's record) are written;
   the independent verifier and the judge follow.
+- Dec 11, 2026: independent verifier PASS WITH FINDINGS.
+  Its fault-list recomputation matched exactly (329
+  internal, 1,089 external with the 112/977 breakdown,
+  49 definition, 29 duplicates), the golden corpus
+  passed 5 of 5 under its own run, the build record and
+  licence record passed, and the README figures traced,
+  with one minor trace gap (the store-size figures,
+  verified exact against the store listing; the README
+  now names that source). Finding 1 was a genuine error:
+  the catalogue carried two duplicate rows (E-0.1 Reg 18
+  twice; E-13.1 Reg 9 under two titles, one PDF), so
+  distinct consolidations were 1,123, not 1,125.
+- Dec 11, 2026: catalogue dedupe fix cycle. The builder
+  now drops a second row for the same served file
+  (tools/build_catalogue.py), keeping the title that
+  matches the document's own; the two rows are recorded
+  in results/catalogue-check.json under
+  duplicateRowsDropped. Regenerated counts match the
+  verifier's inflation figures exactly: 1,123
+  instruments (481 Acts, 642 regulations), 47,015
+  sections, 230,783 subdivisions, 25,703 internal and
+  5,805 external references, fault lists unchanged.
+  No measurement sample row came from either dropped
+  record, so the closing measurements stand; the
+  precision pool figure was updated to 31,751 with a
+  note. Golden 5 of 5 on the regenerated corpus. The
+  verifier's remaining findings (its raw section recount
+  not confirming the total, attributed to ambiguity in
+  MODEL.md's written rules; reference totals confirmed by
+  the Lean-data route) are disclosed in the README
+  limits and stand for the judge.
