@@ -3,15 +3,15 @@
 # What a green run proves:
 #   - the hand-written library (SkLaw) builds under the pinned
 #     toolchain;
-#   - no sorry or native_decide appears in SkLaw/.
+#   - no sorry or native_decide appears in SkLaw/;
+#   - two smoke shards from Gen/ kernel-check clean.
 #
 # What a green run does NOT prove: it is not a full-corpus proof.
-# Once the Gen/ shards exist, two smoke shards join this workflow;
-# the full shard verification is the recorded local run in
-# results/build-log.txt. The golden corpus check
-# (tools/check-golden.py) also runs locally: it compares against
-# the source cache in src-data/, which is not in this repo (see
-# CONTRIBUTING.md and REPRODUCE.md).
+# The smoke shards are a subset; the full shard verification is
+# the recorded local run in results/build-log.txt. The golden
+# corpus check (tools/check-golden.py) also runs locally: it
+# compares against the source cache in src-data/, which is not
+# in this repo (see CONTRIBUTING.md and REPRODUCE.md).
 
 name: lean
 
@@ -35,3 +35,7 @@ jobs:
             echo "sorry/native_decide found in SkLaw/" >&2
             exit 1
           fi
+      - name: Smoke shards
+        run: |
+          lake env lean Gen/acts-01.lean
+          lake env lean Gen/regs-01.lean

@@ -168,9 +168,239 @@ This cycle fixed it:
   which the verifier attributes to ambiguity in
   MODEL.md's written rules).
 
-## Judge
+## Judge (December 11, 2026)
 
-(Pending. The judge's ruling goes here.)
+I am separate from the generator, the model auditor, the
+verifier, and the coordinator. I ruled from the evidence in
+this repo only: CHARTER.md, MODEL.md, README.md, LICENSE,
+this file, the results files named below, the golden corpus,
+the CI workflow, the lakefile and toolchain files,
+CONTRIBUTING.md, and the GitHub templates. I rule on each
+unit separately, then give the overall verdict.
+
+### Unit 1: Structure and reference layer
+
+PASS. The toolchain file pins leanprover/lean4:v4.23.0 and
+the lakefile declares only the SkLaw library, with no
+Mathlib dependency anywhere in the build files. My own scan
+of Gen/, SkLaw/, and SkLaw.lean found no sorry and no
+native_decide. SkLaw/Basic.lean holds the kernel in the
+position based check form: each reference carries its
+target's position in the list it must be found in, and
+internalFaults, externalFaults, and defRefFaults each do one
+list lookup and one comparison per reference. Section
+identity is the (context, label) pair, as sectionIds and
+targetPair in Basic.lean and MODEL.md A9 state. The build
+record at results/build-log.txt covers exactly the final
+generation's 21 shards: LIBRARY PASS, then 21 PASS lines
+(12 Acts shards, 9 regulation shards) and 0 FAIL, over
+3,373 theorems, which matches my own theorem count over
+Gen/. The log is a two pass composite and says so in its
+own note: the first pass stopped at regs-03 when the shared
+machine's service restarted, and the second pass checked
+the remaining 6 shards with the same command. I assess the
+record as it stands: it covers the library and all 21
+shards with no content failure, and the composite shape is
+disclosed in the log itself and in the generator's record
+above. The stale shard catch is also on the record: two
+shards from the previous generation were deleted before
+the final build, so the 21 shards on disk are the final
+generation's, and the generator wart (it does not clear
+Gen/ at run start) is recorded rather than hidden.
+
+### Unit 2: Golden gate
+
+PASS. The corpus in golden/ holds five files (s-10-2,
+s-10-2-reg-1, s-15-1-partial, t-20-2-reg-1,
+f-13-4-reg-41). The charter and the generator's record
+state the corpus was hand written from the raw PDFs by an
+author who is not the generator author, and the files read
+as hand written expected structure, not generator output.
+Together they cover the block types the charter names:
+sections and subdivisions of each kind, definitions
+including terms inside lettered paragraphs, schedule
+contexts, list and range citations, attributions, and a
+table case. The check passed 5 of 5 against the final
+generator, the verifier ran the checker itself and got the
+same 5 of 5, and the dedupe fix cycle section above
+records a fresh 5 of 5 on the regenerated corpus after the
+last change.
+
+### Unit 3: Federal lessons gate
+
+PASS. Each lesson is in place from the start of the run,
+not added after a failure. Scope was named on day one: the
+charter's Scope section fixes the corpus to current
+Freelaw consolidations and names what is out of scope
+before any fetching. Table references are their own class
+from the start: MODEL.md A17 classes them separately, they
+are counted separately in results/counts.json (38 total,
+30 internal, 8 external), listed in
+results/table-refs.csv, and never mixed into the other
+reference classes in the README. Combined and ranged
+labels are canonicalized before comparison: MODEL.md A11
+states the range and list rules, generation runs only over
+the citing instrument's own labels, and the README states
+that a combined or ranged label is split into the
+individual designations it covers before any count or
+comparison. No headline number was published as final
+before its measurement gate cleared: the run record shows
+the closing measurements drawn on the final data with
+fresh seeds after the last fix round, and the README
+quotes the internal fault list with its measured
+composition beside it, as unresolved extracted citations,
+not as defects in the law.
+
+### Unit 4: Model audit disposition
+
+PASS. I read every finding in results/model-audit.md
+against the README limits and the run record. The three
+blocking findings (Form headings opening schedule
+contexts, old style Acts segmented as sections, the A-35
+Part restarts collapsed) were fixed in the parser and spot
+verified, and the duplicate count fell from 269 to 29 as a
+result. Every should fix and note item is either fixed or
+disclosed in the README limits with its disposition: the
+C-2.111 Appendix off by one contexts, the Hague Convention
+Articles in I-10.01, the W-13.2 Reg 4 land description
+items, the definitions inside S-31.1's scheduled agreement,
+the table under capture with its named cases, the merged
+section starts, and the rest. No finding is silently open.
+The closing measurements stand on the record with their
+seeds: precision 0.985 (197 of 200, seed 20270361,
+results/precision.json), fault composition genuine 6.0,
+misread 69.5, missed 18.5, unclear 6.0 percent (seed
+20270362, results/fault-composition.json), and the inverse
+floor of 0.152 missed references per reference bearing
+sampled section (seed 20270363, results/inverse.json).
+The two accepted residual classes from the closing
+precision round, citations to a repealed predecessor Act
+recorded against the citing instrument's own numbering and
+one document name captured from prose, are recorded in
+MODEL.md A13 and in the README limits.
+
+### Unit 5: Verifier unit
+
+PASS. The verifier's section is present in this file with
+the overall verdict PASS WITH FINDINGS. Its method is
+independent on its face: it wrote its own parsers, did not
+read, import, or run the generator's code, ran only the
+golden checker, and ran no build. Its findings are answered
+on the record, and I find the disposition adequate.
+Finding 1, the two duplicate catalogue rows, was a genuine
+error and was fixed in the catalogue builder
+(tools/build_catalogue.py drops a second row for the same
+served file); results/catalogue-check.json records both
+dropped rows under duplicateRowsDropped, the corpus was
+regenerated, and the regenerated deltas in
+results/counts.json (1,123 instruments, 481 Acts and 642
+regulations, 47,015 sections, 230,783 subdivisions, 25,703
+internal and 5,805 external references) match the
+verifier's own inflation figures exactly, with every fault
+list unchanged (329 internal, 1,089 external, 49
+definition, 29 duplicates), which the verifier's own check
+2 recomputation supports. Findings 2 and 3, the raw
+section recount not confirming the total and the reference
+totals confirmed by the Lean data route only, are
+disclosed in the README limits in plain words, with the
+verifier's attribution to ambiguity in MODEL.md's written
+rules stated. Finding 4, the three store size figures, is
+answered: the README Sources passage now names the store's
+own listing, kept as src-data/blob-listing.json, as their
+source. A disclosed limit with a named cause is an
+adequate disposition for findings 2 and 3, because the
+verifier itself found no demonstrated generator error
+behind them, and the fault lists, which are the repo's
+claims that matter most, were recomputed exactly.
+
+### Unit 6: Licence unit
+
+PASS. LICENSE and the README License section match the
+charter's required form. Saskatchewan's terms are stated:
+reproduction for non-commercial purposes, the reproduction
+must be accurate, it must not be represented as an official
+version, Crown copyright is acknowledged as "© 2026,
+Government of Saskatchewan", and commercial use needs
+advance written permission. The research reading is stated
+in plain words in both places: a public, non-commercial
+research artifact that formalizes the law for study, with
+the analysis published so others can study it. Both state
+that no consent was sought, that no licence beyond the
+standing permission is claimed, and that the maintainer
+will respond promptly to any objection from the King's
+Printer, including removing material if required.
+
+### Unit 7: Contributor surface
+
+PASS. CONTRIBUTING.md is present and states the ground
+rules (fixes in the generator, never in generated files;
+the golden corpus must pass after every change; no sorry,
+no native_decide, core Lean only; README numbers only from
+generated files). The README has a Contributing section
+that routes defect reports, generator fixes, and outside
+verification. The issue templates are present under
+.github/ISSUE_TEMPLATE/: defect-report.md, which asks for
+the instrument, the section, what this repo says, and what
+the official text says with a link, and
+model-audit-finding.md, which asks for the class, the
+sample, what the sample shows, and a proposed disposition.
+The pull request template at
+.github/PULL_REQUEST_TEMPLATE.md requires the golden
+result, the MODEL.md position, and a no sorry or
+native_decide confirmation.
+
+### Unit 8: CI unit
+
+PASS, with two conditions stated below. As written,
+.github/workflows/lean.yml builds the SkLaw library with
+leanprover/lean-action@v1 under the pinned toolchain and
+runs a scan that fails the run if sorry or native_decide
+appears in SkLaw/. The workflow's own header is honest
+about what a green run proves and does not prove. It does
+not yet carry the two smoke shards the charter's CI parity
+order requires. Conditions: (a) the coordinator adds the
+two smoke shards from this repo's own Gen/ set in the
+close out commit after this ruling, and (b) the green run
+on the final pushed HEAD is confirmed from GitHub as a
+post push coordinator check. The local HEAD I read is
+9503f76, the commit the brief names as pushed; the CI
+confirmation belongs to the close out record, not to this
+section.
+
+### Unit 9: Status file unit
+
+PASS, as a condition. results/status.json does not exist
+yet, and that is the one predicate item still outstanding
+on the face of the repo. The plan satisfies the unit as a
+condition: the coordinator generates it with
+tools/make_status.py after this section lands. I read that
+script: it takes the shard count from results/counts.json,
+the build result from the PASS and FAIL lines of
+results/build-log.txt, and the verifier and judge verdicts
+from the verdict lines in this file, with no number or
+verdict typed by hand, and a verdict not yet on the record
+is written as pending. Condition: the generated file is
+checked against those records at close out, and its
+judge_verdict records the ruling below.
+
+### Overall verdict
+
+**COMPLETE WITH NOTES**
+
+The notes are the two conditions above and nothing else:
+the smoke shard addition and the GitHub CI confirmation
+(unit 8), and the generation and checking of
+results/status.json (unit 9). Every other unit passes on
+the evidence in the repo. The corpus covers the current
+consolidations with the catalogue checked both ways, the
+reference fault lists are kernel proved for the extracted
+data and were recomputed exactly by the verifier, the
+extraction is measured with its limits stated in plain
+words, the golden corpus passes 5 of 5, no model audit
+finding is silently open, and the licence record matches
+the charter's required form. Subject to the two close out
+conditions being completed and recorded by the coordinator,
+the run meets the charter's completion predicate.
 
 ## Independent verifier (December 11, 2026)
 
