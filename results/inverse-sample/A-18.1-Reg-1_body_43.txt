@@ -1,0 +1,9 @@
+# A-18.1 Reg 1 body:43
+
+43 Where an ambulance is required to transfer a patient from one location to
+another, the transferring facility shall provide the attendant with:
+(a) the identity;
+(b) the medical history; and
+(c) the reason for transfer;
+of the patient.
+14 Jly 89 cA-18.1 Reg 1 s43.

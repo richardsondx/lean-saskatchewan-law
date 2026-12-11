@@ -1,0 +1,14 @@
+# R-1.2 Reg 1 body:4
+
+4   Every submission must contain:
+(a) the shipper’s final offer to the railway company respecting the terms and
+conditions associated with the movement of the traffic, including any dollar
+amounts;
+(b) an undertaking by the shipper to ship the traffic in accordance with the
+decision of the arbitrator;
+(c) an undertaking by the shipper to the board in which the shipper agrees
+to pay to the arbitrator the fee for which the shipper is liable pursuant to
+section 14 as a party to the arbitration; and
+(d) if the shipper and the railway company have agreed, the name of the
+arbitrator that the shipper and the railway company request to conduct the
+arbitration.

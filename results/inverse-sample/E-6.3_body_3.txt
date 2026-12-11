@@ -1,0 +1,18 @@
+# E-6.3 body:3
+
+3(1) Subject to subsection (2), this Act applies to:
+(a) all work of electrical installation;
+(b) the inspection of all work of electrical installation; and
+(c) the design, manufacture, display, advertising, sale and use of electrical
+equipment.
+(2) This Act does not apply to:
+(a) the work of electrical installation:
+(i) in power houses, substations or other facilities:
+(A) in which electricity is produced or from which electricity is
+distributed; and
+(B) from which some or all of the electricity mentioned in
+paragraph (A) is sold;
+(ii) on railway cars or locomotives or street railway cars or locomotives;
+(iii) on transmission lines and distribution systems of electric utilities; or
+(iv) on elevators as defined in The Passenger and Freight Elevator Act; or
+(b) any prescribed electrical equipment.

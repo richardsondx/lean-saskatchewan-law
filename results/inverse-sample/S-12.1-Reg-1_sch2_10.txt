@@ -1,0 +1,10 @@
+# S-12.1 Reg 1 sch2:10
+
+10(1) If the loss or damage claimed by the insured results from negligence, neglect
+or misconduct of the insured, the insurance provided by this contract is void, but
+the insured is not entitled to the return of moneys paid as premiums or relieved
+from the liability for any unpaid premium owing.
+(2) When the insured makes a claim under the contract, if the corporation
+determines that all or part of the deficiency in yield is due to negligence, neglect or
+misconduct of the insured, the corporation shall notify the insured that it declines
+to pay all or part of the claim.

@@ -1,0 +1,12 @@
+# O-2 Reg 8 body:10-1
+
+10-1(1) The minister shall keep the following information confidential:
+(a) the deemed liability associated with any infrastructure or the site of any
+infrastructure licensed in accordance with the rules;
+(b) any information reported pursuant to section 4-3, unless that information
+is already public;
+(c) information produced by the fund advisory committee, including meeting
+minutes and correspondence.
+(2) Notwithstanding subsection (1), the minister may provide liability information
+pertaining to unassessed or assessed problem sites or contaminated sites to a
+transferee with respect to a licence transfer.

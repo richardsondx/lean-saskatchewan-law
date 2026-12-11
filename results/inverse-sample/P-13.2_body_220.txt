@@ -1,0 +1,17 @@
+# P-13.2 body:220
+
+220(1) An application for appeal to the secretary of the board must be in writing
+and must:
+(a) state the reasons for the appeal;
+(b) summarize the supporting facts for each reason;
+(c) indicate the relief sought; and
+(d) include either:
+(i) the fee prescribed by the Lieutenant Governor in Council in the
+regulations; or
+(ii) if no fee is prescribed pursuant to subclause (i), any sum that the
+board may specify not exceeding $300.
+(2) For the purposes of subclause (1)(d)(i), the Lieutenant Governor in Council
+may make regulations:
+(a) prescribing the fee for an appeal to the board; and
+(b) for that purpose, establishing categories of appeals and prescribing
+different fees for different categories.

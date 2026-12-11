@@ -1,0 +1,12 @@
+# T-23.01 body:44
+
+44 A trustee is not liable for a loss arising from the investment of trust property
+if the trustee:
+(a) acted honestly and in good faith; and
+(b) with respect to any act or omission that led to the loss:
+(i) followed a plan or strategy for the investment of the trust property that
+included reasonable assessments of the risk and return that a reasonable
+and prudent investor would adopt under comparable circumstances; or
+(ii) relied on a financial statement or report of a lawyer, accountant,
+engineer, appraiser or other person whose profession lends credibility to
+the statement or report.

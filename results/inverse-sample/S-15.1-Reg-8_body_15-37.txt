@@ -1,0 +1,11 @@
+# S-15.1 Reg 8 body:15-37
+
+15-37      Subject to section 15-38, an employer or contractor shall ensure that:
+(a) the belt conveyor is equipped with controls that must be reset manually
+after an emergency stop and before the conveyor can be restarted;
+(b) every accessible section of the belt conveyor is equipped with a pull cord or
+other device approved by the chief mines inspector that is capable of stopping
+the conveyor in the case of an emergency; and
+(c) the pull cord mentioned in clause (b):
+(i) reaches from the head pulley to the tail pulley; and
+(ii) is located to maximize its effective use.

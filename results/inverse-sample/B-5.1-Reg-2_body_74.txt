@@ -1,0 +1,7 @@
+# B-5.1 Reg 2 body:74
+
+74(1) A quality management system must include a system for servicing pressure
+relief devices at regular intervals and governing the removal and replacement of
+pressure relief devices.
+(2) A system required by subsection (1) must include a system for establishing safe
+maximum intervals for the servicing of pressure relief devices.

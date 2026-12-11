@@ -1,0 +1,34 @@
+# O-1.1 Reg 1 body:272
+
+272(1) Where a worker will be required or permitted to enter a hazardous confined
+space, an employer, in consultation with the committee, shall develop a hazardous
+confined space entry plan to ensure the health and safety of workers who enter or
+work in the hazardous confined space.
+(2) A hazardous confined space entry plan must be in writing and must include:
+(a) the tests or measurements necessary to monitor any oxygen deficiency
+or enrichment or the presence and hazardous concentration of flammable or
+explosive substances;
+(b) the identification of any other hazards that may be present in the
+hazardous confined space and may put the health or safety of workers at risk;
+(c)   the means, if any, of isolating the hazardous confined space;
+(d) the means, if any, of ventilating the hazardous confined space;
+(e) the procedures to enter, work in and exit from the hazardous confined
+space safely;
+(f) the availability, location and proper use of personal protective equipment;
+(g) the rescue procedures to be followed, including the number and duties of
+personnel and the availability, location and proper use of equipment;
+(h) the means to maintain effective communication with a worker who has
+entered the hazardous confined space; and
+(i) the availability, location and proper use of any other equipment that a
+worker may need to work safely in the hazardous confined space.
+(3) An employer shall ensure that the following workers are trained in and
+implement a hazardous confined space entry plan:
+(a) a worker who is required or permitted to enter the hazardous confined
+space;
+(b) a worker who attends a worker in the hazardous confined space pursuant
+to subsection 274(4) or (5);
+(c) a worker who may be required or permitted to implement the rescue
+procedures mentioned in clause (2)(g).
+(4) An employer shall make a copy of a hazardous confined space entry plan readily
+available at the entrance to the hazardous confined space.
+4 Oct 96 cO-1.1 Reg 1 s272.

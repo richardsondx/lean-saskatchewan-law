@@ -1,0 +1,12 @@
+# A-34 body:9
+
+9(1) Every applicant for a licence shall state in his application for the licence an
+address for service in Saskatchewan and any notice under this Act or the regulations
+shall for all purposes be sufficiently served on him if it is served personally or is
+personally delivered at, or sent by registered mail to, that address or the address
+for service stated or shown in a notice given pursuant to subsection (2).
+(2) Every licensee shall, within ten days of a change in his address for service,
+notify the registrar in writing of his new address for service.
+(3) Where a notice is sent to a licensee by registered mail, the notice shall be
+deemed to have been served on the licensee on the second day after the date of the
+postmaster’s receipt for the envelope containing the notice.

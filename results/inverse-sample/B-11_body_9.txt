@@ -1,0 +1,17 @@
+# B-11 body:9
+
+9(1) This section applies to registrations, whether the business name was registered
+before, on or after the coming into force of this section.
+(2) Subject to subsections (3) and (4), a registration remains in effect until the
+earlier of:
+(a) the last day of the month in which the third anniversary of the date that
+the registration was made or last renewed falls; and
+(b) the date that it is cancelled by the registrar pursuant to section 11.
+(3) A registration may be renewed at any time within three months before the
+expiry date of the registration as set out in clause (2)(a).
+(4) In the case of a limited partnership, a registration expires on the last day of
+the term mentioned in clause 16(d).
+(5) In the case of an extraprovincial limited partnership, as defined in section 21.1,
+the registration of the extraprovincial limited partnership expires on the last day
+of the term for which the extraprovincial limited partnership is to subsist as stated
+in its documents registered or filed with the registrar pursuant to this Act.

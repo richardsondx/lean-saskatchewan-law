@@ -1,0 +1,6 @@
+# C-11.1 body:109
+
+109(1) Within 30 days after the date on which a petition is filed, the clerk shall
+report to the council on whether the petition is sufficient or insufficient.
+(2) The clerk’s determination as to sufficiency or insufficiency is final.
+(3) If a petition is not sufficient, the council is not required to take any notice of it.

@@ -1,0 +1,17 @@
+# S-15.1 Reg 10 body:13-14
+
+13-14 If a hoist or crane is designed to be operated with outriggers or other
+stabilizing devices, an employer or contractor shall ensure that:
+(a) the outriggers or other stabilizing devices:
+(i) are used according to the manufacturer’s instructions;
+(ii) are set on a solid footing or pad; and
+(iii) have their controls, if any, readily accessible to the operator and in
+a suitable position for safe operation;
+(b) the area around the outriggers or other stabilizing devices is kept free
+of obstruction;
+(c) there is a minimum clearance of at least 600 millimetres between any
+moving part of the crane and any obstacle near the base of the hoist or crane;
+and
+(d) if there is a danger of a worker being trapped or crushed by any moving
+part of the crane when the crane swings, the area around the base of the crane
+is barricaded to restrict the entry of workers.

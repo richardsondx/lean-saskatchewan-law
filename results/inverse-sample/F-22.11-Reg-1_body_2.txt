@@ -1,0 +1,371 @@
+# F-22.11 Reg 1 body:2
+
+2   In these regulations:
+(a) “Act” means The Freehold Oil and Gas Production Tax Act, 2010;
+(b) “approved waterflood project” means a new waterflood project, or
+an expansion of an existing waterflood project, that has been approved by the
+minister as an approved waterflood project for the purposes of these regulations;
+(c) “drainage unit” means the area established for a drainage unit pursuant
+to Part III of The Oil and Gas Conservation Act with respect to the zone of an
+oil well or gas well;
+(d) “EOR factor” means the factor with respect to an EOR project, expressed
+as a percentage, determined in accordance with the following formula:
+EOR Factor = AR       x 100
+TR
+where:
+AR is the additional recoverable reserves of oil, as determined by the
+minister, attributable to the EOR project during any period or periods
+that the minister may specify; and
+TR is the total remaining recoverable reserves of oil, as determined by
+the minister, for a portion of the pool containing the EOR project during
+any period or periods that the minister may specify;
+(e) “EOR oil” means:
+(i) the quantity of non-heavy oil determined by multiplying the total
+amount of non-heavy oil produced within an EOR project on or after
+January 1, 1994 by the EOR factor applicable to that project;
+(ii) all heavy oil produced within an EOR project on or after
+January 1, 1994; or
+(iii) any oil that is approved by the minister as EOR oil for the purposes
+of these regulations;
+(f) “EOR project” means:
+(i) any project, including a project in oil sands or oil shale, that is
+designed to enhance the recovery of oil through the use of thermal or
+other techniques, including recovery of oil by means other than through
+a wellbore, and that:
+(A) has been approved pursuant to The Oil and Gas Conservation
+Act;
+(B) commenced operation on or after January 1, 1981;
+(C) is not a waterflood project; and
+(D) is approved by the minister as an EOR project for the purposes
+of these regulations; or
+(ii) any other project or group of projects that may be approved by the
+minister as an EOR project for the purposes of these regulations, for any
+period or periods that the minister may specify;
+(g) “fourth tier gas” means all gas produced on or after October 1, 2002:
+(i) from a gas well with a finished drilling date on or after October 1, 2002;
+(ii) from an oil well with a finished drilling date on or after October 1, 2002;
+(iii) from an oil well with a finished drilling date before October 1, 2002,
+if:
+(A) the gas-oil-ratio for the month is greater than or equal to 3 500
+cubic metres of gas per cubic metre of oil; and
+(B) the gas has not been approved as third tier gas or new gas; or
+(iv) that is approved by the minister as fourth tier gas for the purposes
+of these regulations;
+(h) “fourth tier oil” means all oil produced on or after October 1, 2002:
+(i) that is not EOR oil and:
+(A) that is produced from an oil well or gas well with a finished
+drilling date on or after October 1, 2002; or
+(B) that is incremental waterflood oil with respect to an
+approved waterflood project that commenced operation on or after
+October 1, 2002; or
+(ii) that is approved by the minister as fourth tier oil for the purposes
+of these regulations or that is approved pursuant to section 38;
+(i) “gas” means natural gas, including casing-head gas and all hydrocarbons
+not defined as oil;
+(j) “gas well” means:
+(i) a wellbore:
+(A) that has been cased and that is not completed or abandoned,
+and:
+(I) that has gas indicated as the well objective on the well
+licence and the minister has not received written notice from
+the operator indicating the well objective has been changed to
+an objective other than gas; or
+(II) that does not have gas indicated as the well objective
+on the well licence and the minister has received written
+notice from the operator indicating the well objective has been
+changed to gas;
+and includes all reserves within the boundaries of the drainage
+unit for the zone from which the wellbore is expected to produce; or
+(B) that is completed in a zone for the purpose of producing gas,
+and is capable of producing gas from that zone either alone or in
+association with no more than one cubic metre of oil for every 3 500
+cubic metres of gas, and includes all reserves in that zone within
+the boundaries of the drainage unit for that zone; or
+(ii) any other wellbore or group of wellbores, in conjunction with any
+reserves, that may be approved by the minister as a gas well;
+(k) “geological system” means the strata, as determined by the
+Saskatchewan Geological Survey, deposited during a particular geological
+period, including the geological periods known as the Cretaceous, Jurassic,
+Triassic, Mississippian, Devonian, Silurian, Ordovician, Cambrian and
+Precambrian;
+(l) “heavy oil” means:
+(i) all oil that is produced within the townships north of Township 21
+in Ranges 5 through 29, West of the Third Meridian, except oil produced
+from the Viking zone or from any other zone deposited more recently than
+the Viking zone; or
+(ii) any other oil approved by the minister as heavy oil for the purposes
+of these regulations;
+(m) “horizontal gas well” means:
+(i) a gas well with a horizontal section, including any subsequent
+horizontal sections drilled in the same zone, that is approved as a
+horizontal well by an order of the minister pursuant to section 17 of The
+Oil and Gas Conservation Act; or
+(ii) any other gas well approved by the minister as a horizontal gas well;
+(n)   “horizontal oil well” means:
+(i) an oil well with a horizontal section, including any subsequent
+horizontal sections drilled in the same zone, that is approved as a
+horizontal well by an order of the minister pursuant to section 17 of The
+Oil and Gas Conservation Act; or
+(ii) any other oil well approved by the minister as a horizontal oil well;
+(o) “horizontal section” means the portion of a wellbore:
+(i) with an angle of at least 80°, measured between the line connecting
+the initial point of penetration into the productive zone and the end point
+of the wellbore in the productive zone and the line extending vertically
+downward from the initial point of penetration into the productive zone;
+and
+(ii) with a minimum length of 100 metres, measured from the initial point
+of penetration into the productive zone to the end point of the wellbore
+in the productive zone;
+(p) “incremental oil factor” means the factor with respect to an approved
+waterflood project, expressed as a percentage, determined in accordance with
+the following formula:
+AR
+incremental oil factor =        x 100
+TR
+where:
+AR is the additional recoverable reserves of oil, as determined by the
+minister, attributable to the approved waterflood project during any
+period or periods that the minister may specify;
+TR is the total remaining recoverable reserves of oil, as determined by
+the minister, for a portion of the pool containing the approved waterflood
+project during any period or periods that the minister may specify;
+(q) “incremental waterflood oil” means the quantity of oil determined by
+multiplying the total amount of oil produced within an approved waterflood
+project by the incremental oil factor applicable to that project;
+(r) “inter gas well distance” means the distance in kilometres measured
+from the centre of the drainage unit of a gas well or gas well location to the
+centre of the drainage unit of another gas well or gas well location if:
+(i) in the case of a horizontal gas well, the centre of the drainage unit is
+the centre of the nearest drainage unit that is established for a vertical
+gas well and that is penetrated by a horizontal section of the horizontal
+gas well; or
+(ii) in the case of a gas well location that is planned to be a horizontal gas
+well, the centre of the drainage unit is the centre of the nearest drainage
+unit that is established for a vertical gas well and that is planned to be
+penetrated by a horizontal section of the gas well location;
+(s) “inter oil well distance” means the distance in kilometres measured
+from the centre of the drainage unit of an oil well or oil well location to the
+centre of the drainage unit of another oil well or oil well location if:
+(i) in the case of a horizontal oil well, the centre of the drainage unit is
+the centre of the nearest drainage unit that is established for a vertical
+oil well and that is penetrated by a horizontal section of the horizontal
+oil well; or
+(ii) in the case of an oil well location that is planned to be a horizontal oil
+well, the centre of the drainage unit is the centre of the nearest drainage
+unit that is established for a vertical oil well and that is planned to be
+penetrated by a horizontal section of the oil well location;
+(t) “licence” means a licence to drill an oil well or gas well that is issued
+pursuant to Part II of The Oil and Gas Conservation Act;
+(u) “new gas” means all gas other than third tier gas or fourth tier gas
+produced on or after January 1, 1994:
+(i) that is produced from a gas well:
+(A) that first commenced production of gas on or after
+October 1, 1976;
+(B) that was never part of a unit that existed as of
+September 30, 1976; and
+(C) whose wellbore was never part of another gas well that first
+commenced production of gas on or before September 30, 1976;
+(ii) that is produced from a gas well whose wellbore was part of
+another gas well that first commenced production of gas on or before
+September 30, 1976, and whose wellbore was:
+(A) abandoned in accordance with the provisions of The Oil and
+Gas Conservation Act and the regulations made pursuant to that
+Act, and re-entered on or after October 1, 1976; or
+(B) deepened on or after October 1, 1976 to include the zone from
+which the gas well is producing; or
+(iii) that is otherwise approved by the minister as new gas for the
+purposes of these regulations;
+(v) “new oil” means all oil produced on or after January 1, 1994:
+(i) that is not third tier oil, fourth tier oil or EOR oil and that is:
+(A) produced through a wellbore of an oil well or gas well completed
+on or after January 1, 1974, with a finished drilling date on or before
+December 31, 1986, if the wellbore is located:
+(I) outside all oil pool boundaries established as of
+December 31, 1973;
+(II) within an oil pool boundary established as of
+December 31, 1973, if the well is producing oil from a zone
+deeper than that otherwise established for the pool; or
+(III) within an oil pool boundary on an undrilled drainage
+unit, if the oil pool boundary and the drainage unit were both
+established as of December 31, 1973;
+(B) produced from a vertical oil well or gas well with a finished
+drilling date on or after January 1, 1987 and on or before
+December 31, 1993;
+(C) produced from a horizontal oil well with a finished drilling date
+on or after April 1, 1991 and before October 1, 2002;
+(D) incremental waterflood oil with respect to an approved
+waterflood project that commenced operation on or after
+January 1, 1974 and on or before December 31, 1993;
+(E) produced from a reactivated oil well;
+(F) produced in the southwest area; or
+(G) heavy oil; or
+(ii) that is approved by the minister as new oil for the purposes of these
+regulations;
+(w) “non-heavy oil” means all oil produced in Saskatchewan that is not
+heavy oil;
+(x) “oil” means crude petroleum oil and any other hydrocarbon, regardless of
+density, that is produced through a wellbore or from an EOR project and that
+is in liquid form when measured or estimated for the purposes of:
+(i) Directive PNG017: Measurement Requirements for Oil and Gas
+Operations, issued on August 1, 2017 by minister’s order made pursuant
+to The Oil and Gas Conservation Act; or
+(ii) any subsequent directive that replaces the directive mentioned in
+subclause (i) or a directive mentioned in this subclause;
+(y) “oil sands” means all sands and rocks that:
+(i) contain a highly viscous mixture, composed mainly of hydrocarbons
+heavier than pentanes, that will not normally flow, in its natural state,
+to a wellbore;
+(ii) lie above the top of the Devonian System; and
+(iii) lie north of Township 73;
+(z) “oil shale” means a compact rock of sedimentary origin containing
+disseminated organic matter from which oil can be extracted through
+destructive distillation;
+(aa) “oil well” means:
+(i) a wellbore:
+(A) that has been cased and that is not completed or abandoned,
+and:
+(I) that has oil indicated as the well objective on the well
+licence and the minister has not received written notice from
+the operator indicating the well objective has been changed to
+an objective other than oil; or
+(II) that does not have oil indicated as the well objective on
+the well licence and the minister has received written notice
+from the operator indicating the well objective has been
+changed to oil;
+and includes all reserves within the boundaries of the drainage
+unit for the zone from which the wellbore is expected to produce; or
+(B) that is completed in a zone for the purposes of producing oil,
+and includes all reserves in that zone within the boundaries of the
+drainage unit for that zone and is not part of a gas well in that
+zone; or
+(ii) any other wellbore or group of wellbores, in conjunction with any
+reserves, that may be approved by the minister as an oil well;
+(bb) “old gas” means all gas that is produced from a gas well and that is not
+new gas, third tier gas or fourth tier gas;
+(cc) “old oil” means all oil that is not new oil, third tier oil, fourth tier oil
+or EOR oil;
+(dd) “operator” means:
+(i) the person:
+(A) designated in accordance with subsection 55(1); and
+(B) listed as the operator of an oil well, gas well, EOR project or
+any other well on the ministry’s records for the purposes of these
+regulations; or
+(ii) any other person designated by the minister pursuant to
+subsection 55(2) as the operator of an oil well, gas well, EOR project or
+any other well for the purposes of these regulations;
+(ee) “operator’s reporting share” means the portion of oil and gas produced
+from an oil well, gas well, EOR project or any other well for which an operator or
+special operator is responsible for remitting the taxes to the minister pursuant
+to these regulations;
+(ff) “pool” means pool as defined in The Oil and Gas Conservation Act or any
+other underground reservoir that is approved by the minister as a pool for the
+purposes of these regulations;
+(gg) “pre-authorized debit” means a withdrawal from an operator’s or
+special operator’s account at a financial institution that is initiated by the
+minister on the authority of the operator or special operator pursuant to
+subsection 58(4);
+(hh) “reactivated oil well” means an oil well that:
+(i) was a shut-in or suspended oil well during the entire 1993 calendar
+year and no other oil well produced oil through the same wellbore as the
+shut-in or suspended oil well during that year;
+(ii) is a vertical oil well that first produced oil on or after January 1, 1994
+through the wellbore of, and from a zone penetrated by, an oil well that
+was a shut-in or suspended oil well during the entire 1993 calendar year
+and no other oil well produced oil through the same wellbore during the
+entire 1993 calendar year; or
+(iii) is approved by the minister as a reactivated oil well;
+(ii) “shut-in or suspended oil well” means an oil well that is not producing
+oil, gas or any other substance;
+(jj) “southwest area” means the area within Townships 1 through 21 in
+Ranges 1 through 30, West of the Third Meridian;
+(kk) “southwest designated oil” means:
+(i) all oil produced within the southwest area that is:
+(A) produced from an oil well or gas well with a finished drilling
+date on or after February 9, 1998; or
+(B) incremental waterflood oil produced within an approved
+waterflood project that commenced operation on or after
+February 9, 1998; or
+(ii) any other oil approved by the minister as southwest designated oil
+for the purposes of these regulations;
+(ll) “special operator” means a taxpayer:
+(i) who disposes of freehold oil or freehold gas separately from the
+operator; and
+(ii) who has been designated pursuant to subsection 56(1) as a special
+operator with respect to the freehold oil or freehold gas for the purposes
+of these regulations;
+(mm) “SRC” means the Saskatchewan Resource Credit, which equals:
+(i) for oil and gas produced before April 1, 2013:
+(A) 2.5% for:
+(I) third tier oil that is produced from gas wells or vertical oil
+wells with a finished drilling date on or after February 9, 1998;
+(II) incremental waterflood oil produced within an approved
+waterflood project that commenced operation on or after
+February 9, 1998 and before October 1, 2002;
+(III) EOR oil produced within a new or expanded portion
+of an EOR project that commenced operation on or after
+February 9, 1998 and before April 1, 2005;
+(IV) any other oil or gas that is approved by the minister for
+the purposes of these regulations; and
+(V) third tier gas; and
+(B) 1% for all other oil and gas other than fourth tier oil and fourth
+tier gas; and
+(ii) for oil and gas produced on or after April 1, 2013:
+(A) 2.25% for:
+(I) third tier oil that is produced from gas wells or vertical oil
+wells with a finished drilling date on or after February 9, 1998;
+(II) incremental waterflood oil produced within an approved
+waterflood project that commenced operation on or after
+February 9, 1998 and before October 1, 2002;
+(III) EOR oil produced within a new or expanded portion
+of an EOR project that commenced operation on or after
+February 9, 1998 and before April 1, 2005;
+(IV) any other oil or gas that is approved by the minister for
+the purposes of these regulations; and
+(V) third tier gas; and
+(B) 0.75% for all other oil and gas other than fourth tier oil and
+fourth tier gas;
+(nn) “third tier gas” means all gas produced on or after February 9, 1998:
+(i) that is not fourth tier gas and that is produced from a gas well
+with a finished drilling date on or after February 9, 1998 and before
+October 1, 2002; or
+(ii) that is approved by the minister as third tier gas for the purposes
+of these regulations;
+(oo)   “third tier oil” means all oil produced on or after January 1, 1994:
+(i) that is not fourth tier oil or EOR oil and:
+(A) that is produced from a vertical oil well or a gas well with
+a finished drilling date on or after January 1, 1994 and before
+October 1, 2002; or
+(B) that is incremental waterflood oil with respect to an
+approved waterflood project that commenced operation on or after
+January 1, 1994 and before October 1, 2002; or
+(ii) that is approved by the minister as third tier oil for the purposes of
+these regulations;
+(pp) “unit” means a unit area with respect to which there is in effect either
+an agreement for unit operation or a unit operation order made pursuant to The
+Oil and Gas Conservation Act and the regulations made pursuant to that Act;
+(qq) “vertical gas well” means a gas well that is not a horizontal gas well;
+(rr) “vertical oil well” means an oil well that is not a horizontal oil well;
+(ss) “waterflood project” means:
+(i) a project that is designed to enhance the total recovery of oil through
+the use of water injection for purposes of repressuring, cycling or pressure
+maintenance and that has been approved pursuant to The Oil and Gas
+Conservation Act as a waterflood project; or
+(ii) any other project or group of projects that is otherwise approved by
+the minister as a waterflood project;
+(tt) “well” means any opening in the ground within Saskatchewan, except
+a seismic shot hole or structure test hole, from which oil, gas, or oil and gas
+are, have been or are capable of being produced from a reservoir, and includes
+the lands on, in or under which the well is located and all reserves in that
+reservoir, and all rights and interests in that reservoir;
+(uu) “wellbore” means a drilled opening in the ground other than a seismic
+shot hole or structure test hole, and includes the total drilled length of the
+opening;
+(vv) “working interest” means an interest in any freehold oil or freehold
+gas that:
+(i) entitles a person to share in the freehold oil or freehold gas or in the
+proceeds from the disposition of the freehold oil or gas; and
+(ii) requires a person to bear or contribute to the costs associated with
+producing freehold oil or freehold gas;
+(ww) “zone” means any interval approved by the minister that is definable
+with respect to a geological formation or geological unit.
+83/2013 s2; 29 Nov 2019 SR 87/2019 s3; 7 May

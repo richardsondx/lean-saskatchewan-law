@@ -1,0 +1,28 @@
+# A-24.1 body:45
+
+45(1) If the arbitration agreement so provides, a party may appeal an award to
+the court on a question of law, on a question of fact or on a question of mixed law
+and fact by notice of motion that briefly states the grounds of the appeal.
+(2) If the arbitration agreement does not provide that the parties may appeal an
+award to the court on a question of law, a party may appeal an award to the court on
+a question of law with leave, which the court shall grant only if it is satisfied that:
+(a) the importance to the parties of the matters at stake in the arbitration
+justifies an appeal; and
+(b) determination of the question of law at issue will significantly affect the
+rights of the parties.
+(3) On being served with a notice of motion, the arbitral tribunal shall transmit a
+copy of the award, the evidence received and the record of the arbitration proceedings
+forming the subject-matter of the appeal:
+(a) to the local registrar of the judicial centre that is closest to the place where
+the arbitration was conducted; or
+(b) where the arbitration was conducted at more than one place, to the local
+registrar of the judicial centre that is closest to the place where the greatest
+part of the arbitration was conducted.
+(4) The court may require the arbitral tribunal to explain any matter.
+(4.1) Notwithstanding subsection (2), a party to an arbitration respecting a family
+dispute may appeal an award to the court:
+(a) on a question of law; or
+(b) on a question of mixed law and fact.
+(5) The court may confirm, vary or set aside the award or may remit the award to
+the arbitral tribunal with the court’s opinion on the question of law, in the case of an
+appeal on a question of law, and give directions about the conduct of the arbitration.

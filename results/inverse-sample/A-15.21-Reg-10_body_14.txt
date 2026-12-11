@@ -1,0 +1,10 @@
+# A-15.21 Reg 10 body:14
+
+14(1) No director shall:
+(a) fail to disclose to the commission any conflict of interest that the director may
+have; or
+(b) vote on any matter with respect to which the director has any direct or indirect
+financial interest that is different from the financial interest of other producers.
+(2) If the commission is uncertain whether or not a director has a conflict of interest
+mentioned in clause (1)(a) or (b), the commission must adjourn the matter until the conflict
+of interest issue is resolved pursuant to the policy mentioned in section 13.

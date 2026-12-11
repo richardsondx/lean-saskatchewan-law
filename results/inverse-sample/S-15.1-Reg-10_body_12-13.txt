@@ -1,0 +1,8 @@
+# S-15.1 Reg 10 body:12-13
+
+12-13    An employer or contractor shall ensure that:
+(a) brackets and ladders used for a ladderjack scaffold are:
+(i) designed and constructed to support the anticipated load safely; and
+(ii) used according to the manufacturer’s specifications and
+recommendations; and
+(b) ladders used for a ladderjack scaffold are not more than 3 metres apart.

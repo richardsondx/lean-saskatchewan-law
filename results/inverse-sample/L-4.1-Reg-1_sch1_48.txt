@@ -1,0 +1,8 @@
+# L-4.1 Reg 1 sch1:48
+
+48(1) Subject to subsection (2), a public utility must submit a plan of survey to
+the Controller for approval where the public utility installs a transmission line in
+a rural municipality.
+(2) A public utility is not required to submit a plan of survey in accordance with
+subsection (1) where the transmission line being installed in a rural municipality
+falls within a road right-of-way.

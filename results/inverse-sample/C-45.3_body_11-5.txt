@@ -1,0 +1,19 @@
+# C-45.3 body:11-5
+
+11-5(1) Subsections 379(1), (2) and (4), sections 380 to 382 and sections 383 to 385
+of the federal Act apply for the purposes of this Act.
+(2) Paragraph 379(1)(a) of the federal Act does not apply to SaskCentral if:
+(a) the guarantee is given on behalf of one of the following:
+(i) a member of SaskCentral;
+(ii) another central credit union;
+(iii) a prescribed person; and
+(b) the payment guaranteed represents the obligation of the member, other
+central credit union or prescribed person mentioned in clause (a) to settle for
+payment items in accordance with the bylaws and rules of one of the following:
+(i) the Canadian Payments Association;
+(ii) a prescribed person.
+(3) Notwithstanding section 383 of the federal Act, SaskCentral may create a
+security interest in any of its property to secure an obligation of SaskCentral to:
+(a) a credit union, federal credit union or central credit union of which
+SaskCentral is a member; or
+(b) any other person if that person is approved by the minister.

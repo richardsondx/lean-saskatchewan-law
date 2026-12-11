@@ -1,0 +1,8 @@
+# C-2.111 body:4-7
+
+4-7(1) If a police officer has entered a premises and seized cannabis, the officer
+may demand the name and address of any person found in the premises.
+(2) If a person mentioned in subsection (1) fails or refuses to provide his or her name
+and address or provides a name or address that the police officer has reasonable
+grounds to believe are false, the officer may apprehend that person without warrant
+and bring him or her as soon as possible before a justice.

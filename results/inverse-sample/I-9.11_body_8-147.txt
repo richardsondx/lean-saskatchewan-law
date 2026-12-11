@@ -1,0 +1,13 @@
+# I-9.11 body:8-147
+
+8-147(1) As provided in the contract, by an agreement in writing to which it is a
+party or by a declaration, the insurer may hold insurance money:
+(a) subject to the order of an insured or a beneficiary; or
+(b) on trusts or other agreements for the benefit of the insured or the
+beneficiary.
+(2)   The insurer shall hold the insurance with interest:
+(a)   at a rate agreed on in the contract, agreement or declaration; or
+(b) if no rate is agreed on, at a rate not less than the rate prescribed pursuant
+to subsection 4(2) of The Pre-judgment Interest Act.
+(3) The insurer is not bound to hold insurance money as provided in subsections (1)
+and (2) under the terms of a declaration to which it has not agreed in writing.

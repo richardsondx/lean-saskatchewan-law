@@ -1,0 +1,1413 @@
+[
+ {
+  "file": "S-42.2-Reg-1_body_37.txt",
+  "instrument": "S-42.2 Reg 1",
+  "site": "body:37",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "V-7.21-Reg-1_body_6.txt",
+  "instrument": "V-7.21 Reg 1",
+  "site": "body:6",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "L-33.1_body_3.txt",
+  "instrument": "L-33.1",
+  "site": "body:3",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "S-65_body_94.txt",
+  "instrument": "S-65",
+  "site": "body:94",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "D-4.1_body_52.txt",
+  "instrument": "D-4.1",
+  "site": "body:52",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "P-30.011-Reg-1_body_10.txt",
+  "instrument": "P-30.011 Reg 1",
+  "site": "body:10",
+  "extracted": 1,
+  "missed": 0
+ },
+ {
+  "file": "S-35.1_body_9.txt",
+  "instrument": "S-35.1",
+  "site": "body:9",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "E-13.1-Reg-31_body_14.txt",
+  "instrument": "E-13.1 Reg 31",
+  "site": "body:14",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "C-45.2_body_457.txt",
+  "instrument": "C-45.2",
+  "site": "body:457",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "F-18.1-Reg-1_body_7.txt",
+  "instrument": "F-18.1 Reg 1",
+  "site": "body:7",
+  "extracted": 1,
+  "missed": 0
+ },
+ {
+  "file": "T-18.1-Reg-2_sch5_110.txt",
+  "instrument": "T-18.1 Reg 2",
+  "site": "sch5:110",
+  "extracted": 0,
+  "missed": 1,
+  "missedClass": "table"
+ },
+ {
+  "file": "c-25-(2022)_body_12-4.txt",
+  "instrument": "c 25 (2022)",
+  "site": "body:12-4",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "W-13.2-Reg-4_sch1_517.txt",
+  "instrument": "W-13.2 Reg 4",
+  "site": "sch1:517",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "C-11.1-Reg-1_body_14.txt",
+  "instrument": "C-11.1 Reg 1",
+  "site": "body:14",
+  "extracted": 2,
+  "missed": 0
+ },
+ {
+  "file": "O-1.1-Reg-1_body_490.txt",
+  "instrument": "O-1.1 Reg 1",
+  "site": "body:490",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "E-0.2-Reg-27_body_35.txt",
+  "instrument": "E-0.2 Reg 27",
+  "site": "body:35",
+  "extracted": 1,
+  "missed": 0
+ },
+ {
+  "file": "M-20.01_body_16.txt",
+  "instrument": "M-20.01",
+  "site": "body:16",
+  "extracted": 2,
+  "missed": 0
+ },
+ {
+  "file": "A-28.1_body_5.txt",
+  "instrument": "A-28.1",
+  "site": "body:5",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "T-18.1-Reg-2_body_50.txt",
+  "instrument": "T-18.1 Reg 2",
+  "site": "body:50",
+  "extracted": 1,
+  "missed": 0
+ },
+ {
+  "file": "S-8-Reg-11_body_28.4.txt",
+  "instrument": "S-8 Reg 11",
+  "site": "body:28.4",
+  "extracted": 2,
+  "missed": 0
+ },
+ {
+  "file": "R-11.1_body_36.txt",
+  "instrument": "R-11.1",
+  "site": "body:36",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "M-34-Reg-1_body_8.txt",
+  "instrument": "M-34 Reg 1",
+  "site": "body:8",
+  "extracted": 2,
+  "missed": 0
+ },
+ {
+  "file": "E-13.1-Reg-30_body_3.txt",
+  "instrument": "E-13.1 Reg 30",
+  "site": "body:3",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "H-0.021_body_70.txt",
+  "instrument": "H-0.021",
+  "site": "body:70",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "T-18.1_body_102.3.txt",
+  "instrument": "T-18.1",
+  "site": "body:102.3",
+  "extracted": 3,
+  "missed": 0
+ },
+ {
+  "file": "T-18.1-Reg-3_sch3_11.txt",
+  "instrument": "T-18.1 Reg 3",
+  "site": "sch3:11",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "S-63.1_body_10.txt",
+  "instrument": "S-63.1",
+  "site": "body:10",
+  "extracted": 2,
+  "missed": 0
+ },
+ {
+  "file": "S-65_body_76.txt",
+  "instrument": "S-65",
+  "site": "body:76",
+  "extracted": 1,
+  "missed": 0
+ },
+ {
+  "file": "P-15.01-Reg-5_body_9.txt",
+  "instrument": "P-15.01 Reg 5",
+  "site": "body:9",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "S-3-Reg-1_body_3.txt",
+  "instrument": "S-3 Reg 1",
+  "site": "body:3",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "S-32.4_body_4-4.txt",
+  "instrument": "S-32.4",
+  "site": "body:4-4",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "P-4_body_18.5.txt",
+  "instrument": "P-4",
+  "site": "body:18.5",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "C-10.1_body_35.txt",
+  "instrument": "C-10.1",
+  "site": "body:35",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "C-37.3_body_265.txt",
+  "instrument": "C-37.3",
+  "site": "body:265",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "O-1.1-Reg-1_body_369.txt",
+  "instrument": "O-1.1 Reg 1",
+  "site": "body:369",
+  "extracted": 1,
+  "missed": 0
+ },
+ {
+  "file": "S-42.2-Reg-5_sch2_5.txt",
+  "instrument": "S-42.2 Reg 5",
+  "site": "sch2:5",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "S-15.1-Reg-1_body_1.txt",
+  "instrument": "S-15.1 Reg 1",
+  "site": "body:1",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "P-6.01-Reg-2_body_10.txt",
+  "instrument": "P-6.01 Reg 2",
+  "site": "body:10",
+  "extracted": 4,
+  "missed": 0
+ },
+ {
+  "file": "M-36.1-Reg-1_sch6_3.1.txt",
+  "instrument": "M-36.1 Reg 1",
+  "site": "sch6:3.1",
+  "extracted": 0,
+  "missed": 1,
+  "missedClass": "schedule-mention"
+ },
+ {
+  "file": "S-64_body_47.1.txt",
+  "instrument": "S-64",
+  "site": "body:47.1",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "G-3.2_body_25.txt",
+  "instrument": "G-3.2",
+  "site": "body:25",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "N-5.2-Reg-1_body_38.txt",
+  "instrument": "N-5.2 Reg 1",
+  "site": "body:38",
+  "extracted": 1,
+  "missed": 0
+ },
+ {
+  "file": "E-0.01-Reg-4_sch1_400.txt",
+  "instrument": "E-0.01 Reg 4",
+  "site": "sch1:400",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "M-36.1_body_317.2.txt",
+  "instrument": "M-36.1",
+  "site": "body:317.2",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "A-15.21-Reg-9_body_12.txt",
+  "instrument": "A-15.21 Reg 9",
+  "site": "body:12",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "S-8-Reg-12_body_25.txt",
+  "instrument": "S-8 Reg 12",
+  "site": "body:25",
+  "extracted": 1,
+  "missed": 1,
+  "missedClass": "table"
+ },
+ {
+  "file": "A-5.3_body_17.txt",
+  "instrument": "A-5.3",
+  "site": "body:17",
+  "extracted": 2,
+  "missed": 0
+ },
+ {
+  "file": "F-19.2_body_1.txt",
+  "instrument": "F-19.2",
+  "site": "body:1",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "c-25-(2022)_body_5-7.txt",
+  "instrument": "c 25 (2022)",
+  "site": "body:5-7",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "c-23-(2020)_body_67.txt",
+  "instrument": "c 23 (2020)",
+  "site": "body:67",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "I-10.02_body_26.txt",
+  "instrument": "I-10.02",
+  "site": "body:26",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "M-36.1_body_346.txt",
+  "instrument": "M-36.1",
+  "site": "body:346",
+  "extracted": 1,
+  "missed": 0
+ },
+ {
+  "file": "W-13.01_body_4.txt",
+  "instrument": "W-13.01",
+  "site": "body:4",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "G-5.1-Reg-85_body_10.txt",
+  "instrument": "G-5.1 Reg 85",
+  "site": "body:10",
+  "extracted": 1,
+  "missed": 0
+ },
+ {
+  "file": "S-15.1-Reg-10_body_13-14.txt",
+  "instrument": "S-15.1 Reg 10",
+  "site": "body:13-14",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "J-4.2_body_4.txt",
+  "instrument": "J-4.2",
+  "site": "body:4",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "C-26.1-Reg-2_body_52.txt",
+  "instrument": "C-26.1 Reg 2",
+  "site": "body:52",
+  "extracted": 1,
+  "missed": 0
+ },
+ {
+  "file": "T-18.1_body_151.txt",
+  "instrument": "T-18.1",
+  "site": "body:151",
+  "extracted": 6,
+  "missed": 0
+ },
+ {
+  "file": "O-1.1-Reg-1_body_398.txt",
+  "instrument": "O-1.1 Reg 1",
+  "site": "body:398",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "S-8-Reg-13_body_4.1-2.txt",
+  "instrument": "S-8 Reg 13",
+  "site": "body:4.1-2",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "W-13.1-Reg-11_body_10.txt",
+  "instrument": "W-13.1 Reg 11",
+  "site": "body:10",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "T-18.1-Reg-15_body_7.txt",
+  "instrument": "T-18.1 Reg 15",
+  "site": "body:7",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "P-37.1_body_26.txt",
+  "instrument": "P-37.1",
+  "site": "body:26",
+  "extracted": 1,
+  "missed": 0
+ },
+ {
+  "file": "A-15.21-Reg-4_body_2.txt",
+  "instrument": "A-15.21 Reg 4",
+  "site": "body:2",
+  "extracted": 6,
+  "missed": 0
+ },
+ {
+  "file": "D-12.11-Reg-2_body_20.txt",
+  "instrument": "D-12.11 Reg 2",
+  "site": "body:20",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "E-8.1-Reg-2_body_21.txt",
+  "instrument": "E-8.1 Reg 2",
+  "site": "body:21",
+  "extracted": 2,
+  "missed": 0
+ },
+ {
+  "file": "W-13.2-Reg-4_sch1_812.txt",
+  "instrument": "W-13.2 Reg 4",
+  "site": "sch1:812",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "F-19.1-Reg-1_body_96.txt",
+  "instrument": "F-19.1 Reg 1",
+  "site": "body:96",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "S-32.12_body_5.txt",
+  "instrument": "S-32.12",
+  "site": "body:5",
+  "extracted": 1,
+  "missed": 0
+ },
+ {
+  "file": "S-42.3_body_92.txt",
+  "instrument": "S-42.3",
+  "site": "body:92",
+  "extracted": 1,
+  "missed": 0
+ },
+ {
+  "file": "O-1.1-Reg-1_body_186.txt",
+  "instrument": "O-1.1 Reg 1",
+  "site": "body:186",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "A-26.11_body_13.txt",
+  "instrument": "A-26.11",
+  "site": "body:13",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "T-18.1-Reg-2_sch4_60.txt",
+  "instrument": "T-18.1 Reg 2",
+  "site": "sch4:60",
+  "extracted": 0,
+  "missed": 1,
+  "missedClass": "table"
+ },
+ {
+  "file": "S-46.002_body_23.txt",
+  "instrument": "S-46.002",
+  "site": "body:23",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "A-35_body_178.txt",
+  "instrument": "A-35",
+  "site": "body:178",
+  "extracted": 1,
+  "missed": 0
+ },
+ {
+  "file": "R-1.3-Reg-1_body_13.txt",
+  "instrument": "R-1.3 Reg 1",
+  "site": "body:13",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "R-15.1_body_44.txt",
+  "instrument": "R-15.1",
+  "site": "body:44",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "C-27_body_1.txt",
+  "instrument": "C-27",
+  "site": "body:1",
+  "extracted": 3,
+  "missed": 0
+ },
+ {
+  "file": "C-50.2_body_12.txt",
+  "instrument": "C-50.2",
+  "site": "body:12",
+  "extracted": 1,
+  "missed": 0
+ },
+ {
+  "file": "P-30.1-Reg-1_body_5.3.txt",
+  "instrument": "P-30.1 Reg 1",
+  "site": "body:5.3",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "E-0.2_body_198.txt",
+  "instrument": "E-0.2",
+  "site": "body:198",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "C-50.2-Reg-31_body_8-4.txt",
+  "instrument": "C-50.2 Reg 31",
+  "site": "body:8-4",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "C-43.12-Reg-1_body_1.txt",
+  "instrument": "C-43.12 Reg 1",
+  "site": "body:1",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "c-6-(2021)_body_9-15.txt",
+  "instrument": "c 6 (2021)",
+  "site": "body:9-15",
+  "extracted": 1,
+  "missed": 0
+ },
+ {
+  "file": "M-36.1_body_140.txt",
+  "instrument": "M-36.1",
+  "site": "body:140",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "A-31.1-Reg-1_body_22.txt",
+  "instrument": "A-31.1 Reg 1",
+  "site": "body:22",
+  "extracted": 1,
+  "missed": 0
+ },
+ {
+  "file": "W-13.2-Reg-4_sch1_10.txt",
+  "instrument": "W-13.2 Reg 4",
+  "site": "sch1:10",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "M-32.01_body_2.txt",
+  "instrument": "M-32.01",
+  "site": "body:2",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "C-11.1-Reg-1_sch2_3.txt",
+  "instrument": "C-11.1 Reg 1",
+  "site": "sch2:3",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "L-4.1_body_93.txt",
+  "instrument": "L-4.1",
+  "site": "body:93",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "F-16.1-Reg-1_body_81.txt",
+  "instrument": "F-16.1 Reg 1",
+  "site": "body:81",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "c-16-(2021)_body_11-4.txt",
+  "instrument": "c 16 (2021)",
+  "site": "body:11-4",
+  "extracted": 1,
+  "missed": 0
+ },
+ {
+  "file": "M-2.01_body_79.txt",
+  "instrument": "M-2.01",
+  "site": "body:79",
+  "extracted": 1,
+  "missed": 0
+ },
+ {
+  "file": "E-0.2_body_307.txt",
+  "instrument": "E-0.2",
+  "site": "body:307",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "P-6.001-Reg-1_body_12.txt",
+  "instrument": "P-6.001 Reg 1",
+  "site": "body:12",
+  "extracted": 2,
+  "missed": 0
+ },
+ {
+  "file": "T-18.1-Reg-2_sch4_66.txt",
+  "instrument": "T-18.1 Reg 2",
+  "site": "sch4:66",
+  "extracted": 0,
+  "missed": 1,
+  "missedClass": "table"
+ },
+ {
+  "file": "M-36.1-Reg-1_body_12.1.txt",
+  "instrument": "M-36.1 Reg 1",
+  "site": "body:12.1",
+  "extracted": 1,
+  "missed": 0
+ },
+ {
+  "file": "N-5.2_body_52.txt",
+  "instrument": "N-5.2",
+  "site": "body:52",
+  "extracted": 1,
+  "missed": 0
+ },
+ {
+  "file": "W-13.2-Reg-4_sch1_738.txt",
+  "instrument": "W-13.2 Reg 4",
+  "site": "sch1:738",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "N-5.2_body_415.1.txt",
+  "instrument": "N-5.2",
+  "site": "body:415.1",
+  "extracted": 3,
+  "missed": 0
+ },
+ {
+  "file": "T-18.1-Reg-2_sch5_23.txt",
+  "instrument": "T-18.1 Reg 2",
+  "site": "sch5:23",
+  "extracted": 0,
+  "missed": 1,
+  "missedClass": "table"
+ },
+ {
+  "file": "W-13.2-Reg-4_sch1_492.txt",
+  "instrument": "W-13.2 Reg 4",
+  "site": "sch1:492",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "L-4.1_body_95.txt",
+  "instrument": "L-4.1",
+  "site": "body:95",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "A-3.1_body_35.txt",
+  "instrument": "A-3.1",
+  "site": "body:35",
+  "extracted": 2,
+  "missed": 0
+ },
+ {
+  "file": "D-27.1_body_39.txt",
+  "instrument": "D-27.1",
+  "site": "body:39",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "S-8-Reg-11_body_45.2.txt",
+  "instrument": "S-8 Reg 11",
+  "site": "body:45.2",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "W-11.1_body_35.txt",
+  "instrument": "W-11.1",
+  "site": "body:35",
+  "extracted": 2,
+  "missed": 0
+ },
+ {
+  "file": "E-0.2_body_345.txt",
+  "instrument": "E-0.2",
+  "site": "body:345",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "T-18.1-Reg-2_sch5_61.txt",
+  "instrument": "T-18.1 Reg 2",
+  "site": "sch5:61",
+  "extracted": 0,
+  "missed": 1,
+  "missedClass": "table"
+ },
+ {
+  "file": "L-5.1_body_101.txt",
+  "instrument": "L-5.1",
+  "site": "body:101",
+  "extracted": 2,
+  "missed": 0
+ },
+ {
+  "file": "I-9.02_body_4.txt",
+  "instrument": "I-9.02",
+  "site": "body:4",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "P-31.1-Reg-1_body_1-3.txt",
+  "instrument": "P-31.1 Reg 1",
+  "site": "body:1-3",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "S-35.2_body_1.txt",
+  "instrument": "S-35.2",
+  "site": "body:1",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "N-4.001_body_145.txt",
+  "instrument": "N-4.001",
+  "site": "body:145",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "H-0.021_body_6.txt",
+  "instrument": "H-0.021",
+  "site": "body:6",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "I-10.201_body_9.txt",
+  "instrument": "I-10.201",
+  "site": "body:9",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "A-8.1_body_12.1.txt",
+  "instrument": "A-8.1",
+  "site": "body:12.1",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "S-35.001-Reg-1_body_7.txt",
+  "instrument": "S-35.001 Reg 1",
+  "site": "body:7",
+  "extracted": 1,
+  "missed": 0
+ },
+ {
+  "file": "S-42.2-Reg-1_body_47.txt",
+  "instrument": "S-42.2 Reg 1",
+  "site": "body:47",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "W-1.1_sch2_5.txt",
+  "instrument": "W-1.1",
+  "site": "sch2:5",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "A-18.02_body_36.txt",
+  "instrument": "A-18.02",
+  "site": "body:36",
+  "extracted": 2,
+  "missed": 0
+ },
+ {
+  "file": "H-13-Reg-1_body_20.txt",
+  "instrument": "H-13 Reg 1",
+  "site": "body:20",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "c-19-(2023)_body_6-6.txt",
+  "instrument": "c 19 (2023)",
+  "site": "body:6-6",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "C-50.102_body_8.txt",
+  "instrument": "C-50.102",
+  "site": "body:8",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "P-42.1-Reg-1_body_13.txt",
+  "instrument": "P-42.1 Reg 1",
+  "site": "body:13",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "C-27_body_51.txt",
+  "instrument": "C-27",
+  "site": "body:51",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "M-17.1_body_42.txt",
+  "instrument": "M-17.1",
+  "site": "body:42",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "T-2_body_6.txt",
+  "instrument": "T-2",
+  "site": "body:6",
+  "extracted": 1,
+  "missed": 0
+ },
+ {
+  "file": "G-5.11_body_2.txt",
+  "instrument": "G-5.11",
+  "site": "body:2",
+  "extracted": 4,
+  "missed": 0
+ },
+ {
+  "file": "M-27_body_12.txt",
+  "instrument": "M-27",
+  "site": "body:12",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "B-5.1-Reg-2_body_147.txt",
+  "instrument": "B-5.1 Reg 2",
+  "site": "body:147",
+  "extracted": 1,
+  "missed": 0
+ },
+ {
+  "file": "C-45.3_body_11-5.txt",
+  "instrument": "C-45.3",
+  "site": "body:11-5",
+  "extracted": 1,
+  "missed": 0
+ },
+ {
+  "file": "S-15.1-Reg-10_body_7-20.txt",
+  "instrument": "S-15.1 Reg 10",
+  "site": "body:7-20",
+  "extracted": 1,
+  "missed": 0
+ },
+ {
+  "file": "c-25-(2022)_body_16-18.txt",
+  "instrument": "c 25 (2022)",
+  "site": "body:16-18",
+  "extracted": 3,
+  "missed": 0
+ },
+ {
+  "file": "M-2.01-Reg-1_body_20.txt",
+  "instrument": "M-2.01 Reg 1",
+  "site": "body:20",
+  "extracted": 2,
+  "missed": 0
+ },
+ {
+  "file": "E-0.2-Reg-26_body_36.txt",
+  "instrument": "E-0.2 Reg 26",
+  "site": "body:36",
+  "extracted": 1,
+  "missed": 0
+ },
+ {
+  "file": "L-19_body_39.txt",
+  "instrument": "L-19",
+  "site": "body:39",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "A-5.2-Reg-1_body_50.txt",
+  "instrument": "A-5.2 Reg 1",
+  "site": "body:50",
+  "extracted": 1,
+  "missed": 0
+ },
+ {
+  "file": "M-10.1_body_36.txt",
+  "instrument": "M-10.1",
+  "site": "body:36",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "P-6.01-Reg-2_body_22.1.txt",
+  "instrument": "P-6.01 Reg 2",
+  "site": "body:22.1",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "P-37.1_body_20.txt",
+  "instrument": "P-37.1",
+  "site": "body:20",
+  "extracted": 9,
+  "missed": 0
+ },
+ {
+  "file": "E-9.22-Reg-1_body_24.1.txt",
+  "instrument": "E-9.22 Reg 1",
+  "site": "body:24.1",
+  "extracted": 1,
+  "missed": 0
+ },
+ {
+  "file": "A-15.21-Reg-11_body_24.txt",
+  "instrument": "A-15.21 Reg 11",
+  "site": "body:24",
+  "extracted": 1,
+  "missed": 0
+ },
+ {
+  "file": "c-8-(2023)_body_4-1.txt",
+  "instrument": "c 8 (2023)",
+  "site": "body:4-1",
+  "extracted": 2,
+  "missed": 0
+ },
+ {
+  "file": "S-15.1-Reg-10_sch6_3.txt",
+  "instrument": "S-15.1 Reg 10",
+  "site": "sch6:3",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "A-35-Reg-3_sch3_46.2.txt",
+  "instrument": "A-35 Reg 3",
+  "site": "sch3:46.2",
+  "extracted": 7,
+  "missed": 0
+ },
+ {
+  "file": "M-28.1-Reg-1_body_30.txt",
+  "instrument": "M-28.1 Reg 1",
+  "site": "body:30",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "L-30.11_body_172.txt",
+  "instrument": "L-30.11",
+  "site": "body:172",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "C-37.3_body_143.txt",
+  "instrument": "C-37.3",
+  "site": "body:143",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "S-63.1_body_11.txt",
+  "instrument": "S-63.1",
+  "site": "body:11",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "A-34-Reg-2_body_1.txt",
+  "instrument": "A-34 Reg 2",
+  "site": "body:1",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "G-5.1-Reg-96_body_3.txt",
+  "instrument": "G-5.1 Reg 96",
+  "site": "body:3",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "S-64_body_17.1.txt",
+  "instrument": "S-64",
+  "site": "body:17.1",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "T-18.1-Reg-2_sch5_33.txt",
+  "instrument": "T-18.1 Reg 2",
+  "site": "sch5:33",
+  "extracted": 0,
+  "missed": 1,
+  "missedClass": "table"
+ },
+ {
+  "file": "W-14.1_body_17.txt",
+  "instrument": "W-14.1",
+  "site": "body:17",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "W-13.2-Reg-4_sch1_1464.1.txt",
+  "instrument": "W-13.2 Reg 4",
+  "site": "sch1:1464.1",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "M-36.1_body_32.txt",
+  "instrument": "M-36.1",
+  "site": "body:32",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "P-9.1_body_66.txt",
+  "instrument": "P-9.1",
+  "site": "body:66",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "C-50.2-Reg-28_body_67.3.txt",
+  "instrument": "C-50.2 Reg 28",
+  "site": "body:67.3",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "A-15.21-Reg-12_body_17.txt",
+  "instrument": "A-15.21 Reg 12",
+  "site": "body:17",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "C-50.2-Reg-28_body_51.txt",
+  "instrument": "C-50.2 Reg 28",
+  "site": "body:51",
+  "extracted": 0,
+  "missed": 2,
+  "missedClass": "internal"
+ },
+ {
+  "file": "O-3.2_body_40.txt",
+  "instrument": "O-3.2",
+  "site": "body:40",
+  "extracted": 1,
+  "missed": 0
+ },
+ {
+  "file": "L-9.1_body_6.txt",
+  "instrument": "L-9.1",
+  "site": "body:6",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "C-41.01_body_57.txt",
+  "instrument": "C-41.01",
+  "site": "body:57",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "F-8.001-Reg-34_body_7.1.txt",
+  "instrument": "F-8.001 Reg 34",
+  "site": "body:7.1",
+  "extracted": 2,
+  "missed": 0
+ },
+ {
+  "file": "D-31-Reg-1_body_4.txt",
+  "instrument": "D-31 Reg 1",
+  "site": "body:4",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "T-18.1-Reg-2_sch5_70.txt",
+  "instrument": "T-18.1 Reg 2",
+  "site": "sch5:70",
+  "extracted": 0,
+  "missed": 1,
+  "missedClass": "table"
+ },
+ {
+  "file": "B-5.1_body_27.txt",
+  "instrument": "B-5.1",
+  "site": "body:27",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "I-9.11_body_1.txt",
+  "instrument": "I-9.11",
+  "site": "body:1",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "P-30.3-Reg-2_body_11.txt",
+  "instrument": "P-30.3 Reg 2",
+  "site": "body:11",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "P-3_body_78.txt",
+  "instrument": "P-3",
+  "site": "body:78",
+  "extracted": 2,
+  "missed": 0
+ },
+ {
+  "file": "I-9.11_body_8-147.txt",
+  "instrument": "I-9.11",
+  "site": "body:8-147",
+  "extracted": 1,
+  "missed": 0
+ },
+ {
+  "file": "T-18.1-Reg-2_sch4_135.txt",
+  "instrument": "T-18.1 Reg 2",
+  "site": "sch4:135",
+  "extracted": 0,
+  "missed": 1,
+  "missedClass": "table"
+ },
+ {
+  "file": "C-45.2_body_273.txt",
+  "instrument": "C-45.2",
+  "site": "body:273",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "N-4.001_body_32.txt",
+  "instrument": "N-4.001",
+  "site": "body:32",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "A-14.2-Reg-1_sch2_18.txt",
+  "instrument": "A-14.2 Reg 1",
+  "site": "sch2:18",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "C-50.2_body_10.txt",
+  "instrument": "C-50.2",
+  "site": "body:10",
+  "extracted": 1,
+  "missed": 0
+ },
+ {
+  "file": "J-5.1_body_12.4.txt",
+  "instrument": "J-5.1",
+  "site": "body:12.4",
+  "extracted": 2,
+  "missed": 0
+ },
+ {
+  "file": "A-35-Reg-3_sch22_30.txt",
+  "instrument": "A-35 Reg 3",
+  "site": "sch22:30",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "O-1.1-Reg-1_body_272.txt",
+  "instrument": "O-1.1 Reg 1",
+  "site": "body:272",
+  "extracted": 1,
+  "missed": 0
+ },
+ {
+  "file": "B-5.1-Reg-2_body_74.txt",
+  "instrument": "B-5.1 Reg 2",
+  "site": "body:74",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "L-4.1-Reg-1_sch1_30.txt",
+  "instrument": "L-4.1 Reg 1",
+  "site": "sch1:30",
+  "extracted": 2,
+  "missed": 0
+ },
+ {
+  "file": "C-42.1_body_20.txt",
+  "instrument": "C-42.1",
+  "site": "body:20",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "E-13.1-Reg-13_body_4.txt",
+  "instrument": "E-13.1 Reg 13",
+  "site": "body:4",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "O-1.11_body_15.txt",
+  "instrument": "O-1.11",
+  "site": "body:15",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "C-11.1_body_87.1.txt",
+  "instrument": "C-11.1",
+  "site": "body:87.1",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "T-15.001_body_5.txt",
+  "instrument": "T-15.001",
+  "site": "body:5",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "I-10.02_body_7.txt",
+  "instrument": "I-10.02",
+  "site": "body:7",
+  "extracted": 1,
+  "missed": 0
+ },
+ {
+  "file": "C-7.31-Reg-1_body_86.txt",
+  "instrument": "C-7.31 Reg 1",
+  "site": "body:86",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "A-4.1_body_38.txt",
+  "instrument": "A-4.1",
+  "site": "body:38",
+  "extracted": 1,
+  "missed": 0
+ },
+ {
+  "file": "O-1.1-Reg-1_body_420.txt",
+  "instrument": "O-1.1 Reg 1",
+  "site": "body:420",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "A-14.2-Reg-1_sch2_22.txt",
+  "instrument": "A-14.2 Reg 1",
+  "site": "sch2:22",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "A-8.1_body_30.3.txt",
+  "instrument": "A-8.1",
+  "site": "body:30.3",
+  "extracted": 2,
+  "missed": 0
+ },
+ {
+  "file": "A-15.21-Reg-21_body_31.txt",
+  "instrument": "A-15.21 Reg 21",
+  "site": "body:31",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "F-22.11_body_6.txt",
+  "instrument": "F-22.11",
+  "site": "body:6",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "I-2.01_body_126.txt",
+  "instrument": "I-2.01",
+  "site": "body:126",
+  "extracted": 2,
+  "missed": 0
+ },
+ {
+  "file": "G-5.1-Reg-80_body_22.txt",
+  "instrument": "G-5.1 Reg 80",
+  "site": "body:22",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "I-9.11_body_3-130.txt",
+  "instrument": "I-9.11",
+  "site": "body:3-130",
+  "extracted": 0,
+  "missed": 0
+ },
+ {
+  "file": "C-45.2_body_318.txt",
+  "instrument": "C-45.2",
+  "site": "body:318",
+  "extracted": 1,
+  "missed": 0
+ },
+ {
+  "file": "A-15.21-Reg-19_body_20.txt",
+  "instrument": "A-15.21 Reg 19",
+  "site": "body:20",
+  "extracted": 1,
+  "missed": 0
+ }
+]

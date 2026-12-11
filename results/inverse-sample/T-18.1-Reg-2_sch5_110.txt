@@ -1,0 +1,4 @@
+# T-18.1 Reg 2 sch5:110
+
+110   Failing to yield at an intersection displaying
+a red light with a green arrow                       235(9)       3

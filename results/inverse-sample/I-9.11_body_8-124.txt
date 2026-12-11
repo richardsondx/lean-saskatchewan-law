@@ -1,0 +1,6 @@
+# I-9.11 body:8-124
+
+8-124(1) An insured may, in a contract or by a declaration, appoint a trustee for
+a beneficiary and may alter or revoke the appointment by a declaration.
+(2) A payment made by an insurer to a trustee for a beneficiary discharges the
+insurer to the extent of the amount of the payment.

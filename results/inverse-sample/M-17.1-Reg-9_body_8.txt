@@ -1,0 +1,13 @@
+# M-17.1 Reg 9 body:8
+
+8(1) Subject to subsection (2), if the amount of the mineral rights tax imposed on
+an owner for any year would be less than $100, the amount of that tax for that year
+is deemed to be nil.
+(2) If an owner’s liability to pay the mineral rights tax was deemed to be nil as
+determined on May 1 in a year but the owner incurs additional tax liability after
+May 1 in that year as a result of one or more transactions, if the total adjusted tax
+liability is $100 or more, the owner:
+(a) is liable for the total so calculated; and
+(b) shall remit the total mineral rights tax to the minister within 60 days
+after the owner incurred the additional tax liability, in accordance with
+subsection 16(3) of the Act.

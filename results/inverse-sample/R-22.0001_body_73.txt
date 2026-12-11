@@ -1,0 +1,28 @@
+# R-22.0001 body:73
+
+73(1) The Lieutenant Governor in Council may appoint one or more persons as
+hearing officers for the purposes of establishing a panel of hearing officers to hear
+matters that may be the subject of an order pursuant to this Act.
+(2) A hearing officer has:
+(a) the powers of conferred on a commission by sections 11, 15 and 25 of The
+Public Inquiries Act, 2013 for the purposes of any hearing or other proceeding
+pursuant to this Act; and
+(b) any other prescribed powers.
+(3) A hearing officer may adjourn a hearing:
+(a) from time to time and for any period that the hearing officer considers
+appropriate; and
+(b) by any means, including by letter or in electronic form.
+(4) Notwithstanding that a person who is directly affected by a hearing is neither
+present nor represented at the hearing, if notice of the hearing is required to be
+given and has been given to the person, the hearing officer may:
+(a) proceed with the hearing; and
+(b) make any decision as though that person were present.
+(5) Notwithstanding subsection (4), a hearing officer may, on application made by
+an affected person, rehear an application when:
+(a)   an order has been made without hearing from the affected person; or
+(b) the affected person can establish that he or she did not receive notice of
+the hearing.
+(6) If a hearing officer rehears an application pursuant to subsection (5), the
+hearing officer may rescind any order made with respect to the application before
+the rehearing.
+2006, c R-22.0001, s 73; 2013, c 27, s 36; 2015,

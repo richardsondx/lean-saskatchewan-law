@@ -1,0 +1,57 @@
+# W-8.1 Reg 1 body:19
+
+19(1)     In this section and in section 20 and Table 2:
+“industrial water assurance” means the temporary allocation of water
+granted before, on or after the coming into force of these regulations by a licence,
+approval or other authorization issued by the corporation to any industry,
+including any industry that is involved with processing, mineral exploration,
+mining, oil and gas exploration and recovery, manufacturing, gravel washing,
+hydraulic pressure testing and power generation, but does not include an
+allocation for hydroelectric power generation;
+“industrial water use” means the use of water by any industry, including
+any industry that is involved with processing, mineral exploration, mining, oil
+and gas exploration and recovery, manufacturing, gravel washing, hydraulic
+pressure testing and power generation, but does not include the use of water
+for hydroelectric power generation.
+(2) Subject to subsection (3), a person using water for an industrial water use
+from a source or for a purpose mentioned in Column 1 of Table 2 shall pay to the
+corporation the appropriate charges as set out in Column 2 of Table 2.
+(3) The charges mentioned in subsection (2) do not apply to:
+(a) water used for primary agricultural production, including intensive
+livestock operations;
+(b) industries that are connected to a municipal water distribution system
+and that receive their water from that system; or
+(c) water with TDS greater than 4 000 mg/L obtained from the Blairmore or
+deeper ground water formations.
+(4) The corporation may apply a discount to a charge mentioned in subsection (2) if:
+(a) most of the water diverted for the industrial water use is returned to its
+original source; and
+(b) the quality of diverted water returned is, in the opinion of the corporation,
+not significantly impaired.
+(5) The discounts that the corporation may apply pursuant to subsection (4) are
+those set out in Table 3.
+(5.1) The corporation may apply a discount of up to 50% of the charge mentioned in
+subsection (2) if the water diverted for the industrial water use is treated municipal
+or industrial effluent
+(6) Subject to subsection (7) and section 20, commencing on the date on which a
+person begins an industrial water use, the corporation shall deduct, from the charge
+for the industrial water use, the industrial water assurance fees, if any, paid by
+that person pursuant to section 20, during the years, to a maximum of five years,
+before the industrial water use began if:
+(a) the person received an industrial water assurance; and
+(b) the person’s industrial water use is from the same source or for the same
+purpose as that for which the industrial water assurance fees were received.
+(7) If the corporation is required to make a deduction pursuant to subsection (6):
+(a) the corporation shall make the deductions for the same number of years
+that the person paid the water assurance fees, to a maximum of five years; and
+(b) the amount to be deducted in each year is the amount TD calculated in
+accordance with the following formula:
+TD = IWAF
+NY
+where:
+IWAF is the total amount of the industrial water assurance fees paid by
+the person for the number of years that the fees were paid, to a maximum
+of the water assurance fees paid for five years; and
+NY is the number of years that the industrial water assurance fees were
+paid, to a maximum of five years.
+123/2023 s5.

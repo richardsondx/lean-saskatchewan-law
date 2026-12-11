@@ -1,0 +1,4 @@
+# A-15.21 Reg 12 body:17
+
+17 The fiscal year of the board is the period commencing on August 1 in one year
+and ending on July 31 in the following year.

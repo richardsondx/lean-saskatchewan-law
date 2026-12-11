@@ -4,11 +4,11 @@
     "acts": 481,
     "regulations": 644
   },
-  "sections": 47199,
-  "subdivisions": 230916,
-  "internalRefs": 26172,
-  "externalRefs": 5750,
-  "defRefs": 244,
+  "sections": 47032,
+  "subdivisions": 230815,
+  "internalRefs": 25708,
+  "externalRefs": 5807,
+  "defRefs": 243,
   "tableRefs": {
     "internal": 30,
     "external": 8,
@@ -16,13 +16,13 @@
     "total": 38
   },
   "faults": {
-    "internal": 463,
-    "external": 1063,
-    "defRefs": 50,
+    "internal": 329,
+    "external": 1089,
+    "defRefs": 49,
     "duplicates": 29,
     "externalBreakdown": {
-      "notInIndex": 114,
-      "citedDocuments": 949
+      "notInIndex": 112,
+      "citedDocuments": 977
     }
   },
   "excluded": [],

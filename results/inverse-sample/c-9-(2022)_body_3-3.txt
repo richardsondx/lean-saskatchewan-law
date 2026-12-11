@@ -1,0 +1,17 @@
+# c 9 (2022) body:3-3
+
+3-3(1)   A member is disqualified from holding office as a member if:
+(a) the member fails to meet or ceases to meet any prescribed qualification
+mentioned in subsection 3-1(3); or
+(b) the member is absent from 3 or more consecutive meetings of the board
+without the authorization of the board.
+(2) If the corporation becomes aware that a member is disqualified from holding
+office, the corporation shall notify the minister.
+(3) If the minister has received a notice pursuant to subsection (2) or is of the
+opinion that a member is disqualified from holding office:
+(a) the minister may recommend to the Lieutenant Governor in Council that
+the appointment of the member be terminated; and
+(b) the Lieutenant Governor in Council, on the recommendation of the
+minister, shall terminate the appointment of the member.
+(4) The office of a member is not vacated, and the member is not prevented from
+voting or acting as a member, until the appointment of the member is terminated.

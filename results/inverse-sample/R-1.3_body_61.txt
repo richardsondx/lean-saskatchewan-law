@@ -1,0 +1,8 @@
+# R-1.3 body:61
+
+61(1)     No brokerage shall employ, appoint, authorize or permit:
+(a) the broker, branch manager, associate broker or salesperson of another
+brokerage to trade in real estate; or
+(b) a person to trade in real estate who is not registered.
+(2) No brokerage shall pay commission or other remuneration to the broker, branch
+manager, associate broker or salesperson of another brokerage.

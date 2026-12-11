@@ -73,7 +73,8 @@ SCHED_RE = re.compile(r"^\s*(SCHEDULE|Schedule|APPENDIX|Appendix|FORM|Form)\b\s*
 SOURCE_LINE_RE = re.compile(
     r"^\s{16,}\S.*\.\s*$")
 SOURCE_HINT_RE = re.compile(
-    r"(\b\d{4},?\s+c\.?\s*\S+|\bSR\s+\d+/\d{4}|\bSS\s+\d{4}|\bRSS\s+\d{4}|, s\.?\s*\d)")
+    r"(\b\d{4},?\s+c\.?\s*\S+|\b\d{4}-\d{2},?\s+c\.?\s*\S+|"
+    r"\bSR\s+\d+/\d{4}|\bSS\s+\d{4}|\bRSS\s+\d{4}|, s\.?\s*\d)")
 DEF_RE = re.compile(
     r"“([^”]{1,80})”[\s,][^.;“”]{0,90}?\b(means|includes)\b")
 DEF_PAIR_RE = re.compile(
@@ -88,6 +89,14 @@ def is_source_line(line):
     or a wrapped fragment of one (a line starting with a date
     and carrying a citation)."""
     body = line.strip()
+    if len(SOURCE_HINT_RE.findall(body)) >= 3 and \
+            not re.search(r"\b(shall|must|may|means|includes)\b",
+                          body):
+        # a citation-dense line is an amendment source line
+        # even when it runs long or opens with a numeric date
+        # fragment ("27.9. 1988-89, c S-17.1, s 66; ...; 2010,
+        # c E-9.22, s 235;")
+        return True
     if len(body) > 110:
         return False
     if WRAPPED_SOURCE_RE.match(body) and SOURCE_HINT_RE.search(body):
@@ -206,6 +215,15 @@ def parse_instrument(path, designation):
         # a pure number longer than four digits at a line start
         # is survey fabric or a plan number, not a section label
         return label.isdigit() and len(label) > 4
+
+    def is_list_line(text):
+        # a wrapped citation-list line that begins with the next
+        # numbers of the list ("393 and 426 of the Criminal
+        # Code ...", "127 to 129 ...") is text of the open
+        # section, not a section start: no section opens with a
+        # bare number followed by "and" or "to" and a number
+        return bool(re.match(
+            r"^\d+(?:\.\d+)*\s+(?:and|to)\s+\d", text))
 
     def is_dup_item(label):
         # a numbered line inside a section whose label is
@@ -376,7 +394,8 @@ def parse_instrument(path, designation):
         m = SECTION_RE.match(line)
         if m and not BARE_SUBSEC_RE.match(line) \
                 and not bad_label(m.group(2)) \
-                and not is_dup_item(m.group(2)):
+                and not is_dup_item(m.group(2)) \
+                and not is_list_line(s):
             label = m.group(2)
             open_section(label)
             cur.text.append(s)

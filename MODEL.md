@@ -61,7 +61,11 @@ fault lists are only as meaningful as these statements.
   instruments.
 - A7. Running headers, page-number footers, and right-aligned
   amendment source lines ("2017, c S-10.2, s 2.") are not law
-  text and are stripped. Source lines are citations of the
+  text and are stripped. A wrapped source line is stripped
+  too, including one that runs long or opens with a numeric
+  date fragment: a line dense with amendment citations and
+  carrying no operative verb is a source line. Source lines
+  are citations of the
   amending instrument, not references in the law. The count
   stripped per instrument is recorded. Test: golden corpus;
   a source line carries an "s N" fragment that must never
@@ -72,11 +76,17 @@ fault lists are only as meaningful as these statements.
   subparagraphs "(i)", clauses "(A)". A margin-flush line that
   does not start with a bracketed marker is a marginal heading,
   not section text. Subdivision identity is the kind and label
-  as printed. A section's subdivision list holds each (kind,
+  as printed. A label split by a line break after its hyphen
+  ("subsection 14- 23(3)") is one label. A section's subdivision list holds each (kind,
   label) once, in first-occurrence document order, with
   definition entries interleaved where they are printed; a
   subdivision whose whole text is "Repealed." still appears,
-  as a whole repealed section does. Test: golden corpus covers
+  as a whole repealed section does. A wrapped line that
+  begins with a bare number followed by "and" or "to" and
+  another number is a citation list continuing, not a
+  section start ("393 and 426 of the Criminal Code" inside a
+  list in The Crown Minerals Act regulations is text of the
+  open section). Test: golden corpus covers
   each kind.
 - A9. A SCHEDULE, APPENDIX or FORM heading opens a new context
   (sch1, sch2, ... in document order); everything else is the
@@ -111,37 +121,73 @@ fault lists are only as meaningful as these statements.
   the attribution at its end governs every item). A
   subdivision designator followed by "of section N" cites
   section N, not the subdivision number ("paragraph 8 of
-  section 117" is a reference to section 117). A range "A to B" cites the labels from
+  section 117" is a reference to section 117). A list's
+  items may carry trailing bare subdivisions of the label
+  just cited ("Subsections 50(1), (5) to (7) and (10) and
+  clauses 50(3)(a) and (4)(a) of the Act" is one list over
+  section 50, and the attribution after the last
+  subdivision governs every item). A range "A to B" cites the labels from
   A to B in the citing instrument's own order when both are
   its labels; numerically for plain integers; by dotted prefix
-  otherwise. References are recorded as (site, target) pairs:
+  otherwise. Generation is only over the citing instrument's
+  own labels: a range whose ends are not its labels (a
+  regulation citing its Act's "sections 27.1 to 27.9")
+  records the two ends as cited, never invented middle
+  labels. References are recorded as (site, target) pairs:
   a section that cites the same target more than once records
   it once. Test: golden corpus list and range cases.
 - A12. A hyphenated label is one label when the citing
   instrument has that label or uses hyphenated labels at all
   (the Employment Act form); otherwise "A-B" over plain
-  integers is a range. Test: golden corpus Employment Act
-  case ("section 6-92" is one section) beside a plain range
-  case.
+  integers is a range. A hyphenated label attributed to
+  another instrument is that instrument's own label, never
+  a range in the citing instrument ("section 8-55 of that
+  Act", citing The Insurance Act inside The Automobile
+  Accident Insurance Act, is one section of the Insurance
+  Act, not sections 8 to 55 of the citing Act). Test: golden
+  corpus Employment Act case ("section 6-92" is one section)
+  beside a plain range case.
 - A13. The instrument a numbered reference belongs to is
   decided by the attribution after it in the same sentence:
   "of this Act", "of these regulations", or no attribution
   means the citing instrument itself; "of the Act" in a
   regulation means its enabling Act (the regulation's own
   definition of "Act" when it has one, else the parent the
-  Table of Regulations files it under); a named instrument is
+  Table of Regulations files it under); "of that Act" takes
+  the Act named earlier in the same sentence when one is
+  named ("within the meaning of The Insurance Act ...
+  section 8-55 of that Act"), in an Act and in a regulation
+  alike; when a regulation's definition of "Act" repeats the
+  name of its enabling Act and another Act carries the same
+  name, the enabling Act governs when it is in the corpus,
+  and the in-force Act of that name governs when the
+  enabling Act is not (the regulations filed under The
+  Environmental Management and Protection Act, 2002, which
+  is repealed and not in the corpus, run under the 2010 Act
+  of the same name); a named instrument is
   external, resolved by its title against the index, or kept
   as written when it resolves to nothing (federal statutes,
   repealed statutes, and documents that are not Saskatchewan
   instruments land here, by design). "Of the regulations"
   with no name names no instrument and is not recorded;
+  "of the previous regulations" names the predecessor
+  regulations, which are not the citing instrument, and is
+  not recorded either;
   "of those regulations" or "of that regulation" takes the
   instrument named nearest before it in the same section,
-  and is not recorded when there is none. "Of the federal
+  and is not recorded when there is none. A numbered
+  reference "of the sponsorship agreement", "of that
+  agreement", or the like cites a document the instrument
+  incorporates, not a Saskatchewan instrument: it is
+  external, kept as written. "Of the federal
   Act" is external, kept as written; a list whose lead-in
   names the federal Act ("the following provisions of the
   federal Act: (a) section 49; ...") attributes every item
-  of the list to it. A captured instrument name that runs
+  of the list to it. In a regulation, a lead-in "The
+  following provisions of the Act are ..." attributes
+  every item of the list that follows to the enabling Act
+  (the same list-lead-in rule, with "the Act" read as
+  A13's "of the Act"). A captured instrument name that runs
   past a comma into lowercase prose is not a name (the
   attribution is read again without it, so "subsection
   12(2) of the Act, the operator must submit ..." attributes
@@ -150,7 +196,19 @@ fault lists are only as meaningful as these statements.
   recorded as external to itself; in transitional provisions
   such a citation often means a predecessor of the same
   name, and that misread class is stated in the README
-  limits.
+  limits. Two residual classes from the closing precision
+  round are known and accepted, and are also stated in the
+  README limits: a citation to a repealed predecessor
+  Act's provisions ("former section 90" of a named Act
+  whose name the parse truncates, "subsection 7(3) of the
+  former Act") is recorded against the citing instrument's
+  own numbering when the label coincides, because the
+  predecessor is not in the corpus and the citation
+  carries no attribution the rules can use; and a document
+  attribution can capture prose as a document name ("the
+  SCFI eligibility certificate in accordance with section
+  8 of that Act"), recorded as written alongside the
+  correct pair from the same sentence.
   Test: golden corpus attribution cases; the precision sample
   hand-judges attributions.
 - A14. A reference "of Schedule A" (or Appendix) points into
@@ -161,12 +219,32 @@ fault lists are only as meaningful as these statements.
   "paragraph (a)") point inside the current provision and are
   not recorded as references. Part and Division references
   are not section references and are not recorded. A
+  subdivision designator followed by "of Article N" cites
+  an article of a scheduled convention or treaty
+  ("paragraph 2 of Article 68 of the convention"), not a
+  provision of this instrument, and is not recorded. A
+  designator inside a land description names a survey
+  section, not a provision, and is not recorded ("sections
+  7, 18 and 29 to 33 in projected Township 68, in Range
+  26"; "the northwest quarter of section 29, in Township
+  53"). A
   designator inside an amendment instruction ("in
   subsection 22(1) by striking out ...", "section 5 is
   amended by adding ...") instructs a change to another
   Act's text and is not recorded: an amending Act's own
   sections are instructions, not references in its own
-  voice. Test:
+  voice. The anchor of an insertion instruction is part
+  of the instruction, not a reference ("The Saskatchewan
+  Telecommunications Act is amended by adding the
+  following section after section 10" records nothing for
+  section 10). Text quoted as a substitution into another Act
+  ("The Companies Act is amended ... Subsection 117(7) is
+  repealed and the following substituted: “... sections
+  118, 119, 120 ... do not apply”") speaks in the amended
+  Act's voice: a bare numbered citation inside the quoted
+  text belongs to the amended Act and is recorded as
+  external to it, never as a reference of the amending
+  instrument. Test:
   stated here; the inverse measurement (A18) samples raw text
   for reference forms the extractor does not record, and this
   exclusion is one of the forms it will meet: the exclusion is

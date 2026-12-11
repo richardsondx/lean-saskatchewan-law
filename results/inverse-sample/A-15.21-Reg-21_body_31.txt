@@ -1,0 +1,10 @@
+# A-15.21 Reg 21 body:31
+
+31(1) The returning officer shall announce the names of the persons elected as
+directors at the first annual general meeting of registered beekeepers after the
+election.
+(2) The president of the commission shall include the election results in the
+president’s report.
+(3) Within 10 business days after the announcement made pursuant to
+subsection (1), the commission shall provide to candidates notification of the election
+results including total vote counts for all candidates.

@@ -1,0 +1,13 @@
+# S-12.1 Reg 2 body:11
+
+11(1) A price insurance policy provides the insured producer protection in the
+event that the price settlement index as defined in the specific insuring agreement
+is less than the insured price index.
+(2) The maximum coverage provided under a price insurance policy is an amount
+equal to the insured weight multiplied by the insured price index.
+(3) The insured producer is entitled to an indemnity under a price insurance policy
+if the price settlement index for the period of the claim date is less than the insured
+price index for that policy.
+(4) In such event, the dollar value of the indemnity is equal to the insured price
+index less the price settlement index multiplied by the units claimed during the
+period of the claim date.

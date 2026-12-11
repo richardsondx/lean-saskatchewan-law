@@ -1,0 +1,32 @@
+# I-2.01 body:36
+
+36(1) Subject to subsection (2), where an amount is to be refunded to a trust with
+respect to a taxation year pursuant to section 132 of the federal Act, the minister
+shall, at the time and in the manner that is provided in that section, refund to
+the trust a capital gains refund in an amount R calculated in accordance with the
+following formula:
+HP
+R =       x FR
+C
+where:
+HP is the percentage set out in clause 8(1)(c) for the taxation year;
+C is the percentage mentioned in paragraph (b) in the description of A in the
+definition of refundable capital gains tax on hand in subsection 132(4) of the
+federal Act for the taxation year;
+FR is the amount of the trust’s refund for the taxation year pursuant to
+subsection 132(1) of the federal Act.
+(2) Where the trust had income earned in a taxation year outside Saskatchewan, the
+capital gains refund to the trust for the taxation year is the amount RO calculated
+in accordance with the following formula:
+D
+RO =      x R
+E
+where:
+D is the trust’s income earned in the taxation year in Saskatchewan;
+E is the trust’s income for the year; and
+R is the amount that would otherwise be the trust’s capital gains refund
+calculated pursuant to subsection (1).
+(3) Instead of making a refund that might otherwise be made pursuant to this
+section, the minister may, where the trust is liable or about to become liable to
+make any payment pursuant to this Act, apply the amount that would otherwise
+be refunded to that other liability and notify the trust of that action.

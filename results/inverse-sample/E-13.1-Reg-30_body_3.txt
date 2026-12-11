@@ -1,0 +1,11 @@
+# E-13.1 Reg 30 body:3
+
+3   To be eligible to receive a living away from home allowance, a person must:
+(a) be an apprentice;
+(b) have a valid social insurance number;
+(c) be legally entitled to work in Saskatchewan;
+(d) be enrolled in an approved apprenticeship training program;
+(e) be eligible to receive employment insurance pursuant to the Employment
+Insurance Act (Canada) or be an EI client; and
+(f) maintain a second residence that is located 50 kilometres or more from
+the apprentice’s primary residence.

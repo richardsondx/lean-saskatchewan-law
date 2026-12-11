@@ -1,0 +1,11 @@
+# I-2.01 Reg 4 body:7
+
+7 An eligible trade occupation is an occupation included in one of the following
+trade groups:
+(a) Group 1: hair stylist, bricklayer, drywaller, roofer, insulator, glazier,
+painter, floor covering installer;
+(b) Group 2: plumber, pipe fitter, gas fitter, carpenter, electrician, sheet metal
+worker, boiler maker, iron worker, autobody repairer, refrigeration mechanic,
+machinist;
+(c) Group 3: vehicle mechanic, cabinet maker, millwright;
+(d) Group 4: heavy duty mechanic.

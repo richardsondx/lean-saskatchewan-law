@@ -1,0 +1,40 @@
+# C-37.3 body:159
+
+159(1) In this section, “arrangement” includes:
+(a) an amendment to the articles of a co-operative;
+(b) an amalgamation of two or more co-operatives;
+(c) an amalgamation of a body corporate with a co-operative that results in
+the formation of an amalgamated co-operative that is subject to this Act;
+(d) a transfer of all or substantially all of the property of a co-operative to
+another body corporate in exchange for property, money or securities of the
+body corporate;
+(e) an exchange of securities of a co-operative held by a security holder for
+property, money or other securities of the co-operative or property, money or
+securities of another body corporate;
+(f) a liquidation and dissolution of a co-operative; or
+(g) any combination of the matters described in clauses (a) to (f).
+(2) Where it is not practicable for a co-operative that is not insolvent to effect
+a fundamental change in the nature of an arrangement pursuant to any other
+provision of this Act, the co-operative may apply to the court for an order approving
+an arrangement proposed by the co-operative.
+(3) Where the court receives an application pursuant to this section, the court may
+make any interim or final order it considers appropriate, including:
+(a) an order determining the notice to be given to any interested person or
+dispensing with notice to any person other than the registrar;
+(b) an order appointing counsel, at the expense of the co-operative, to represent
+the interests of the members;
+(c) an order requiring a co-operative to call, hold and conduct a meeting of
+holders of securities or options or rights to acquire securities in any manner
+that the court directs;
+(d) an order approving an arrangement as proposed by the co-operative or
+as amended in any manner that the court may direct.
+(4) An applicant pursuant to this section shall give the registrar notice of the
+application, and the registrar is entitled to appear and be heard in person or by
+counsel.
+(5) After an order mentioned in clause (3)(d) is made, the co-operative shall send
+the articles of arrangement in the prescribed form to the registrar.
+(6) Where the registrar receives articles of arrangement pursuant to
+subsection (5), the registrar shall issue a certificate of arrangement in accordance
+with section 271.
+(7) An arrangement becomes effective on the day shown in the certificate of
+arrangement.

@@ -1,0 +1,15 @@
+# C-11.1 Reg 1 body:14
+
+14 The following classes of property are established for the purposes of tax phase-in
+pursuant to subsection 260(4) of the Act, minimum tax pursuant to subsection 258(6)
+of the Act, and base tax pursuant to subsection 259(7) of the Act:
+(a) Agricultural, which includes land, improvements or land and
+improvements classified as Non-arable (Range) Land and Improvements and
+Other Agricultural Land and Improvements pursuant to section 12;
+(b) Residential, which includes land, improvements or land and improvements
+classified as Residential, Multi-unit Residential and Seasonal Residential
+pursuant to section 12;
+(c) Commercial and Industrial, which includes land, improvements or land
+and improvements classified as Commercial and Industrial, Elevators, and
+Railway Rights of Way and Pipeline pursuant to section 12.
+12/2013 s2.

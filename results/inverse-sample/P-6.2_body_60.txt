@@ -1,0 +1,37 @@
+# P-6.2 body:60
+
+60(1)     In this section, “secured party” includes a receiver.
+(2) Where a security agreement secures an indebtedness and the secured party has
+dealt with the collateral pursuant to section 57 or has disposed of it in accordance
+with section 59 or otherwise, any surplus shall, unless otherwise provided by law
+or by the agreement of all interested parties, be accounted for and paid in the
+following order to:
+(a) a person who has a subordinate security interest in the collateral and:
+(i) who, before the distribution of the surplus, registers a financing
+statement using the name of the debtor or according to the serial number
+of the collateral if the goods are of a kind that is prescribed as serial
+numbered goods; or
+(ii) whose interest was perfected by possession at the time when the
+collateral was seized;
+(b) any other person with an interest in the surplus, if that person has given a
+written notice of the interest to the secured party prior to the distribution; and
+(c) the debtor or any other person who is known by the secured party to be
+an owner of the collateral;
+but the priority of the claim of any person mentioned in clauses (a), (b) or (c) is not
+prejudiced by payment to anyone pursuant to this section.
+(3)   The secured party shall give a written accounting of:
+(a) the amount received from the disposition of collateral or the amount
+collected pursuant to section 57;
+(b)   the manner in which the collateral was disposed of;
+(c)   the amount applied to expenses as provided in sections 17, 57 and 59;
+(d) the distribution of the amount received from the disposition or
+collection; and
+(e) the amount of any surplus;
+to a person mentioned in subsection (2) within 30 days after receipt of a written
+request for an accounting.
+(4) Where there is a question as to who is entitled to receive payment pursuant to
+subsection (2), the secured party may pay the surplus into court, and the surplus
+shall not be paid out except on an application pursuant to section 66 by a person
+claiming an entitlement to it.
+(5) Except as otherwise agreed or as otherwise provided in this Act or any other
+Act, the debtor is liable to pay the amount of the deficiency to the secured party.

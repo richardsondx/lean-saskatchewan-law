@@ -1,0 +1,8 @@
+# S-15.1 Reg 10 body:28-19
+
+28-19    An employer or contractor shall ensure that:
+(a) the saw blades of a bandsaw are enclosed or guarded between the top
+guideroll and the table, except on the working side of the blade;
+(b) bandsaw wheels are fully enclosed; and
+(c) bandsaw machines are provided with an effective automatic tension
+control device.

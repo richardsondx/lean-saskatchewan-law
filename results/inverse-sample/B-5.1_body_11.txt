@@ -1,0 +1,17 @@
+# B-5.1 body:11
+
+11(1) Unless otherwise provided in the regulations, no person shall construct
+or install a boiler, pressure vessel, plant, pressure piping system or fitting unless
+the design of the boiler, pressure vessel, plant, pressure piping system or fitting is
+registered pursuant to this Part and the construction or installation is carried out
+in accordance with the registered design.
+(2) Unless otherwise provided in the regulations, no person shall alter or repair a
+boiler, pressure vessel, plant, pressure piping system or fitting unless:
+(a)   the alteration or repair is consistent with the registered design; or
+(b) the design of the alteration or repair is registered pursuant to this Part and
+the alteration or repair is carried out in accordance with the registered design.
+(3) Subject to this Part, no person shall sell or offer for sale a boiler, pressure vessel,
+plant, pressure piping system or fitting unless the design of the boiler, pressure
+vessel, plant, pressure piping system or fitting has been registered and the boiler,
+pressure vessel, plant, pressure piping system or fitting has been constructed in
+accordance with the registered design.

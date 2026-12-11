@@ -1,0 +1,22 @@
+# S-46.002 body:23
+
+23(1)     In this section:
+(a) “government institution” means a government institution as defined
+in The Freedom of Information and Protection of Privacy Act;
+(b) “local authority” means a local authority as defined in The Local
+Authority Freedom of Information and Protection of Privacy Act.
+(2) The director is authorized to collect information, including personal information,
+from a government institution, local authority or other source for the following
+purposes:
+(a) to determine whether proceedings should be commenced pursuant to
+this Act;
+(b) to conduct proceedings pursuant to this Act;
+(c) to enforce or comply with an order made pursuant to this Act.
+(3) A government institution, local authority or other source:
+(a) is authorized to disclose information, including personal information, to
+the director for a purpose set out in subsection (2); and
+(b) must provide the director with information requested by the director for
+a purpose set out in subsection (2).
+(4) Notwithstanding subsection (3), a government institution, local authority or
+other source is not required to disclose to the director information that is subject to
+solicitor-client privilege or any other privilege.

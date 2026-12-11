@@ -1,0 +1,48 @@
+# E-10.2 Reg 3 body:10
+
+10(1)     No person shall:
+(a) construct, install, alter or expand; or
+(b) cause the construction, installation, alteration or expansion of;
+a storage facility for the storage of hazardous substances or waste dangerous goods
+without the prior approval of the minister under this section to do so.
+(2) The owner or operator of a proposed facility for the storage of hazardous
+substances or waste dangerous goods shall submit an application to the minister
+and provide as part of the application:
+(a) a general description of the proposed storage facility for each hazardous
+substance or waste dangerous good to be stored at the storage facility, including
+its location, site plan, storage system design and operation and maintenance
+procedures;
+(b) a list of each substance and waste dangerous good, and the estimated
+quantity of each, to be stored at the storage facility;
+(c)   a description of:
+(i) the release detection system; and
+(ii) the containment system; and
+(iii) where applicable, the regular inspection and maintenance
+procedures for those systems;
+(d) a copy of the preliminary facility emergency response contingency plan;
+(e) in the case of a storage tank and the associated piping and equipment for
+the storage of petroleum products, the name of the qualified person performing
+the construction, installation, alteration or expansion of the storage tank
+system; and
+(f) any other information that the minister may require.
+(3) No person shall construct, install, alter or expand, or cause the construction,
+installation, alteration or expansion of, an above-ground storage tank for the storage
+of petroleum products, other than by means of the services of a qualified person or
+under the supervision of a person designated by the minister unless:
+(a) each tank is filled by a direct top-fill using a functional automatic shut-
+off nozzle; and
+(b) petroleum products are delivered from each tank by means of a gravity
+flow hose.
+(4) No person shall construct, install, alter or expand, or cause the construction,
+installation, alteration or expansion of, an above-ground storage tank for the storage
+of waste dangerous goods other than under the supervision of a person designated
+by the minister.
+(5) No person shall construct, install, alter or expand, or cause the construction,
+installation, alteration or expansion of, an underground storage tank for the storage
+of petroleum products other than by means of the services of a qualified person or
+under the supervision of a person designated by the minister.
+(6) No person shall construct, install, alter or expand, or cause the construction,
+installation, alteration or expansion of, an underground storage tank for the storage
+of waste dangerous goods other than under the supervision of a person designated
+by the minister.
+1 May 92 SR 25/92 s11; 27 Jan 95 SR 3/95 s9.

@@ -1,0 +1,16 @@
+{
+ "seed": 20270362,
+ "pool": 329,
+ "sample": 200,
+ "genuine": 12,
+ "misread": 139,
+ "missed": 37,
+ "unclear": 12,
+ "shares": {
+  "genuine": 0.06,
+  "misread": 0.695,
+  "missed": 0.185,
+  "unclear": 0.06
+ },
+ "notes": "Misread rows are dominated by citations to the enabling Act, a named code, standard, or national instrument, recorded against the citing regulation's own numbering, and by amendment-instruction text. Missed rows are dominated by part-context pairs whose target exists in the same part (M-15 Reg 1, D-2.1 Reg 1, S-46.002) and by section starts the parser merged into the previous section (E-6.01 s.72.1 and similar). Genuine rows are citations to sections repealed out of old Acts (H-0.01, C-45.1) whose citing text was never cleaned up."
+}

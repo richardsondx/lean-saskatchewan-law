@@ -1,0 +1,10 @@
+# S-52.1 body:35
+
+35 In hearing an appeal pursuant to section 34, the judge shall:
+(a) dismiss the appeal;
+(b) quash the finding of guilty;
+(c) direct a new hearing or further inquiries by the discipline committee;
+(d) vary the order of the discipline committee; or
+(e) substitute his or her own decision for the decision of the discipline
+committee;
+and may make any order as to costs that the judge considers appropriate.

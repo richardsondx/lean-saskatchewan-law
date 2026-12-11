@@ -1,0 +1,52 @@
+# M-17.1 Reg 6 body:26
+
+26(1) If a producer, as transferor, sells, lets, assigns, transfers or otherwise disposes
+of an interest or a beneficial interest in a mine to another person who, as recipient
+of that interest, is or becomes a producer:
+(a) subject to subsections (2) to (5), the opening net mine capital and the
+opening accelerated capital of the recipient of that interest or beneficial interest
+are the net mine capital and accelerated capital of the transferor with respect
+to that interest or beneficial interest on the day immediately preceding the
+day of disposition;
+(b) amounts that may be carried forward pursuant to clause 7(2)(q) and
+subsections 20(1) and (2) are transferred from the transferor to the recipient
+of that interest or beneficial interest; and
+(c) subject to subsection (6), the base tonnes that the minister determines to
+be associated with that interest or beneficial interest are transferred from the
+transferor to the recipient of that interest or beneficial interest.
+(2) If, with respect to a transferor or a recipient of that interest or beneficial
+interest, a year is less than 365 days, mine capital for that year must be reduced to
+an amount A calculated in accordance with the following formula:
+Y
+A = MC x
+365
+where:
+MC is the net mine capital or accelerated capital transferred from the transferor
+to the recipient of that interest or beneficial interest; and
+Y is the number of days in the transferor’s or recipient’s year.
+(3) If a producer, as transferor, sells or otherwise disposes of part of an interest or
+beneficial interest in a mine, the net mine capital and the accelerated capital of the
+transferor with respect to the part of the interest or beneficial interest that has been
+disposed of is the amount A calculated in accordance with the following formula:
+A = MC x VIS
+VBS
+where:
+MC is the transferor’s net mine capital or accelerated capital with respect to
+that interest or beneficial interest immediately before the disposition;
+VIS is the transferor’s percentage interest in production in the mine that
+corresponds to the interest or beneficial interest that has been disposed of;
+VBS is the transferor’s percentage interest in production in the mine that
+corresponds to the interest or beneficial interest immediately before the
+disposition.
+(4) For the purposes of this section, a producer with beneficial interests in more
+than one mine shall keep a separate account of net mine capital and accelerated
+capital for each beneficial interest.
+(5) On the disposition of an interest or a beneficial interest in a mine, the
+transferor’s net mine capital and accelerated capital are to be reduced by the amounts
+calculated pursuant to subsections (2) and (3).
+(6) The minister may determine:
+(a) for the purposes of this section, when a producer, as transferor, has sold,
+let, assigned, transferred or otherwise disposed of an interest or a beneficial
+interest in a mine to another person; and
+(b) for the purposes of clause (1)(c), the number of base tonnes associated
+with the interest or beneficial interest to be transferred.

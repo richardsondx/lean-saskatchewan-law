@@ -1,0 +1,4 @@
+# T-18.1 Reg 2 sch4:60
+
+60   Passing at an intersection (same direction)
+when it is unsafe                                      217(3)       1

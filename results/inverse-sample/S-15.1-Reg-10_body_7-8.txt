@@ -1,0 +1,15 @@
+# S-15.1 Reg 10 body:7-8
+
+7-8(1) If there is a risk of irritation or injury to the face or eyes of a worker from
+flying objects or particles, splashing liquids, molten metal or ultraviolet, visible or
+infrared radiation, an employer or contractor shall provide industrial eye or face
+protectors and require the worker to use them.
+(2) If an industrial eye or face protector is required by these regulations to be
+provided or used, the industrial eye or face protector must be approved.
+(3) An employer or contractor shall take all reasonable steps to ensure that a
+worker does not perform electric arc welding if another worker may be exposed to
+radiation from the arc, unless the other worker is using a suitable industrial eye
+protector or is protected from the radiation by a suitable screen.
+(4) A worker shall not perform electric arc welding if another worker may be
+exposed to radiation from the arc, unless the other worker is using a suitable
+industrial eye protector or is protected from the radiation by a suitable screen.

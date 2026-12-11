@@ -1,0 +1,5 @@
+# T-13.1 body:3
+
+3   This Act, or any prescribed provision of this Act, does not apply:
+(a) to any prescribed person or any prescribed class of persons; or
+(b) in any prescribed circumstance.

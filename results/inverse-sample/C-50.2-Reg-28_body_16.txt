@@ -1,0 +1,20 @@
+# C-50.2 Reg 28 body:16
+
+16 If the minister has received the well completion information or written notice
+from an operator, in either case indicating that oil:
+(a) has first been produced or is expected to be first produced through a
+wellbore that was licensed with oil as the well objective and was never utilized
+for any other purpose, and has been or is expected to be first produced from a
+zone other than that noted as the expected producing zone or formation on the
+well licence application, the resulting oil well must be evaluated to determine
+if it qualifies as a deep development vertical oil well or an exploratory vertical
+oil well as if the zone from which the well is producing or is expected to produce
+had been noted on the well licence application as the expected producing zone; or
+(b) has first been produced or is expected to be first produced through a
+wellbore that was licensed with a well objective other than oil and was never
+utilized for any other purpose, the resulting oil well must be evaluated to
+determine if it qualifies as a deep development vertical oil well or an exploratory
+vertical oil well as if the well had been licensed at the time the minister received
+the well completion information or the written notice, and the evaluation must
+be based on the revised information with respect to both the expected producing
+zone and the well objective.

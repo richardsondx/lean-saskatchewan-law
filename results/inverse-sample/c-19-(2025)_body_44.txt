@@ -1,0 +1,26 @@
+# c 19 (2025) body:44
+
+44(1)     Every person is guilty of an offence who:
+(a) makes or assists in making a statement in any document required by or
+for the purposes of this Act or the regulations that:
+(i) at the time and in the light of the circumstances pursuant to which
+the statement was made, is false or misleading with respect to a material
+fact; or
+(ii) omits to state any material fact, the omission of which makes the
+statement false or misleading;
+(b) is required to keep records pursuant to this Act and fails or refuses to:
+(i) keep those records; or
+(ii) forward those records or extracts from those records to the minister
+when required by the minister to do so;
+(c) resists, obstructs, hinders or interferes with inspectors who are acting in
+the course of their duties; or
+(d) contravenes any provision of this Act or the regulations.
+(2) Every person who is guilty of an offence is liable on summary conviction to:
+(a) in the case of an individual, a fine not exceeding $10,000 and, in default
+of payment, to imprisonment for a term not exceeding 90 days; and
+(b) in the case of a corporation, a fine not exceeding $100,000.
+(3) If a corporation commits an offence pursuant to this Act, any officer or director
+of the corporation who directed, authorized, assented to, acquiesced in or participated
+in the commission of the offence is guilty of the offence and liable on summary
+conviction to the penalties mentioned in this section whether or not the corporation
+has been prosecuted or convicted.

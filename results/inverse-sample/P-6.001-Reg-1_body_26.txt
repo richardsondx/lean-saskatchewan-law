@@ -1,0 +1,38 @@
+# P-6.001 Reg 1 body:26
+
+26(1) A plan must provide that where a former member of the plan who is in
+receipt of a pension from the plan recommences work or service in an employment
+covered by the plan:
+(a) payment of the pension is to continue and the former member is not
+eligible to become a member; or
+(b) payment of the pension is to be suspended and the former member is
+to become a member with effect from the date of the commencement of the
+subsequent employment;
+but the plan may make the provisions referred to in clauses (a) and (b) applicable
+under differing circumstances.
+(2) Where a plan provides for the suspension of payment of the pension as provided
+in clause (1)(b), the amount of the pension payable at the subsequent commencement
+of the pension of the former member must be at least equal to the sum of:
+(a) the amount of the pension that is provided for the former member’s
+employment from the date the former member commenced the subsequent
+employment to the date of the subsequent commencement of the pension of the
+former member pursuant to the terms of the plan at the date the subsequent
+pension commences; and
+(b) if the initial commencement of pension occurred before the date on
+which a pension may commence without reduction pursuant to the plan, the
+amount of the pension that would have been payable had the initial pension
+commencement occurred at that date reduced in accordance with the terms of
+the plan as they were at the initial pension commencement; or
+(c) if the initial commencement of pension occurred at or after the date on
+which a pension may commence without reduction pursuant to the plan, the
+amount of pension payable at the initial commencement of pension.
+(3) The calculation of a reduction pursuant to clause (2)(b) must be based on the
+assumption of the former member’s having attained an age that is equal to the former
+member’s age, in years and any portion of a year, at the subsequent commencement
+of pension less the number of years and any portion of a year between the initial
+commencement of pension and the effective date of the suspension.
+(4) Notwithstanding subsections (2) and (3), a plan may provide that the amount
+of pension that was payable at the initial pension commencement and that becomes
+payable at the subsequent pension commencement be increased in an alternative
+manner that the superintendent considers reasonable and appropriate.
+2 Jly 93 cP-6.001 Reg 1 s26.

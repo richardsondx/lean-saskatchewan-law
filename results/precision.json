@@ -1,0 +1,27 @@
+{
+ "seed": 20270361,
+ "pool": 31758,
+ "sample": 200,
+ "right": 197,
+ "precision": 0.985,
+ "wrongRows": [
+  {
+   "instrument": "S-65",
+   "site": "body:81",
+   "target": "90",
+   "class": "citation to a repealed predecessor Act's section (former section 90 of The Petroleum Products Act) recorded against the citing Act's own numbering"
+  },
+  {
+   "instrument": "I-2.01",
+   "site": "body:64.8",
+   "target": "the SCFI eligibility certificate in accordance with section 8 of that Act",
+   "class": "garbled external target: prose captured as a document name; the same citation is also recorded correctly to The Saskatchewan Chemical Fertilizer Incentive Act"
+  },
+  {
+   "instrument": "c 9 (2021)",
+   "site": "body:47",
+   "target": "7",
+   "class": "citation to a repealed predecessor (subsection 7(3) of the former Act) recorded against the citing Act's own numbering"
+  }
+ ]
+}

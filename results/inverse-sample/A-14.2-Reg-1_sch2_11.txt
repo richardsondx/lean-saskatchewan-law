@@ -1,0 +1,17 @@
+# A-14.2 Reg 1 sch2:11
+
+11 Failure to File Seeded Acreage Report If the farmer fails to file a seeded
+acreage report in respect of any acreage operated by the farmer, the corporation may
+in respect of such acreage:
+(a) determine the number of seeded acres on behalf of the farmer for the purpose
+of determining coverage under this contract in which case such determination shall
+be binding upon the farmer, and the farmer shall pay a premium based upon the
+number of seeded acres so determined by the corporation together with any penalty
+that the corporation may assess to the farmer; or
+(b) declare the number of seeded acres to be zero for the purpose of determining
+coverage under this contract in which case such determination shall be binding upon
+the farmer, and the corporation may assess a penalty to the farmer in an amount
+that it may in its discretion determine having regard for the premium that would
+have been payable by the farmer had a seeded acreage report been filed, and in
+such event the farmer shall pay the penalty in accordance with the terms specified
+by the corporation, inclusive of interest on any delinquent payments.

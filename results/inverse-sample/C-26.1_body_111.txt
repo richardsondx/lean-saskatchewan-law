@@ -1,0 +1,16 @@
+# C-26.1 body:111
+
+111(1) Every corporation that contravenes one or more of the following is guilty
+of an offence and is liable on summary conviction to a fine of not more than $2,000:
+(a) subsection 39(2), section 40, clause 61(2)(b) or subsection 87(1);
+(b) any duty to a local authority imposed on a corporation by this Act.
+(2) Every developer who contravenes section 12, subsection 26(1), 26(4) or
+section 28 is guilty of an offence and is liable on summary conviction to a fine of
+not more than $2,000.
+(3) Where a corporation has committed an offence against this Act, every officer
+or member of the board who directed, authorized, assented to, acquiesced in or
+participated in the commission of the offence is a party to the offence and is liable
+on summary conviction to a fine of not more than $500.
+(4) Subject to subsections (1) and (2), every person who fails to comply with any
+duty imposed by any provision of this Act is guilty of an offence and is liable on
+summary conviction to a fine of not more than $500.

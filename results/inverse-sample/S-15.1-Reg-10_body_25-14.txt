@@ -1,0 +1,16 @@
+# S-15.1 Reg 10 body:25-14
+
+25-14(1) An employer or contractor shall ensure that no oil, grease or other
+contaminant contacts a cylinder, valve, regulator or any other fitting of an
+oxygen-using apparatus or an oxygen distribution or generating system.
+(2) An employer or contractor shall ensure that oxygen is not used as a substitute
+for compressed air:
+(a) in pneumatic tools;
+(b) to create pressure;
+(c) for ventilating purposes; or
+(d) to blow out a pipeline.
+(3) A worker shall not use oxygen as a substitute for compressed air:
+(a) in pneumatic tools;
+(b) to create pressure;
+(c) for ventilating purposes; or
+(d) to blow out a pipeline.

@@ -1,0 +1,7 @@
+# P-37.1 Reg 14 body:9
+
+9 A permit is valid only for the volume of sewage anticipated at the time of
+installation of the private sewage works, and if the volume increases due to a change
+in the purpose for the building or additions to it, the owner of the private sewage
+works shall increase the capacity of or modify the works as may be required by the
+local authority.

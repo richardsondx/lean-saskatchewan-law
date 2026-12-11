@@ -1,0 +1,30 @@
+# M-20.01 body:12
+
+12(1) A property guardian shall apply to the Registrar of Titles, in the prescribed
+form, to discharge a notice registered pursuant to subsection 11(1) or to register an
+amended notice containing the alterations and corrections to the notice registered
+pursuant to subsection 11(1) if:
+(a) the appointment for which the notice was registered pursuant to
+subsection 11(1) has been varied;
+(b) the missing person with respect to whom the notice was registered
+pursuant to subsection 11(1) does not have an interest in the title or interest,
+or in any specified part of the title or interest, described in the notice; or
+(c) an error was made in the notice registered pursuant to subsection 11(1).
+(2) The public guardian and trustee shall apply to the Registrar of Titles, in the
+prescribed form, to discharge a notice registered pursuant to subsection 11(2) or to
+register an amended notice containing the alterations and corrections to the notice
+registered pursuant to subsection 11(2) if:
+(a) the person with respect to whom the notice was registered pursuant to
+subsection 11(2) does not have an interest in the title or interest, or in any
+specified part of the title or interest, described in the notice; or
+(b) an error was made in the notice registered pursuant to subsection 11(2).
+(3) If there is a transfer of title or an assignment of an interest that is the subject
+of a notice mentioned in subsection 11(1) and the transfer or assignment is in
+accordance with the order mentioned in clause 11(1)(b), registration of the transfer
+or assignment in the Land Titles Registry is deemed to be a discharge of that notice
+respecting the title transferred or interest assigned.
+(4) If there is a transfer of title or an assignment of an interest that is the subject
+of a notice mentioned in subsection 11(2) and the transfer or assignment is in
+accordance with the notice mentioned in clause 11(2)(b), registration of the transfer
+or assignment in the Land Titles Registry is deemed to be a discharge of that notice
+respecting the title transferred or interest assigned.

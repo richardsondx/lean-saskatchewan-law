@@ -1,0 +1,13 @@
+# S-15.1 Reg 10 body:30-18
+
+30-18(1) If an electrical worker may come in contact with an exposed energized
+electrical conductor and that contact may affect the health or safety of the worker,
+an employer or contractor shall develop and implement an emergency program that
+sets out the procedures to be followed in the event of that contact.
+(2) An emergency program developed pursuant to subsection (1) must include
+procedures:
+(a) to rescue a worker who has come into contact with a live conductor;
+(b) to administer first aid to a worker who has sustained an electric shock; and
+(c) to obtain medical assistance.
+(3) An employer or contractor shall ensure that the workers are adequately trained
+to implement the emergency program.

@@ -1,0 +1,18 @@
+# S-34 body:21
+
+21(1) When the corporation desires to acquire land by purchase for the purposes
+of telecommunication lines, the corporation may acquire the same by transfer from
+the registered owner pursuant to The Land Titles Act, 2000, or may acquire the
+same by proceedings under this Part.
+(2) When the corporation desires to acquire an easement on or in respect to land
+for the purposes of telecommunication lines, it may acquire the same in accordance
+with The Public Utilities Easements Act, or may acquire the same by proceedings
+under this Part.
+(3) An easement acquired by proceedings under this Part means an easement for a
+right of way over land consisting of the right to the corporation to use the land for the
+purpose of constructing or placing thereon or thereunder telecommunication lines,
+with such apparatus and equipment as the corporation considers necessary, and
+the right to entry on the land by the employees or agents of the corporation for the
+purposes of constructing or placing thereon or thereunder such telecommunication
+lines with such apparatus and equipment as the corporation considers necessary,
+and of inspecting, repairing, replacing, maintaining and removing the same.

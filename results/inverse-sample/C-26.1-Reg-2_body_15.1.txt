@@ -1,0 +1,16 @@
+# C-26.1 Reg 2 body:15.1
+
+15.1 In addition to the requirements set out in The Land Titles Act, 2000, an
+application to transfer title to a parking unit that has been designated for a unit
+pursuant to clause 11(1)(b) of the Act must be made in the manner required by the
+Registrar of Titles and:
+(a) set out the unit number of the parking unit to be transferred;
+(b) if the parking unit to be transferred will be designated to another unit:
+(i) set out the unit number of the new unit; and
+(ii) include a statement that the parking unit mentioned in clause (a)
+is being designated for the new unit;
+(c)   be accompanied by:
+(i) an application to transfer title to another parking unit in accordance
+with clause 11(2.1)(b) of the Act; and
+(ii) a statement that the parking unit mentioned in subclause (i) is being
+designated for the unit mentioned in clause (a).

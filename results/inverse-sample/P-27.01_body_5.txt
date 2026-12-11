@@ -1,0 +1,51 @@
+# P-27.01 body:5
+
+5(1) Subject to this Act, the Crown is subject to all those liabilities in tort to which,
+if it were a person of full age and capacity, it would be subject:
+(a) with respect to a tort committed by any of its officers or agents;
+(b) with respect to any breach of those duties that a person owes to that
+person’s servants or agents by reason of being their employer;
+(c) with respect to any breach of the duties attaching to the ownership,
+occupation, possession or control of property; and
+(d) pursuant to any Act, or pursuant to any regulation or bylaw made or
+passed pursuant to the authority of any Act.
+(2) No proceedings lie against the Crown pursuant to clause (1)(a) with respect to
+any act or omission of an officer or agent of the Crown unless the act or omission
+would, apart from this Act, have given rise to a cause of action in tort against that
+officer or agent or that officer’s or agent’s personal representative.
+(3) If a function is conferred or imposed on an officer of the Crown, either by a
+rule of the common law or by statute, and that officer commits a tort in the course
+of performing or purporting to perform that function, the liability of the Crown
+with respect to the tort is the same as it would have been if that function had been
+conferred or imposed solely by virtue of instructions lawfully given by the Crown.
+(4) An enactment that negatives or limits the amount of the liability of an officer of
+the Crown with respect to a tort committed by that officer, in the case of proceedings
+against the Crown pursuant to this section with respect to a tort committed by that
+officer, applies in relation to the Crown as it would have applied in relation to that
+officer if the proceedings against the Crown had been proceedings against that officer.
+(5) If property vests in the Crown by virtue of a rule of law that operates
+independently of the acts or the intentions of the Crown, the Crown is not, by virtue
+of this Act, subject to liability in tort by reason only of the property being so vested.
+(6) Subsection (5) is without prejudice to the liability of the Crown pursuant to this
+Act with respect to any period after the Crown, or a person acting for the Crown,
+has in fact taken possession or control of the property or entered into occupation
+of the property.
+(7) No proceedings lie against the Crown pursuant to this section with respect to
+anything done or omitted to be done by a person while discharging or purporting
+to discharge:
+(a) responsibilities of a judicial nature vested in that person; or
+(b) responsibilities that the person has in connection with the execution of
+judicial process.
+(8) No action lies against the Crown pursuant to this Act with respect to anything
+done or omitted to be done pursuant to a power or authority supposedly granted
+by an Act or statutory provision by reason of the Act or statutory provision being
+beyond the jurisdiction of the Legislature.
+(9) No action lies against a person for anything done or omitted to be done pursuant
+to the supposed authority of any Act or statutory provision beyond the jurisdiction
+of the Legislature, or pursuant to any regulation, proclamation, or order in council
+beyond the jurisdiction of the Lieutenant Governor in Council, if an action would
+not lie against that person if the Act, statutory provision, regulation, proclamation,
+or order in council had been within the jurisdiction of the enacting body.
+(10) Nothing in subsection (8) or (9) prevents an action for the recovery of money
+paid pursuant to an Act or statutory provision that is beyond the jurisdiction of the
+Legislature.

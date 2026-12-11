@@ -1,0 +1,10 @@
+# S-15.1 Reg 10 body:26-5
+
+26-5(1) An employer or contractor shall ensure that all explosives are stored or
+transported:
+(a) in suitable sealed containers that are conspicuously marked “Danger -
+Explosives”; and
+(b) in a manner that prevents the explosives from coming into contact with any
+flammable substance or other agent that may cause the explosives to detonate.
+(2) An employer or contractor shall ensure that all explosives are kept in a secure
+location that is accessible only to authorized workers.

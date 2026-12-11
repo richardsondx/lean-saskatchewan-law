@@ -1,0 +1,12 @@
+# A-5.2 body:41
+
+41(1) Any person may request that a decision be reviewed by the minister, if that
+person is aggrieved by that decision made by:
+(a) the director pursuant to this Act or the regulations; or
+(b) any person acting on behalf of the minister or the director pursuant to
+this Act or the regulations.
+(2) A request for review pursuant to subsection (1) does not stay or otherwise affect
+the validity of the decision with respect to which the review is requested.
+(3) Repealed. 2016, c 9, s 21.
+(4) On completing a review pursuant to subsection (1), the minister may confirm,
+reverse or vary the decision with respect to which the review was requested.

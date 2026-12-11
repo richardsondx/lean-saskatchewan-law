@@ -1,0 +1,19 @@
+# S-15.1 Reg 14 body:27
+
+27 An owner of a class 3 or class 4 laser or laser device shall ensure that no part
+of the body of any person is deliberately exposed to the direct beam of the laser
+except under the direction of:
+(a) a duly qualified medical practitioner;
+(b) a dentist who is licensed pursuant to The Dental Disciplines Act;
+(c) a chiropractor who is registered pursuant to The Chiropractic Act, 1994;
+(d) a physical therapist who is registered pursuant to The Physical Therapists
+Act, 1998;
+(e) a certified athletic therapist who is registered with the Saskatchewan
+Athletic Therapists Association;
+(f) an occupational therapist who is registered pursuant to The Occupational
+Therapists Act, 1997; or
+(g) in the case of a non-medical laser procedure, a person who:
+(i) has been formally trained to carry out the procedure for which the
+laser or laser device is to be used; and
+(ii) has knowledge of the equipment, the biological effects associated
+with its use and the necessary safety procedures.

@@ -1,0 +1,19 @@
+# S-24.2 body:47
+
+47(1) If a person has been convicted of an offence under this Act or any other Act
+administered by the commission, the commission may apply, by notice of application,
+to a judge of the court for an order enjoining that person from continuing or repeating
+the offence, and the judge may make any order that the judge considers fit.
+(2) An order made pursuant to subsection (1) may be enforced in the same
+manner as any other order or judgment of the court.
+(3) The commission or any person may, by statement of claim, commence an
+action in the court against any person for an injunction to restrain the person:
+(a) from depriving, abridging or otherwise restricting or attempting to deprive,
+abridge or restrict a person or a class of persons in the enjoyment of a right
+pursuant to this Act or any other Act administered by the commission; or
+(b) from contravening or attempting to contravene this Act or any other Act
+administered by the commission.
+(4) In an action pursuant to subsection (3), the judge may make any order that
+the judge considers fit.
+(5) An appeal lies to the Court of Appeal from the order or decision of a judge made
+pursuant to subsection (4).

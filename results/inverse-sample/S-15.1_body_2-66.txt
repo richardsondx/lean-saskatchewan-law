@@ -1,0 +1,32 @@
+# S-15.1 body:2-66
+
+2-66(1) Wages due or accruing due to an employee are deemed to be secured by a
+security interest on the property and assets of the employee’s employer, whether or
+not that property or those assets are subject to other security interests.
+(2) Subject to subsection (6), the security interest for wages mentioned in
+subsection (1) is payable in priority to any other claim or right in the property or
+assets, including any claim or right of the Crown, without registration or other
+perfection of the deemed security interest for wages.
+(3) Without limiting the generality of subsection (2), the priority mentioned in that
+subsection extends over every security interest, lien, charge, enforcement charge,
+judgment, encumbrance, mortgage, assignment, including an assignment of book
+debts, debenture or other security, whether perfected within the meaning of The
+Personal Property Security Act, 1993 or not, made or given, accepted or issued before
+or after the wages accrued due.
+(4) Notwithstanding subsection (2), the charge mentioned in that subsection does
+not take priority over the following:
+(a) a purchase-money security interest that is:
+(i) taken before the wages’ accruing due; and
+(ii) registered in accordance with the requirements of The Personal
+Property Security Act, 1993;
+(b) a mortgage of real property granted by an employer before the wages’
+accruing due;
+(c) the interest of a seller pursuant to an agreement for sale of real property
+or pursuant to a mortgage back arrangement or the interest of a person who
+gives value for the purpose of enabling an employer to acquire rights in real
+property, to the extent that the value is applied to acquire those rights.
+(5) Without limiting the application of subsections (1) to (3), a security interest
+for wages may be registered in the Personal Property Registry continued pursuant
+to The Personal Property Security Act, 1993.
+(6) The payment priority set out in subsection (2) is subject to section 15.1 of The
+Enforcement of Maintenance Orders Act, 1997.

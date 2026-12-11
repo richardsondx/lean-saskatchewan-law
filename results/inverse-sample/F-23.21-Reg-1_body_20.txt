@@ -1,0 +1,18 @@
+# F-23.21 Reg 1 body:20
+
+20 For the purposes of marking diesel fuel, every licensed marker shall:
+(a) use a dye that has been approved by the minister;
+(b) use a metered mechanical injector system approved by the minister to
+apply the dye;
+(c) apply the dye so that the resulting proportion of dye to diesel fuel is 14
+parts per million, plus or minus one part per million;
+(d) maintain the mechanical injector system in good working condition to
+ensure the accurate injection of the dye;
+(e) maintain the mechanical injector system in a secure fashion and use seals
+authorized by the minister to ensure that only authorized persons have access
+to any controls that could be used to alter the dyeing process;
+(f) maintain records that can be used to account for all fuel dyed, dye used
+and all marked diesel sold or dispensed; and
+(g) apply to the minister, in a form acceptable to the minister, for a rebate
+of the tax that was paid on the fuel before it was marked in accordance with
+clauses (a), (b) and (c) if a report was filed pursuant to subsection 21(3).

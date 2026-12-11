@@ -211,3 +211,135 @@ independent verifier and a judge in fresh context:
   duplicate (context, label) pairs; 21 shards. The shard
   build runs next; measurements (precision, fault
   composition, inverse) and the model audit follow.
+- Dec 10, 2026: the independent model audit reported; every
+  blocking finding was fixed in the parser and spot-verified
+  (bogus Form schedule contexts, old-style Acts segmented as
+  sections, Part-restart numbering collapsed, wrapped
+  schedule headings, comma-less definitions). Residual items
+  are named in the README limits. Regeneration after the
+  audit and two precision fix rounds: 47,199 sections,
+  26,172 internal references, faults 463 internal.
+- Dec 10, 2026: precision round on that data (seed
+  20270301): 186 of 200 right. The wrong rows fell in named
+  classes (federal and Charter attribution, list lead-ins,
+  amendment instructions, source lines); fixes landed and a
+  further round (seeds 20270331 to 20270333) measured 196 of
+  200 right.
+- Dec 11, 2026: precision round 3 on the next generation
+  (seed 20270341): 197 of 200 right. The three wrong rows:
+  two from one class, a list under a "The following
+  provisions of the Act" lead-in in a regulation recorded
+  as the regulation's own sections (T-18.1 Reg 10 s.3.1,
+  P-6.2 Reg 1 s.34), and one amendment insertion anchor
+  ("adding the following section after section 10")
+  recorded as a reference (S-35.2 s.14). A third fix in the
+  same round lets a list's trailing bare subdivisions
+  carry the list's attribution ("Subsections 50(1), (5) to
+  (7) and (10) and clauses 50(3)(a) and (4)(a) of the
+  Act"). MODEL.md A11, A13, A15 record the three rules.
+  Fixes spot-verified on all three instruments; golden
+  corpus still 5 of 5.
+- Dec 11, 2026: regeneration after the fix round: 1,125
+  instruments, 47,032 sections, 230,815 subdivisions,
+  25,758 internal references, 5,803 external references,
+  243 definition references, 38 table references; faults
+  361 internal, 1,085 external (112 designations not in the
+  index, 973 cited documents), 49 definition, 29 duplicate
+  pairs; 21 shards.
+- Dec 11, 2026: precision round 4 on that data (seed
+  20270351): 196 of 200 right. The four wrong rows, one
+  class each: "section 5.2 of that sponsorship agreement"
+  recorded internal (the document attribution read "the",
+  not "that"); a game preserve land description recorded
+  as section references ("sections 7, 18 and 29 to 33 in
+  projected Township 68" in W-13.1 Reg 45); "paragraph 2
+  of Article 68 of the convention" recorded as a reference
+  to section 2 (S-47.2); and a range over the enabling
+  Act's labels ("sections 27.1 to 27.9 of the Act" in
+  S-17.1 Reg 2, which has no such sections) expanded into
+  invented middle labels of the regulation. Fixes landed
+  for all four (document attribution reads the, that, or
+  this, canonicalized to one target; the land description
+  guard reads the whole clause for a Township mention; a
+  designator before "of Article N" is not recorded; range
+  generation runs only over the citing instrument's own
+  labels). MODEL.md A11, A13, A15 record the rules.
+  Spot-verified on all four instruments; golden corpus
+  still 5 of 5. A repeated range citation that drops its
+  "of the Act" keeps its two end labels as internal pairs:
+  that residue is a stated README limit, not fixed.
+  Regeneration and the final build follow; the closing
+  measurements use fresh seeds 20270361 to 20270363.
+- Dec 11, 2026: final regeneration (generate10): 1,125
+  instruments (481 Acts, 644 regulations), 47,032
+  sections, 230,815 subdivisions, 25,708 internal
+  references, 5,807 external references, 243 definition
+  references, 38 table references (30 internal, 8
+  external); faults 329 internal, 1,089 external (112
+  designations not in the index, 977 cited documents), 49
+  definition; 29 duplicate pairs; 21 shards.
+- Dec 11, 2026: precision round 5 on the final data
+  (seed 20270361): 197 of 200 right, 0.985. The three
+  wrong rows form two classes: citations to a repealed
+  predecessor Act's provisions recorded against the
+  citing instrument's own numbering when the label
+  coincides (S-65 "former section 90" of The Petroleum
+  Products Act; c 9 (2021) "subsection 7(3) of the former
+  Act"), and one garbled document name captured from
+  prose (I-2.01 s.64.8). Both classes are accepted as
+  known residuals, recorded in MODEL.md A13 and stated
+  in the README limits; no fix round was run on the
+  final data.
+- Dec 11, 2026: fault composition on the final data
+  (seed 20270362, 200 of 329 internal faults hand-read):
+  genuine 6.0 percent, misread 69.5 percent, missed 18.5
+  percent, unclear 6.0 percent. Genuine faults are about
+  20 of 329 corpus-wide, dominated by citations to
+  sections repealed out of old Acts. Misreads are
+  dominated by citations to the enabling Act or a named
+  code, standard, or national instrument recorded
+  against the citing regulation's own numbering, and by
+  amendment-instruction text. Missed rows are dominated
+  by part-context pairs whose target exists in the same
+  part and by merged section starts.
+- Dec 11, 2026: inverse measurement on the final data
+  (seed 20270363, the Ontario method, 200 sampled
+  sections hand-read from a fresh parse): 127 extracted
+  pairs in the sample; 79 sampled sections contain at
+  least one reference; 12 missed references, a floor of
+  0.152 missed references per reference-bearing sampled
+  section. Nine of the twelve are table references,
+  eight of them in the heading-less offence tables of
+  T-18.1 Reg 2 Schedules 4 and 5, the under-capture
+  class the model audit named. Counted classes alone:
+  3 missed, a floor of 0.038 (one Schedule 1.1
+  cross-mention in M-36.1 Reg 1; "sections 64 and 65"
+  in C-50.2 Reg 28 s.51, verified absent from the
+  generated data). Records: results/inverse.json and
+  results/inverse-manifest.json.
+- Dec 11, 2026: stale shard catch. The generator does not
+  clear the Gen/ directory, and two shards from the
+  previous generation (Gen/regs-10.lean and
+  Gen/regs-11.lean, December 10 timestamps) were still on
+  disk beside the final generation's 21 shards. They held
+  the previous generation's records for instruments the
+  final generation places in other shards, so the repo
+  would have carried two different records of the same
+  instruments. The coordinator deleted both files before
+  the final build; the final build runs over exactly the
+  21 shards of the final generation, 3,379 theorems. The
+  wart is recorded in VERIFICATION.md: the generator
+  should clear Gen/ at the start of a run, and a future
+  fix belongs in tools/generate.py with a golden
+  re-check.
+- Dec 11, 2026: final build complete: library PASS and
+  all 21 shards PASS, 0 FAIL (3,379 theorems). The run
+  completed in two passes after a service restart stopped
+  the first pass at acts-05; one earlier full run
+  recorded a load-related FAIL for Gen/acts-01.lean, and
+  that shard passed on its own re-check (exit 0) and in
+  the final record's first pass. The composite log with
+  its note is results/build-log.txt; the two-pass record
+  is stated in VERIFICATION.md. README.md, REPRODUCE.md,
+  and VERIFICATION.md (generator's record) are written;
+  the independent verifier and the judge follow.

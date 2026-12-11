@@ -1,0 +1,12 @@
+# A-20.2 Reg 9 body:11.1
+
+11.1 Every livestock dealer shall:
+(a) collect from a contributor any inspection fees owing by the contributor
+pursuant to The Livestock Inspection and Transportation Regulations, 1978,
+being Saskatchewan Regulations 242/78, with respect to the livestock being
+purchased or sold by the livestock dealer, by setting aside the appropriate
+amount from the moneys received by the livestock dealer on account of the
+sale of the contributor’s livestock; and
+(b) remit the inspection fees mentioned in clause (a), less any commission,
+to the minister within 30 days after receiving an invoice from the minister
+for those fees.

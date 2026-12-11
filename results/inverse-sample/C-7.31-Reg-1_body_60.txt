@@ -1,0 +1,13 @@
+# C-7.31 Reg 1 body:60
+
+60(1) In this section, “hour of care” means one hour of child care services provided
+to one child.
+(2) No licensee of a family child care home shall provide more than 100 hours of
+care in one 24-hour period.
+(3) No licensee of a group family child care home with up to 12 child care spaces
+shall provide more than 150 hours of care in one 24-hour period.
+(3.1) No licensee of a group family child care home with 13 to 16 child care spaces
+shall provide more than 200 hours of care in one 24-hour period.
+(4) Repealed. 1 Aug 2025 SR 60/2025 s21.
+(5) For the purposes of this section, a resident child is deemed to have been provided
+with 10 hours of care in one 24-hour period.

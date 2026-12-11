@@ -1,0 +1,45 @@
+# S-63.1 Reg 2 sch8:44
+
+44   Walking into the path of a
+vehicle when it is unsafe       223(3)    30
+45             Unlawfully walking on a
+highway                        223(5)      30
+46             Pedestrian entering an
+intersection against an
+amber light                    235(3)(b)   30
+47             Pedestrian entering an
+intersection against a red
+light                          235(5)(c)   30
+48             Pedestrian crossing against
+a “wait” or “don’t walk”
+signal                         237(3)(a)   30
+49             Holding on to a moving
+vehicle                        240(1)      100
+50             Riding on the exterior part
+of a motor vehicle             244(1)      100
+51             Occupying a trailer or
+semi-trailer while it is being
+pulled on a highway            244(2)      85
+52             Sitting on the wrong side of
+the driver                     245(1)      125
+53             Overcrowding the driving
+compartment                    245(4)      85
+54             Passenger failing to
+wear safety helmet on a
+motorcycle                     247(1)      60
+55             Passenger failing to wear
+prescribed eye protection
+on a motorcycle without a
+windshield                     247(2)      60
+56             Riding side saddle on a
+motorcycle                     247(3)      125
+57             Passenger riding in front of
+the driver on a motorcycle     247(4)(a)   125
+58             Passenger riding on a
+motorcycle that is not
+equipped in the required
+manner                         247(4)(b)   125
+59             Passenger failing to wear a
+seat-belt assembly             248(2)      125
+60             Passenger failing to wear a
+seat-belt assembly properly    248(2)      125

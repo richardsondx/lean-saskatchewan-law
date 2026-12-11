@@ -1,0 +1,15 @@
+# I-9.11 body:3-131
+
+3-131(1) Subject to subsections (2) and (4), no provincial company shall beneficially
+own more than a 10% interest in an unincorporated body.
+(2) Subsection (1) does not apply if the unincorporated body is carrying on a business
+that may be carried on by a body corporate mentioned in subsection 3-132(4) and is
+carrying on that business in the same way as if it were a body corporate.
+(3) For the purposes of subsection (1), an interest beneficially owned by a subsidiary
+of a provincial company is deemed to be beneficially owned by the company.
+(4) A provincial company may, through realization of a security interest held by
+the company or, subject to the approval of the Superintendent, by means of a loan
+workout procedure, beneficially own more than a 10% interest in an unincorporated
+body, but the company shall dispose of the excess interest within:
+(a) two years after acquiring the excess interest; or
+(b) any longer period the Superintendent allows.

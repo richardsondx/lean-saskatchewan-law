@@ -1,0 +1,5 @@
+# V-6.011 body:23
+
+23 If the board has made an order allowing a person to reapply to the board for
+compensation at the end of a period specified in the order, the person may apply to
+the minister for compensation pursuant to this Act.

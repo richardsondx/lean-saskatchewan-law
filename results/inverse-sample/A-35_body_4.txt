@@ -1,0 +1,26 @@
+# A-35 body:4
+
+4(1) Every person who submits an application under The Traffic Safety Act for any
+of the following shall comply with subsection (1.1):
+(a) a certificate of registration for a vehicle;
+(b) a registration permit;
+(c) a driver’s licence; or
+(d) a renewal of any certificate, permit or licence mentioned in clauses (a) to (c).
+(1.1) Every person mentioned in subsection (1) shall ensure that any application
+mentioned in subsection (1), when filed, is accompanied by:
+(a) an application to the insurer for a certificate of insurance in accordance
+with this Act;
+(b)   the:
+(i) basic premium; or
+(ii) first instalment of the basic premium and any fees and charges
+related to the payment of the basic premium in instalments as calculated
+and payable in accordance with the regulations; and
+(c) any additional premium that, having been assessed, is due and payable
+on the day on which the application mentioned in clause (a) is filed.
+(2) The insurer may approve the application for a certificate of insurance
+immediately or, if the insurer decides that the premium should be varied in
+accordance with section 8, it may withhold approval until such time as the premium
+has been varied and has been paid by the applicant.
+(3) The application for a certificate of insurance shall be in the form prescribed by
+the insurer and may be incorporated in the appropriate application form provided
+for use under The Traffic Safety Act.

@@ -1,0 +1,16 @@
+# L-4.1 Reg 1 sch1:130
+
+130(1) For the purposes of this Part, “certificate of title” as mentioned in
+subsection 89(2) of the Act includes any record of unpatented land.
+(2) For the purposes of this Part, where a certificate of title has been issued for
+a title containing a metes and bounds description, “certificate of title issued
+pursuant to The Land Titles Act” contained in subsection 89(2) of the Act includes:
+(a) any worksheet attached by the Registrar or other restatement of the
+description of the parcel by the Registrar on conversion; and
+(b) any description or notation added by the Registrar to the certificate of title.
+(3) For the purpose of subsection (2), a metes and bounds description includes:
+(a) “metes and bounds description” as defined in subclause 131(1)(a);
+(b) any metes and bounds description prescribed in subsection 131(4); and
+(c) any other approved land description on a certificate of title.
+(4) For the purposes of this Part, “parcel” as defined in clause 2(u) of the Act
+includes a land description on a certificate of title mentioned in clause 133(1)(c).

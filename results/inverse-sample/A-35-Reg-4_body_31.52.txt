@@ -1,0 +1,21 @@
+# A-35 Reg 4 body:31.52
+
+31.52(1) Notwithstanding sections 31.5 and 31.51, but subject to section 31.9, if
+a registrant has not registered a commercial vehicle in each calendar year for the
+past five years, the registrant’s discount or surcharge, as the case may be, is the
+amount R calculated in accordance with the following formula:
+R = DS × AY
+5
+where:
+DS is either, as the case may be:
+(a) the registrant’s discount amount calculated pursuant to section 31.5;
+or
+(b) the registrant’s surcharge amount calculated pursuant to
+section 31.51; and
+AY is the number of calendar years in the past five calendar years that the
+registrant has registered a commercial vehicle for 28 days or more.
+(2) If the amount “R” in subsection (1) for a registrant does not correspond with a
+discount or surcharge percentage set out in Table 4 of Appendix C, the insurer shall
+attribute to the registrant the nearest discount or surcharge percentage, calculated
+using standard rounding rules, for the purposes of calculating the amount of the
+registrant’s discount or surcharge, as the case may be.

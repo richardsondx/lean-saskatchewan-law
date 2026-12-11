@@ -1,0 +1,133 @@
+# L-10.2 body:2-29
+
+2-29    In an enactment:
+“Act” or “statute” means an Act of the Legislature and includes an Ordinance
+of the Northwest Territories in force in Saskatchewan; (« loi »)
+“adult” means a person 18 years of age or more; (« adulte »)
+“Assembly” or “Legislative Assembly” means the Legislative Assembly of
+Saskatchewan; (« Assemblée » ou « Assemblée législative »)
+“bank” means a bank to which the Bank Act (Canada) applies, and includes
+a branch, agency and office of a bank; (« banque »)
+“cattle” includes horse, mule, ass, swine, sheep, goat or any bovine animal;
+(« bétail »)
+“city” means a city within the meaning of The Cities Act; (« cité »)
+“commencement”, when used with reference to an enactment, means the
+time at which the enactment comes into force; (« entrée en vigueur »)
+“cooperative” means a cooperative that is incorporated, continued or
+registered pursuant to The Co-operatives Act, 1996 or The New Generation
+Co-operatives Act; (« coopérative »)
+“Court of Appeal” means the Court of Appeal for Saskatchewan; (« Cour
+d’appel »)
+“Court of King’s Bench” means His Majesty’s Court of King’s Bench for
+Saskatchewan; (« Cour du Banc du Roi »)
+“credit union” means a credit union that is incorporated, continued or
+registered pursuant to The Credit Union Act, 1998; (« caisse populaire »)
+“Criminal Code” means the Criminal Code (Canada); (« Code criminel »)
+“duly qualified medical practitioner” means a person registered pursuant
+to The Medical Profession Act, 1981, other than a person registered pursuant
+to Part IV.1 of that Act, whose registration is not under suspension; (« médecin
+qualifié »)
+“enactment” means an Act or a statutory instrument or a portion of an Act
+or a statutory instrument; (« texte »)
+“Executive Council” means the Executive Council appointed pursuant
+to The Executive Government Administration Act; (« conseil exécutif »)
+“Gazette” means The Saskatchewan Gazette published by the King’s Printer
+for Saskatchewan; (« Gazette »)
+“general revenue fund” means the general revenue fund continued in The
+Financial Administration Act, 1993; (« Trésor » ou « fonds du revenu général »)
+“Government” or “Government of Saskatchewan” means the Crown
+in right of Saskatchewan; (« gouvernement » ou « gouvernement de la
+Saskatchewan »)
+“Government of Canada” means the Crown in right of Canada;
+(« gouvernement fédéral » ou « gouvernement du Canada »)
+“Governor”, “Governor General” or “Governor of Canada” means the
+Governor General of Canada or other chief executive officer or administrator
+carrying on the Government of Canada on behalf and in the name of the
+Sovereign, by whatever title that officer is designated; (« gouverneur »,
+« gouverneur général » ou « gouverneur du Canada »)
+“Governor General in Council” means the Governor General acting by and
+with the advice of, or by and with the advice and consent of, or in conjunction
+with the King’s Privy Council for Canada; (« gouverneur général en conseil »)
+“Great Seal” means the Great Seal of Saskatchewan; (« grand sceau »)
+“Her Majesty”, “His Majesty”, “the Queen”, “the King”, “the Crown” or
+“the Sovereign” means the Sovereign of the United Kingdom, Canada and
+Her or His other realms and territories, and Head of the Commonwealth; (« Sa
+Majesté », « la Reine », « le Roi », « la Couronne » ou « le souverain »)
+“holiday” means:
+(a)   Sunday;
+(b) New Year’s Day, Family Day, Good Friday, Victoria Day, Canada
+Day, Saskatchewan Day, Labour Day, Thanksgiving Day, Remembrance
+Day, Christmas Day and Boxing Day, and when one of those dates, other
+than Remembrance Day or Boxing Day, falls on a Sunday, it includes the
+following day; and
+(c) any day appointed by an Act of the Parliament of Canada or by
+proclamation of the Governor General or Lieutenant Governor as a public
+holiday; (« jour férié »)
+“infant” or “minor” means a person under 18 years of age; (« mineur »)
+“justice” means a justice of the peace; (version anglaise seulement)
+“lawyer” means a person who is admitted as a member of the Law Society
+of Saskatchewan pursuant to section 24 of The Legal Profession Act, 1990,
+or a person who is authorized to practise in accordance with the rules
+made pursuant to clause 10(i) of that Act, and whose right to practise is
+not under suspension; (« avocat »)
+“Legislature” means the Lieutenant Governor acting by and with
+the advice and consent of the Legislative Assembly of Saskatchewan;
+(« Législature »)
+“Lieutenant Governor” means the Lieutenant Governor of Saskatchewan
+and includes the Administrator of Saskatchewan; (« lieutenant-gouverneur »)
+“Lieutenant Governor in Council” means the Lieutenant Governor acting
+by and with the advice of, or by and with the advice and consent of, or in
+conjunction with, the Executive Council; (« lieutenant-gouverneur en conseil »)
+“majority” or “age of majority” means 18 years of age; (« majorité » ou « âge
+de la majorité »)
+“month” means calendar month; (« mois »)
+“municipality” means:
+(a) a city, town, village, resort village, rural municipality or northern
+municipality; or
+(b) any other municipality incorporated or continued pursuant to
+The Municipalities Act or The Northern Municipalities Act, 2010;
+(« municipalité »)
+“northern hamlet” means a northern hamlet within the meaning of The
+Northern Municipalities Act, 2010; (« hameau du Nord »)
+“northern municipality” means a municipality within the meaning of The
+Northern Municipalities Act, 2010; (« municipalité du Nord »)
+“Northern Saskatchewan Administration District” means the Northern
+Saskatchewan Administration District within the meaning of The Northern
+Municipalities Act, 2010; (« district administratif du Nord de la Saskatchewan »)
+“northern settlement” means a northern settlement within the meaning of
+The Northern Municipalities Act, 2010; (« établissement du Nord »)
+“northern village” means a northern village within the meaning of The
+Northern Municipalities Act, 2010; (« village du Nord »)
+“oath” or “affidavit” includes a solemn affirmation or declaration and
+“sworn” includes “affirmed” or “declared”; (« serment » ou « affidavit »)
+“person” includes a corporation and the heirs, executors, administrators or
+other legal representatives of a person; (« personne »)
+“proclamation” means a proclamation under the Great Seal; (« proclamation »)
+“province” means the Province of Saskatchewan; (« province »)
+“provincial court judge” means a judge appointed or deemed to be
+appointed pursuant to The Provincial Court Act, 1998; (« juge de cour
+provinciale »)
+“provincial magistrate” means a provincial court judge; (« magistrat
+provincial »)
+“Registrar of Corporations” or “Director of Corporations” means the
+Registrar of Corporations as defined in The Business Corporations Act, 2021;
+(« registraire des sociétés » ou « directeur des sociétés »)
+“resort village” means a resort village within the meaning of The
+Municipalities Act; (« village de villégiature »)
+“rules of court” means the rules of court as defined in The King’s Bench Act;
+(« règles de procédure »)
+“rural municipality” means a rural municipality within the meaning of The
+Municipalities Act; (« municipalité rurale »)
+“Saskatchewan” means the Province of Saskatchewan; (« Saskatchewan »)
+“security” means sufficient security; (« sûreté »)
+“statutory declaration” or “solemn declaration” means a solemn
+declaration made pursuant to The Evidence Act or the Canada Evidence Act;
+(« déclaration solennelle »)
+“surety” means a sufficient surety; (« caution »)
+“town” means a town within the meaning of The Municipalities Act; (« ville »)
+“village” means a village within the meaning of The Municipalities Act;
+(« village »)
+“will” means a will as defined in The Wills Act, 1996; (« testament »)
+“writing” or a similar term includes words represented or reproduced by any
+mode of representing or reproducing words in visible form; (« écrit »)
+“year” means calendar year. (« année »)

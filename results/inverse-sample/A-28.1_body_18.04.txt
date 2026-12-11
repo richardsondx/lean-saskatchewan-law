@@ -1,0 +1,27 @@
+# A-28.1 body:18.04
+
+18.04(1) If the Minister of Finance or a municipality fails to pay an amount when
+due, the Minister of Finance or the municipality, as the case may be, shall pay to
+the agency, on demand, interest on the amount, for the time that it is outstanding,
+at the rate provided for in subsection (2).
+(2) The interest rate for the purposes of subsection (1) is to be equal to the prime rate
+of interest of the chartered bank that holds Saskatchewan’s general revenue fund.
+(3) If a municipality fails to pay an amount due in any year by the day that is 60
+days from the issuance of a requisition in that year, the agency may:
+(a) recover the amount in arrears plus accumulated interest from the day on
+which the amount became due pursuant to section 18.03, together with any
+costs incurred in so doing, in any manner authorized by law; and
+(b) withhold confirmation of the assessment roll pursuant to clause 12(1)(p)
+in the following year pending payment of the amount to which the agency is
+entitled pursuant to clause (a).
+(4) Notwithstanding any other Act, if the agency withholds confirmation of the
+assessment roll pursuant to clause (3)(b), the withholding applies only to the use
+of the assessment roll for the purpose of levying taxes, and the agency may confirm
+the roll for any other purposes for which the roll may be used.
+(5) Notwithstanding any other Act, if a municipality fails to pay an amount due
+by September 1 in any year, the Lieutenant Governor in Council may, on request
+of the agency:
+(a) withhold the amount due to the agency from any moneys payable to the
+municipality by the minister;
+(b) pay the amount mentioned in clause (a) to the agency.
+(6) Repealed. 2010, c 3, s 16.

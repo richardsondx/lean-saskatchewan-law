@@ -1,0 +1,27 @@
+# E-9.22 body:34
+
+34(1) Subject to subsection (2), on receipt of an enforcement instruction, the sheriff
+shall take the enforcement measure requested in the enforcement instruction or
+ordered by the court.
+(2) The sheriff is not required to take the enforcement measure requested by an
+enforcing judgment creditor in an enforcement instruction, if, in the opinion of the
+sheriff:
+(a) the enforcement measure is not reasonable or practicable;
+(b) the enforcement measure is not permitted by law; or
+(c) the requirements of this Act or the regulations have not been met.
+(3) An enforcing judgment creditor is liable to pay all sheriff’s fees and costs incurred
+in connection with any action taken in relation to an enforcement instruction given
+by the enforcing judgment creditor before:
+(a) withdrawal of the enforcement instruction; or
+(b) expiration of the enforcement instruction.
+(4) Unless the court orders otherwise, the sheriff may refrain from taking any
+action in relation to an enforcement instruction until the sheriff receives from the
+enforcing judgment creditor an undertaking or security for payment of the sheriff’s
+fees and costs as the sheriff may require.
+(5) Unless the court orders otherwise, a sheriff may take legal proceedings to
+enforce an undertaking or realize on any security for payment of the sheriff’s fees
+and costs to the extent that those fees and costs were incurred in relation to the
+enforcement instruction of an enforcing judgment creditor with respect to which
+the undertaking or security was given, in the same manner as if the undertaking
+or security were given under an enforceable contract between the sheriff and the
+person who gave the undertaking or security.

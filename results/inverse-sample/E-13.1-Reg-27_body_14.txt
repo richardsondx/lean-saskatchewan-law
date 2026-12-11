@@ -1,0 +1,10 @@
+# E-13.1 Reg 27 body:14
+
+14(1) If the minister receives a request from any person for a copy of any of the
+following information respecting the program and considers it appropriate and in the
+public interest to do so, the minister may, on any terms that the minister considers
+appropriate, provide that information to that person:
+(a) the number of payments made pursuant to the program;
+(b) the minimum and maximum payments made pursuant to the program;
+(c) the average payment made pursuant to the program.
+(2) Information respecting the names of individual applicants is not to be disclosed.

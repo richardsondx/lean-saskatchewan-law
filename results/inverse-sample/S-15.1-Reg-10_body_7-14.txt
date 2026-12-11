@@ -1,0 +1,17 @@
+# S-15.1 Reg 10 body:7-14
+
+7-14(1) If a worker is required or permitted by these regulations to use hearing
+protectors, an employer or contractor shall:
+(a) provide approved hearing protectors; and
+(b) require workers to use those hearing protectors if the worker is required
+to use hearing protectors by these regulations.
+(2) If practicable, an employer or contractor shall ensure that a hearing protector
+provided pursuant to subsection (1) reduces the noise level received into the worker’s
+ears to not more than 85 dBA.
+(3) If it is not practicable to comply with subsection (2), an employer or contractor
+shall ensure that a hearing protector provided pursuant to subsection (1) reduces
+the noise level received into the worker’s ears to the lowest level that is practicable.
+(4) If an employer or contractor provides a worker with a hearing protector that
+depends for effectiveness on a close approximation of size or shape to the auditory
+canal of its user, the employer or contractor shall ensure that the hearing protector
+is fitted to the worker by a competent person.

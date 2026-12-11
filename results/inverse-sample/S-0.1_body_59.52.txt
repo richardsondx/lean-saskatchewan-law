@@ -1,0 +1,9 @@
+# S-0.1 body:59.52
+
+59.52 Subject to subsection 59.5(3), if property is found to be a nuisance property,
+a person who owns or has an interest in the property is entitled to an interest
+protection order if the person proves that the person:
+(a) acquired the property or an interest in the property before an interest
+was registered pursuant to section 59.41; and
+(b) did all that the person could reasonably have done in the circumstances
+to prevent the property from becoming a nuisance property.

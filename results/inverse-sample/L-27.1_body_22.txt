@@ -1,0 +1,20 @@
+# L-27.1 body:22
+
+22(1)     Where a provision of:
+(a) any other Act;
+(b) a regulation made pursuant to any other Act; or
+(c) a resolution or bylaw;
+that restricts or prohibits access by any person to a record or information in the
+possession or under the control of a local authority conflicts with this Act or the
+regulations made pursuant to it, the provisions of this Act and the regulations made
+pursuant to it shall prevail.
+(2) Subject to subsection (3), subsection (1) applies notwithstanding any provision
+in the other Act, regulation, resolution or bylaw that states that the provision is to
+apply notwithstanding any other Act or law.
+(3)   Subsection (1) does not apply to:
+(a)   The Health Information Protection Act;
+(a.01) Part VIII of The Vital Statistics Act, 2009;
+(a.1) any prescribed Act or prescribed provisions of an Act; or
+(b) any prescribed regulation or prescribed provisions of a regulation;
+and the provisions mentioned in clauses (a), (a.01), (a.1) and (b) shall prevail.
+1990-91, c L-27.1, s 22; 1999, c H-0.021, s 68;

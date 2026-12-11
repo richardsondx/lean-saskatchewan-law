@@ -1,0 +1,7 @@
+# I-9.11 body:5-40
+
+5-40(1) No business that acts as an insurance intermediary shall indicate in any
+manner that it represents another business that acts as an insurance intermediary.
+(2) No individual shall act as an insurance intermediary for a business unless the
+individual holds a valid insurance agent’s licence specifying that the individual is
+authorized to represent that business.

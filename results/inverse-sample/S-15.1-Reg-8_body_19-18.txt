@@ -1,0 +1,9 @@
+# S-15.1 Reg 8 body:19-18
+
+19-18 If an emergency response operation is 12 hours or longer, an employer or
+contractor shall ensure that the health of every mine rescue worker is monitored
+by one of the following persons:
+(a) a duly qualified medical practitioner;
+(b) a nurse working under the direction of a duly qualified medical practitioner;
+(c) an emergency medical technician working under the direction of a duly
+qualified medical practitioner.

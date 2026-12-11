@@ -1,0 +1,11 @@
+# E-6.01 body:106
+
+106(1) If the returning officer is satisfied that voters entitled to vote in a polling
+place established pursuant to section 105 can conveniently vote within a period of
+four hours, the returning officer may provide that the polling place is to be open for
+voting for one period of four consecutive hours.
+(2) The period of four consecutive hours mentioned in subsection (1) is to be between
+the hours of 9:00 a.m. and 8:00 p.m.
+(3) Notwithstanding subsections (1) and (2), if the deputy returning officer is
+satisfied that every voter eligible to vote at the polling place has voted, the deputy
+returning officer may close the polling place.

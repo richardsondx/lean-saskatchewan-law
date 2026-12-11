@@ -1,0 +1,13 @@
+# A-4.1 body:46.3
+
+46.3 An executor or administrator ceases to be liable with respect to a contract
+that was not fully performed by the deceased prior to death, including a lease, if
+the executor or administrator:
+(a) satisfies all liabilities that have accrued and are claimed under the contract
+until the time of the assignment mentioned in clause (b);
+(b) validly assigns the contract to a purchaser; and
+(c) sets aside a reserve from the assets of the estate in an amount fixed by
+agreement, or by the court on the application of the executor or administrator,
+to meet future claims that may be made with respect to a fixed or ascertained
+sum that the deceased agreed to pay or for which the deceased was liable
+under the contract.

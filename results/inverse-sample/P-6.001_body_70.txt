@@ -1,0 +1,26 @@
+# P-6.001 body:70
+
+70(1) A person who:
+(a) contravenes this Act or the regulations or a direction of the superintendent
+given pursuant to this Act or the regulations;
+(b) to avoid compliance with this Act:
+(i) destroys, alters, mutilates, secretes or otherwise disposes of any
+record;
+(ii) makes a false or misleading statement or entry in any record; or
+(iii) fails to state anything in any record;
+(c) prevents or obstructs, or attempts to prevent or obstruct, the superintendent
+or the superintendent’s authorized representative doing anything that the
+superintendent or representative is authorized to do pursuant to this Act; or
+(d) being an employer, fails to remit to a fund all amounts that the employer
+is liable to remit;
+is guilty of an offence and liable on summary conviction to a fine not
+exceeding $100,000.
+(2) Where a corporation is guilty of an offence against this Act, an officer, director
+or agent of the corporation who directed, authorized, assented to, acquiesced in or
+participated in the commission of the offence is a party to and guilty of the offence
+and is liable on summary conviction to the penalty provided for the offence, whether
+or not the corporation has been prosecuted or convicted for it.
+(3) Where an employer is convicted of an offence pursuant to clause (1)(d), the
+convicting judge shall, in addition to imposing any fine, order the employer to pay
+to the insurer, trustee or administrator, as the case may require, all amounts that
+the employer is found liable to remit to the plan.

@@ -1,0 +1,30 @@
+# E-7.22 body:10
+
+10(1) In this section, “electronic means” means an electronic means of
+communication that includes visual aspects by which a lawyer and the person
+providing the document are able to adequately communicate with each other at all
+times during the course of their meeting.
+(2) A requirement pursuant to any law for a person to provide any information or
+document to another person in a specified non-electronic form is satisfied if the person
+provides the information or document in an electronic form and the information or
+document is:
+(a) provided in the same or substantially the same form;
+(b) accessible by the other person; and
+(c) capable of being retained by the other person so as to be usable for
+subsequent reference.
+(3) A document mentioned in subsection (2) that includes the words “while in the
+presence of ” or “before me” or similar wording, and that is otherwise required to
+be provided in a non-electronic form, may be provided by electronic means if the
+following conditions are met:
+(a) the document is received, witnessed or commissioned by a lawyer;
+(b) the lawyer mentioned in clause (a):
+(i) takes all reasonable steps by electronic means to verify the identity
+of the person providing the document and, if applicable, to confirm the
+authenticity of the document; and
+(ii) complies with all requirements established by the Law Society of
+Saskatchewan related to the receiving, witnessing and commissioning of
+documents by electronic means.
+(4) Every document that was executed in accordance with The Electronic
+Information and Documents (Public Emergencies) Regulations or section 3.1 of The
+Electronic Information and Documents Regulations before subsection (3) came into
+force is deemed to have been executed in accordance with subsection (3).

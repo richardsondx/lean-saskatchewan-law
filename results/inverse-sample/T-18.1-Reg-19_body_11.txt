@@ -1,0 +1,8 @@
+# T-18.1 Reg 19 body:11
+
+11 An electric kick scooter must:
+(a) be equipped with a bell or horn;
+(b) have its battery and motor securely fastened to the electric kick scooter in
+a manner that prevents movement of the battery and motor in any direction
+relative to the electric kick scooter; and
+(c) have all electrical terminals completely insulated or covered.

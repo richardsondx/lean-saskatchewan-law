@@ -1,0 +1,30 @@
+# S-15.1 body:5-3
+
+5-3(1) In this section and sections 5-4 and 5-7, “substantial alteration” includes:
+(a) respecting any ionizing radiation equipment that emits a primary beam
+outside the housing of the equipment, any alteration or change of position
+that causes the equipment to be capable of emitting a primary beam in any
+direction other than the direction for which approval was granted when the
+plans for the installation were approved;
+(b) any alteration in the shielding properties of the room or other place in
+which the ionizing radiation equipment is placed or installed;
+(c) any increase in the maximum generating voltage or maximum beam
+current of ionizing radiation equipment in an installation; and
+(d) the placement or installation of any units of ionizing radiation equipment
+in an ionizing radiation installation in excess of the number of units approved
+when the plans for the installation were approved.
+(2) Unless a plan of the proposed installation or proposed alteration has been
+approved in writing by a radiation health officer, no person shall:
+(a) establish or cause to be established an ionizing radiation installation for
+any purpose; or
+(b) make or cause to be made any substantial alteration in any ionizing
+radiation installation.
+(3) Subsection (2) does not apply to any prescribed ionizing radiation installation
+or prescribed substantial alteration.
+(4) A radiation health officer may withhold approval of a plan submitted for
+approval pursuant to subsection (2) until the radiation health officer is satisfied
+that the ionizing radiation installation will be constructed or altered in a manner
+such that all reasonable precautions are taken to minimize the exposure of any
+person to radiation.
+(5) No person shall use any mobile ionizing radiation equipment in any location
+other than one approved by a radiation health officer.

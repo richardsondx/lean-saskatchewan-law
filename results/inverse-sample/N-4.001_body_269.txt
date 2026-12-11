@@ -1,0 +1,8 @@
+# N-4.001 body:269
+
+269    The liquidation of a co-operative commences when:
+(a) a special resolution for dissolution of the co-operative is approved by the
+registrar pursuant to section 262;
+(b) the registrar appoints a liquidator pursuant to section 264 or 265; or
+(c) the court makes an order to liquidate and dissolve pursuant to
+section 266 or 291.

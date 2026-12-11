@@ -1,0 +1,99 @@
+# C-50.2 Reg 31 body:9-22
+
+9-22(1)     The minister may grant a continuance of a lease if:
+(a) a heavy oil area has been designated on the leased Crown mineral
+lands; and
+(b) the holder of the lease submits an application at least one month before
+the expiry of the lease.
+(2)   A continuance granted pursuant to subsection (1) is:
+(a) with respect only to the leased Crown mineral lands included in the
+designated heavy oil area mentioned in subsection (1);
+(b) for a period of five years, commencing on the day immediately following
+the last day of the previous term of the lease; and
+(c)   at an annual rent of the greater of:
+(i) $5 per hectare of the lands to which the continuance applies per
+year; or
+(ii)   $50 per year.
+(3) A holder of a lease who is granted a continuance pursuant to subsection (1)
+shall expend at least $25 per hectare of the lands to which the continuance
+applies per year during the period of the continuance on:
+(a)   reservoir studies;
+(b)   combustion tube studies;
+(c)   injectivity tests;
+(d)   a pilot EOR project related to a specific oil, oil sands or oil shale deposit;
+(e)   any other activity approved for the purposes of this section; or
+(f) any combination of the studies, tests, projects and activities described
+in clauses (a) to (e).
+(4) An expenditure for drilling to further define an oil, oil sands or oil shale
+deposit does not qualify as an expenditure pursuant to subsection (3).
+(5) A holder of a lease who is granted a continuance pursuant to subsection (1)
+shall, not later than two months after each anniversary date of the lease, file
+with the administrator expenditure statements containing any information that
+the minister may require.
+(6) If, in any year of a continuance granted pursuant to subsection (1), the holder
+of the lease has expended more than the amount set out in subsection (3), the
+minister may permit the holder to carry forward any expenditures in excess of
+that amount to be applied against the expenditure requirements for subsequent
+years of the period of the continuance.
+(7) On the application of the holder of a lease made within the period mentioned
+in subsection (5), the minister may permit the holder to make a payment, within
+the time specified by the minister, to maintain the lease in good standing if, in
+any year of a continuance granted pursuant to subsection (1):
+(a) the holder has expended less than the amount set out in subsection (3);
+and
+(b) there are not sufficient expenditures carried forward from previous
+years pursuant to subsection (6) to satisfy the expenditure requirement
+for that year.
+(8) The amount of the payment required pursuant to subsection (7) is equal to
+the difference between:
+(a)   the amount set out in subsection (3) for the year in question; and
+(b)   the sum of:
+(i) the amount of actual expenditures made pursuant to subsection (3)
+for the year in question; and
+(ii) the amount of expenditures carried forward from previous years
+pursuant to subsection (6) that have not been applied against the
+expenditure requirements of other years.
+(9) On the holder of the lease submitting evidence satisfactory to the minister
+of the amount of expenditures pursuant to subsection (3) made by the holder in
+the year following the year in which the deficiency of expenditures mentioned
+in subsection (7) occurred:
+(a) if the amount of expenditures evidenced is equal to or greater than
+the sum of the following, the minister shall refund to the holder the entire
+amount of a payment made by the holder pursuant to subsection (7):
+(i) the required expenditures pursuant to subsection (3) for the year
+following the year in which the deficiency occurred;
+(ii)   the amount of the payment made pursuant to subsection (7); or
+(b) if the amount of expenditures evidenced is less than the sum determined
+pursuant to clause (a), the minister shall refund to the holder the portion
+of the payment made by the holder pursuant to subsection (6) that is equal
+to the difference between:
+(i)    the amount of expenditures evidenced; and
+(ii) the amount required to be expended pursuant to subsection (3)
+for the year following the year in which the deficiency occurred.
+(10) If a portion of a payment made pursuant to subsection (7) is refunded
+pursuant to subsection (9), the balance of the payment is forfeited to the Crown.
+(11) If no expenditures are made by the holder of the lease pursuant to
+subsection (3) in the year following the year in which the deficiency of
+expenditures occurred, the entire payment made pursuant to subsection (7) is
+forfeited to the Crown.
+(12) In any year of a continuance granted pursuant to subsection (1), the lease
+terminates at the end of that year of continuance with respect to that portion of
+the designated heavy oil area, in hectares rounded off to the nearest one-quarter
+of a surveyed section, that bears the same proportional relationship to the total
+of the leased Crown mineral lands as the deficiency in expenditures for the year
+bears to the expenditure requirement for that year if:
+(a) the holder of the lease has expended less than the amount described
+in subsection (3);
+(b) expenditures carried forward from previous years pursuant to
+subsection (6) are not sufficient to satisfy the expenditure requirement for
+that year; and
+(c) the holder of the lease has not made a payment pursuant to
+subsection (7).
+(13)    If a lease terminates pursuant to subsection (12):
+(a) the holder of the lease may, within two months after the expiry of
+the time for filing expenditure statements, designate the portion of the
+designated heavy oil area with respect to which the lease terminates; and
+(b) if the holder of the lease fails to designate a portion of the leased
+Crown mineral lands within the period set out in clause (a), the minister
+shall designate the portion of the designated heavy oil area with respect
+to which the lease terminates.

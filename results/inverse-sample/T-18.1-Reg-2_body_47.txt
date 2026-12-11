@@ -1,0 +1,9 @@
+# T-18.1 Reg 2 body:47
+
+47 On receipt of an application for an exemption pursuant to this Part, the
+administrator may issue the exemption being applied for if the administrator is
+satisfied that:
+(a) the application is complete;
+(b) the individual who applied for the exemption is qualified to do so pursuant
+to section 45.1 or 46, as the case may be; and
+(c) it is not contrary to the public interest to issue the exemption.

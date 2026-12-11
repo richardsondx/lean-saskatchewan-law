@@ -1,0 +1,17 @@
+# A-15.21 Reg 9 body:25
+
+25(1)     The commission shall make a refund of levies only if:
+(a) the commission receives a written request for the refund from the producer:
+(i) with respect to levies paid between February 1 and July 31 in any
+year, not later than August 31 of that year; and
+(ii) with respect to levies paid between August 1 in any year and January
+31 in the following year, not later than February 28 of that year; and
+(b) the request has been verified by the commission.
+(2) If the commission receives and verifies a written request for a refund of levies
+that were paid to the commission by the producer:
+(a) between February 1 and July 31 in any year, the commission shall make
+the refund of those levies to the producer not later than October 31 of that
+year; and
+(b) between August 1 in any year and January 31 in the following year, the
+commission shall make the refund of those levies to the producer not later
+than April 30 of that year.

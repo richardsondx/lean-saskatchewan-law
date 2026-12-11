@@ -1,0 +1,6 @@
+# S-42.2 Reg 5 sch2:5
+
+5   No official shall carry on business or act as a deposit agent:
+(a) on his or her own account; or
+(b) on behalf of any deposit agent other than the deposit agent with whom
+he or she is registered.

@@ -1,0 +1,30 @@
+# c 15 (2026) body:13
+
+13(1) The publication of a fair and accurate report of any of the following is
+privileged unless it is proved that the publication was made maliciously:
+(a) a public meeting;
+(b) proceedings in any of the following, if they are open to the public:
+(i) the Senate or House of Commons of Canada;
+(ii) the Legislative Assembly of Saskatchewan or of any other province
+or territory of Canada;
+(iii) a municipal council, board of education, the conseil scolaire or the
+provincial health authority;
+(iv) any other board or local authority formed or constituted pursuant
+to a public Act of the Legislature of any of the provinces of Canada or the
+Parliament of Canada;
+(v) a committee appointed by any body mentioned in subclauses (i) to (iv).
+(2) The publication of a report, bulletin, notice or other document issued for the
+information of the public by or on behalf of a government ministry, department,
+secretariat, office, or other similar agency, or public officer is privileged, unless it
+is proved that the publication was made maliciously.
+(3) Nothing in this section applies to the publication of seditious, blasphemous or
+indecent matter.
+(4)   Subsections (1) and (2) do not apply if:
+(a) the plaintiff shows that the defendant has been requested to publish a
+reasonable letter or statement of explanation or contradiction by or on behalf
+of the plaintiff; and
+(b) the defendant fails to show that the defendant has done so.
+(5) Nothing in this section:
+(a) limits or abridges any privilege that currently exists by law; or
+(b) applies to the publication of any matter not of public concern or the
+publication of which is not for the public benefit.

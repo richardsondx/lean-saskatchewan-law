@@ -1,0 +1,5 @@
+# L-4.1 Reg 1 sch1:58
+
+58(1)     The lines bounding townships on the east and west sides are meridians.
+(2) The lines bounding townships on the north and south sides are chords to
+parallels of latitude.

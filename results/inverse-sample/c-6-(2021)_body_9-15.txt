@@ -1,0 +1,28 @@
+# c 6 (2021) body:9-15
+
+9-15(1) Unless the articles or bylaws otherwise provide, the directors may meet
+at any place, and on any notices that the bylaws require.
+(2) Subject to the articles or bylaws, a majority of the number of directors or
+minimum number of directors required by the articles constitutes a quorum at
+any meeting of directors and, notwithstanding any vacancy among the directors, a
+quorum of directors may exercise all the powers of the directors.
+(3) A notice of a meeting of directors shall specify any matter mentioned in
+subsection 9-16(2) that is to be dealt with at the meeting but, unless the bylaws
+otherwise provide, need not specify the purpose of or the business to be transacted
+at the meeting.
+(4) A director may in any manner waive a notice of a meeting of directors, and
+attendance of a director at a meeting of directors is a waiver of notice of the meeting,
+except if a director attends a meeting for the express purpose of objecting to the
+transaction of any business on the grounds that the meeting is not lawfully called.
+(5) Notice of an adjourned meeting of directors is not required to be given if the
+time and place of the adjourned meeting is announced at the original meeting.
+(6) If a corporation has only one director, that director may constitute a meeting.
+(7) Subject to the bylaws:
+(a) a director may, if all the directors of the corporation consent, participate in
+a meeting of directors or of a committee of directors by means of a telephonic,
+electronic or other communication facility that permits all participants to
+communicate adequately with each other during the meeting, if the corporation
+makes available that communication facility; and
+(b) a director participating in a meeting by means described in clause (a)
+is deemed for the purposes of this Act to be present at that meeting and the
+corporation shall determine the manner of voting at that meeting.

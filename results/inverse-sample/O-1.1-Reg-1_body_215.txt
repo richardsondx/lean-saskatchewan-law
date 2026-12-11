@@ -1,0 +1,17 @@
+# O-1.1 Reg 1 body:215
+
+215(1) An employer or contractor shall:
+(a) provide a log book for each hoist and crane with a rated load greater than
+five tonnes and ensure that the log book is kept readily available;
+(b) provide a copy of the log book to the operator on request;
+(c) ensure that the hours of service of the hoist or crane and all details of
+any inspection, maintenance or calibration required by this Part are recorded
+in the log book;
+(d) ensure that each entry required by clause (c) is signed by the person who
+performs the inspection, maintenance or calibration; and
+(e)   review and sign the log book on a regular basis.
+(2) Where the supplier of a hoist or crane provides a log book, an employer or
+contractor shall ensure that the information and signatures required by subsection (1)
+are recorded in the supplier’s log book instead of the employer’s or contractor’s log
+book and that the supplier’s log book is kept with the hoist or crane.
+4 Oct 96 cO-1.1 Reg 1 s215.

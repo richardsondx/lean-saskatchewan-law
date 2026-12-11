@@ -1,0 +1,24 @@
+# I-9.11 body:3-130
+
+3-130(1) No provincial company shall make a loan in Canada on the security
+of residential property in Canada for the purpose of purchasing, renovating or
+improving that property, or refinance that loan, if the amount of the loan, together
+with the amount then outstanding of mortgages having an equal or prior claim
+against the property, would exceed 75% of the value of the property at the time of
+the loan.
+(2) Subsection (1) does not apply with respect to:
+(a) a loan if repayment of the amount of the loan that exceeds the maximum
+set out in subsection (1) is guaranteed or insured by the Government of Canada,
+the Government of Saskatchewan or the government of another province or
+territory, an agency of any of those governments or an insurance policy issued
+by a licensed insurer;
+(b) the acquisition by the provincial company from an entity of securities
+issued or guaranteed by the entity that are secured on any residential property,
+whether in favour of a trustee or otherwise, or the making of a loan by the
+company to the entity against the issue of securities of that kind; or
+(c) a loan secured by a mortgage if:
+(i) the mortgage is taken back by the provincial company on a property
+disposed of by the company, including if the disposition is by way of a
+realization of a security interest; and
+(ii) the mortgage secures payment of an amount payable to the provincial
+company for the property.

@@ -1,0 +1,7 @@
+# S-0.1 body:59.2
+
+59.2 An application for a rehabilitation order must:
+(a) be made by way of notice of application;
+(b) contain the legal description of the property for which the order is sought;
+(c) describe the condition of the property for which the order is sought; and
+(d) name the owner as the respondent.

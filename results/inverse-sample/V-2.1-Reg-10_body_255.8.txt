@@ -1,0 +1,7 @@
+# V-2.1 Reg 10 body:255.8
+
+255.8    Every type S vehicle is to have a brake lamp that:
+(a) faces the rear;
+(b) emits a red light; and
+(c) is activated by the application of brakes.
+13 Feb 98 SR 10/98 s4.

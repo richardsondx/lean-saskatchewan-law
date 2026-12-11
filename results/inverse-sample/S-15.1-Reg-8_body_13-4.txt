@@ -1,0 +1,9 @@
+# S-15.1 Reg 8 body:13-4
+
+13-4(1) If a worker goes underground, the employer or contractor shall:
+(a) provide the worker with a suitable and adequate cap lamp; and
+(b) ensure that the worker keeps the cap lamp in his or her close personal
+possession at all times while working underground.
+(2) An employer or contractor shall ensure that a cap lamp used by a worker
+underground is capable of providing adequate illumination for the duration of that
+worker’s shift.

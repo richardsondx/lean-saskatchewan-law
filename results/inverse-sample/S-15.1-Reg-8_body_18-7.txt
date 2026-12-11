@@ -1,0 +1,6 @@
+# S-15.1 Reg 8 body:18-7
+
+18-7 An employer or contractor shall ensure that any backfill, water or slimes
+placed in an underground structure are placed in a manner that will not endanger:
+(a) any workers; or
+(b) the structural integrity of the mine.

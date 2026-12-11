@@ -1,0 +1,17 @@
+# P-26.01 Reg 1 body:3
+
+3 For the purposes subsection 3(2) of the Act, the following classes of persons are
+exempt from the provisions of the Act:
+(a) officers, constables, employees or agents of any police service, constables
+appointed pursuant to the Railway Act (Canada), officers or employees of the
+Government of Canada, the Government of Saskatchewan or a municipality,
+while engaged in the performance of the duties of their offices or employment;
+(b) lawyers while engaged in the regular practice of their profession;
+(c) credit reporting agencies that hold valid licences pursuant to The Credit
+Reporting Agencies Act;
+(d) insurance adjustment agencies, insurance companies or their employees
+while acting in the usual and regular scope of their employment;
+(e) private investigators and security guards who are employed by one
+employer in a business or undertaking other than the business of providing
+private investigators or security guards and whose work is confined to the
+affairs of that employer.

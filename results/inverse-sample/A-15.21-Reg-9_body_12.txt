@@ -1,0 +1,9 @@
+# A-15.21 Reg 9 body:12
+
+12(1) The commission shall elect a chairperson and vice-chairperson from among
+the directors of the commission at their first meeting in each year after new directors
+have been elected.
+(2) The chairperson and vice-chairperson hold office at the pleasure of the
+commission.
+(3) The chairperson, or in the absence of the chairperson the vice-chairperson,
+shall preside over all meetings of the commission.

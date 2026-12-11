@@ -1,0 +1,29 @@
+# S-42.2 Reg 5 sch2:20
+
+20(1) An official or salesperson may sign an application on behalf of an investor
+only if:
+(a) the purpose is to enable the reinvestment on behalf of the investor of a
+maturing GIC with a financial institution;
+(b)   there is no change of beneficial ownership;
+(c) the investor gives oral or written instructions to the deposit agent; and
+(d)   either:
+(i) the investor is away from the investor’s principal residence for an
+extended period of time; or
+(ii) it is significantly inconvenient for the investor to attend at the
+deposit agent’s office.
+(2) The oral or written instructions mentioned in clause (1)(c) must include:
+(a) the source of the money for reinvestment;
+(b) the terms on which the money is to be reinvested;
+(c) the address where interest and maturity cheques should be sent or
+deposited;
+(d) the address where the financial institution should send the confirmation
+notice for the reinvestment required in section 30; and
+(e) the time period in which the deposit agent is authorized to sign the
+application on behalf of the investor.
+(3) If an official or salesperson signs an application form for an investor in
+accordance with subsection (1), the deposit agent must send a copy of the completed
+application form within 24 hours to:
+(a) the investor’s then current address if it is different from the investor’s
+principal residence as provided by the investor to the registrant; and
+(b) the investor’s principal residence.
+PART 5 HANDLING OF MONEY

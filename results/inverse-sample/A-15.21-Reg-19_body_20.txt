@@ -1,0 +1,14 @@
+# A-15.21 Reg 19 body:20
+
+20(1) Every producer shall register with the board at the time and in the manner
+determined by order of the board.
+(2) The board shall keep and maintain at its head office a register containing the
+name and address of every registered producer.
+(3) Registration of a producer takes effect at the date of the payment of the levy
+required pursuant to subsection 23(1).
+(4) Registration remains in effect until:
+(a) the board has not received a levy payment from the producer for 3
+consecutive fiscal years;
+(b) the death of a producer who is an individual; or
+(c) the dissolution of a corporation, partnership or other organization that
+is a registered producer.

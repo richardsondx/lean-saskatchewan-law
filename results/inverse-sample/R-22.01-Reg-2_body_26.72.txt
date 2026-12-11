@@ -1,0 +1,24 @@
+# R-22.01 Reg 2 body:26.72
+
+26.72(1) The tax imposed pursuant to The Vapour Products Tax Act is a tax for
+which a deduction pursuant to section 49.1 of the Act may be made.
+(2) The amount of the deduction from tax that a collector may make pursuant to
+section 49.1 of the Act is equal to:
+(a) if the collector has failed to recover any part of the amount written off
+as a bad debt, 100% of the amount of tax previously remitted by the collector
+with respect to that sale; or
+(b) if the collector has recovered part of the account payable before it is written
+off as a bad debt, the tax portion of the amount written off, excluding:
+(i) any tax payable pursuant to Part IX of the Excise Tax Act (Canada);
+(ii) any penalties or interest imposed by the collector for late payment;
+and
+(iii) any carrying, finance or similar charges;
+that are included in the amount written off.
+(3) A collector who recovers all or part of a bad debt with respect to which a
+deduction from tax has been made pursuant to section 49.1 of the Act shall pay an
+amount to the minister pursuant to subsection 49.1(4) of the Act equal to:
+(a) if all the amount written off is recovered, 100% of the amount previously
+deducted pursuant to section 49.1 of the Act with respect to that transaction;
+(b) if less than all of the amount written off is recovered, the tax portion of
+the amount recovered excluding any amount the collector is required to pay
+pursuant to subsection 231(3) of Part IX of the Excise Tax Act (Canada).

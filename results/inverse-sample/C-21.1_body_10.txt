@@ -1,0 +1,12 @@
+# C-21.1 body:10
+
+10(1) An elected member of the council may resign by giving written notice of his
+or her resignation to the council.
+(2) A member of the council appointed pursuant to section 9 may resign by giving
+written notice of his or her resignation to the minister.
+(3) The resignation of a member of the council is effective on the date stated on
+the written notice or, if no date is stated:
+(a) in the case of a resignation of an elected member, on the date the written
+notice is received by the council; or
+(b) in the case of the resignation of a member of the council appointed pursuant
+to section 9, on the date the written notice is received by the minister.

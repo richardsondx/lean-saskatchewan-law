@@ -1,0 +1,14 @@
+# P-4.11 body:24
+
+24(1) If any records are inspected pursuant to section 22 or 23, the inspector may
+make copies of those records.
+(2) An inspector who makes copies pursuant to subsection (1) shall:
+(a) make those copies as soon as is reasonably possible; and
+(b) promptly return the originals of the records to:
+(i) the place from where they were removed; or
+(ii) any other place that may be agreed to by the inspector and the person
+who provided the records or from whom they were seized.
+(3) A record certified by an inspector to be a copy made pursuant to this section:
+(a) is admissible in evidence without proof of the office or signature of the
+person making the certificate; and
+(b) has the same probative force as the original record.

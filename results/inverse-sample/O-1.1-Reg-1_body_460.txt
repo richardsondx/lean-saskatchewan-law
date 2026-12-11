@@ -1,0 +1,14 @@
+# O-1.1 Reg 1 body:460
+
+460(1) An employer, contractor or supplier shall ensure that:
+(a) a portable electric power plant that is operated at voltages exceeding 240
+volts to ground or is rated in excess of 12.0 kilovolt-amperes is connected to
+ground in a manner approved pursuant to The Electrical Inspection Act, 1993;
+and
+(b) all electrical equipment connected to an ungrounded portable electric
+power plant:
+(i) is of the double insulated type; and
+(ii) is clearly marked as being of the double insulated type or is supplied
+from a class A ground fault interrupting device.
+(2) Subsection (1) does not apply if the electrical energy is used for electric arc
+welding.

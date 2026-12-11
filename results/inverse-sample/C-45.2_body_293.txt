@@ -1,0 +1,22 @@
+# C-45.2 body:293
+
+293(1) The evidence of compliance mentioned in section 292 is required to consist of:
+(a) a statutory declaration or certificate made by a director or an officer of
+the issuer or guarantor stating that the conditions mentioned in that section
+have been complied with; and
+(b) where the trust indenture requires compliance with conditions that are
+subject to review:
+(i) by legal counsel, an opinion of legal counsel that those conditions
+have been complied with; or
+(ii) by an auditor or accountant, an opinion or report of the auditor of
+the issuer or guarantor, or any other accountant that the trustee may
+select, that those conditions have been complied with.
+(2) The evidence of compliance mentioned in subsection (1) is required to include
+a statement by the person giving the evidence:
+(a) declaring that the person has read and understands the conditions of the
+trust indenture described in section 292;
+(b) describing the nature and scope of the examination or investigation on
+which he or she based the certificate, statement or opinion; and
+(c) declaring that the person has made any examination or investigation that
+he or she believes necessary to enable him or her to make the statements or
+give the opinions contained or expressed in the evidence of compliance.

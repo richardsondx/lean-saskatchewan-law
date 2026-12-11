@@ -48,8 +48,13 @@ AMEND_INSTR_RE = re.compile(
 AMEND_BEFORE_RE = re.compile(
     r"added after|added following|by striking out|"
     r"by substituting|is amended by|are amended by")
+AMEND_AFTER_RE = re.compile(
+    r"adding the following (?:sections?|subsections?|clauses?|"
+    r"paragraphs?) after\s*$", re.I)
 BARE_CONT_RE = re.compile(
-    r"^\s*(?:,|and|or)\s+\((?:\d+(?:\.\d+)*|[a-z](?:\.\d+)?|[ivx]+|[A-Z])\)")
+    r"^\s*(?:,|;|and|or|to)\s+\((?:\d+(?:\.\d+)*|[a-z](?:\.\d+)?|[ivx]+|[A-Z])\)")
+TRAILING_SUB_RE = re.compile(
+    r"^\s*\((?:\d+(?:\.\d+)*|[a-z](?:\.\d+)?|[ivx]+|[A-Z])\)")
 RANGE_RE = re.compile(rf"^\s+to\s+({LABEL})")
 NAME_TAIL = (r"(?:Act|Regulations|Regulation|Rules|Rule|Code|"
              r"Ordinance|Bylaw|Bylaws)")
@@ -63,8 +68,8 @@ ATTR_CHARTER_RE = re.compile(
     r"^\s*of\s+the\s+Canadian\s+Charter\s+of\s+Rights\s+and\s+"
     r"Freedoms\b")
 ATTR_DOC_RE = re.compile(
-    r"^\s*of\s+(the\s+[\w' -]{0,50}?(?:agreement|contract|"
-    r"treaty|convention|document))\b")
+    r"^\s*of\s+((?:the|that|this)\s+[\w' -]{0,50}?(?:agreement|"
+    r"contract|treaty|convention|document))\b")
 ATTR_GUIDE_RE = re.compile(
     r"^\s*of\s+(the\s+Guidelines[^,;]{0,50})")
 
@@ -81,6 +86,11 @@ ATTR_SELF_RE = re.compile(
 ATTR_SCHED_RE = re.compile(
     r"^\s*of\s+(?:the\s+)?(Schedule\s+[A-Z0-9]+|Appendix\s+[A-Z0-9]+)\b")
 ATTR_REGS_RE = re.compile(r"^\s*of\s+the\s+regulations\b")
+ATTR_PREV_REGS_RE = re.compile(
+    r"^\s*of\s+the\s+(previous|former)\s+(regulations|regulation)\b")
+AMENDED_RE = re.compile(
+    r"\b(The [A-Z][^.;]{2,80}?(?:Act|Regulations)"
+    r"(?:,? \d{4})?)\s+(?:is|are)\s+amended\b")
 ATTR_THOSE_REGS_RE = re.compile(
     r"^\s*of\s+(those|that)\s+(regulations|regulation)\b")
 NAME_MENTION_RE = re.compile(
@@ -107,22 +117,31 @@ def expand_range(labels, a, b, own_labels):
         i, j = labels.index(a), labels.index(b)
         if i <= j:
             return labels[i:j + 1]
-    if re.fullmatch(r"\d+", a) and re.fullmatch(r"\d+", b):
-        lo, hi = int(a), int(b)
-        if 0 <= hi - lo <= 60:
-            return [str(n) for n in range(lo, hi + 1)]
-    if "." in a and "." in b:
-        pa, pb = a.rsplit(".", 1), b.rsplit(".", 1)
-        if pa[0] == pb[0] and pa[1].isdigit() and pb[1].isdigit():
-            lo, hi = int(pa[1]), int(pb[1])
+    if a in own_labels and b in own_labels:
+        # generation is only for ranges over the citing
+        # instrument's own labels; a range whose ends are
+        # not its labels (a regulation citing its Act's
+        # "sections 27.1 to 27.9") records the two ends as
+        # cited, never invented middle labels
+        if re.fullmatch(r"\d+", a) and re.fullmatch(r"\d+", b):
+            lo, hi = int(a), int(b)
             if 0 <= hi - lo <= 60:
-                return [f"{pa[0]}.{n}" for n in range(lo, hi + 1)]
+                return [str(n) for n in range(lo, hi + 1)]
+        if "." in a and "." in b:
+            pa, pb = a.rsplit(".", 1), b.rsplit(".", 1)
+            if pa[0] == pb[0] and pa[1].isdigit() \
+                    and pb[1].isdigit():
+                lo, hi = int(pa[1]), int(pb[1])
+                if 0 <= hi - lo <= 60:
+                    return [f"{pa[0]}.{n}"
+                            for n in range(lo, hi + 1)]
     return [a, b]
 
 def resolve_named(name, name_index):
     return name_index.get(norm_name(name))
 
-def extract(record, kind, parent_desig, name_index, own_defs_text):
+def extract(record, kind, parent_desig, name_index, own_defs_text,
+            parent_title=None):
     """record: skparse output. kind: 'act' or 'reg'.
     parent_desig: the enabling Act's designation for a
     regulation (from the Table of Regulations), else None.
@@ -144,10 +163,23 @@ def extract(record, kind, parent_desig, name_index, own_defs_text):
         if m:
             d = resolve_named(m.group(1), name_index)
             if d:
-                act_target = d
+                if parent_title and d != parent_desig \
+                        and norm_name(m.group(1)) == \
+                        norm_name(parent_title):
+                    # the definition repeats the enabling Act's
+                    # name, and another Act carries the same name
+                    # (The Environmental Management and
+                    # Protection Act, 2002 and , 2010): the
+                    # enabling Act named in the Table of
+                    # Regulations governs, not the name index's
+                    # collision winner
+                    act_target = parent_desig
+                else:
+                    act_target = d
     internal, external, defrefs, table = [], [], [], []
 
-    def attribute(tail, site, last_ext, last_named=None):
+    def attribute(tail, site, last_ext, last_named=None,
+                  named_sent=None):
         """Decide where a numbered reference points from the
         text right after its list. Returns (class, target or
         None for internal-by-label, new last_ext)."""
@@ -175,10 +207,22 @@ def extract(record, kind, parent_desig, name_index, own_defs_text):
         if m:
             # "subsection 4.9(e) of the sponsorship agreement"
             # cites a clause of a named document, not a section
-            # of this instrument
-            return ("external", m.group(1).strip(), last_ext)
+            # of this instrument; "that" and "this" are
+            # canonicalized to "the" so one document is one
+            # target however it is pointed at
+            doc = m.group(1).strip()
+            doc = re.sub(r"^(?:that|this)\s+", "the ", doc)
+            return ("external", doc, last_ext)
         m = ATTR_ACT_RE.match(tail)
         if m:
+            if m.group(1).lower() == "that" and named_sent:
+                # "within the meaning of The Insurance Act ...
+                # section 8-55 of that Act": "that Act" is the
+                # Act named earlier in the same sentence, not
+                # this instrument or its enabling Act
+                tgt, resolved = named_sent
+                return ("external", tgt,
+                        tgt if resolved else last_ext)
             if kind == "reg":
                 if act_target:
                     return ("external", act_target, act_target)
@@ -198,6 +242,11 @@ def extract(record, kind, parent_desig, name_index, own_defs_text):
         if ATTR_THOSE_REGS_RE.match(tail):
             if last_named:
                 return ("external", last_named, last_named)
+            return ("skip", None, last_ext)
+        if ATTR_PREV_REGS_RE.match(tail):
+            # "sections 9 to 13 of the previous regulations"
+            # names the predecessor regulations, which are not
+            # this instrument and not in the index
             return ("skip", None, last_ext)
         if ATTR_REGS_RE.match(tail):
             return ("skip", None, last_ext)
@@ -220,17 +269,32 @@ def extract(record, kind, parent_desig, name_index, own_defs_text):
             defrefs.append((site, dm.group(1).strip()))
         for dm in DEF_AS_RE.finditer(joined):
             defrefs.append((site, dm.group(1).strip()))
+        amended_target = None
+        am = AMENDED_RE.search(joined)
+        if am and name_is_clean(am.group(1)):
+            amended_target = resolve_named(
+                am.group(1), name_index) or am.group(1).strip()
         last_ext = None
         for seg_lines, in_table in segments:
             text = re.sub(r"\s+", " ", "\n".join(seg_lines))
+            # a label split by a line break after its hyphen
+            # ("subsection 14- 23(3)") is one label
+            text = re.sub(r"(\d)-\s+(\d)", r"\1-\2", text)
+            quote_spans = []
+            if amended_target and "substituted" in text:
+                cut = text.find("substituted")
+                quote_spans = [
+                    (qm.start(), qm.end())
+                    for qm in re.finditer(r"“[^”]*”", text)
+                    if qm.start() > cut]
             mentions = []
             for mm in NAME_MENTION_RE.finditer(text):
                 if not name_is_clean(mm.group(2)):
                     continue
                 name = f"{mm.group(1)} {mm.group(2)}".strip()
-                mentions.append((mm.start(),
-                                 resolve_named(name, name_index)
-                                 or name))
+                d = resolve_named(name, name_index)
+                mentions.append((mm.start(), mm.end(),
+                                 d or name, bool(d)))
             pos = 0
             pending_ext = None
             while True:
@@ -244,7 +308,15 @@ def extract(record, kind, parent_desig, name_index, own_defs_text):
                 # the Criminal Code, including ...") governs
                 # the list items that follow it, until a new
                 # sentence starts without one
-                if "of the federal Act" in gap:
+                if kind == "reg" and act_target and \
+                        re.search(r"following provisions of "
+                                  r"(?:the|that|this) Act\b", gap):
+                    # "The following provisions of the Act
+                    # are prescribed: (a) section 199; ..."
+                    # in a regulation lists the enabling
+                    # Act's provisions, not its own
+                    pending_ext = act_target
+                elif "of the federal Act" in gap:
                     pending_ext = "the federal Act"
                 elif "Canadian Charter of Rights and Freedoms" \
                         in gap:
@@ -274,9 +346,12 @@ def extract(record, kind, parent_desig, name_index, own_defs_text):
                         if ". " in gap and len(gap) > 80:
                             pending_ext = None
                 last_named = None
-                for mpos, mtarget in mentions:
+                named_sent = None
+                for mpos, mend, mtarget, mres in mentions:
                     if mpos < m.start():
                         last_named = mtarget
+                        if ". " not in text[mend:m.start()]:
+                            named_sent = (mtarget, mres)
                     else:
                         break
                 labels = [m.group(2)]
@@ -301,6 +376,14 @@ def extract(record, kind, parent_desig, name_index, own_defs_text):
                         labels = labels[:-1] + rng
                         end += rm.end()
                         continue
+                    tm = TRAILING_SUB_RE.match(text[end:end + 14])
+                    if tm:
+                        # "(4)(a) of the Act": trailing bare
+                        # subdivisions of the label just cited;
+                        # consuming them lets a following
+                        # "of the Act" attribute the whole list
+                        end += tm.end()
+                        continue
                     break
                 if m.group(1).lower().startswith(
                         ("paragraph", "clause", "subclause",
@@ -312,9 +395,21 @@ def extract(record, kind, parent_desig, name_index, own_defs_text):
                     if om:
                         labels = [om.group(1)]
                         end += om.end()
+                    if re.match(r"^\s*of\s+Article\s+\d+",
+                                text[end:end + 40]):
+                        # "paragraph 2 of Article 68 of the
+                        # convention": the reference belongs
+                        # to the scheduled convention or
+                        # treaty, not to this instrument, and
+                        # is not recorded
+                        pos = end
+                        continue
+                before = text[max(0, m.start() - 110):m.start()]
+                before = before.rsplit(". ", 1)[-1]
                 if AMEND_INSTR_RE.search(text[m.start():end + 120]) \
                         or AMEND_BEFORE_RE.search(
-                            text[max(0, m.start() - 45):m.start()]):
+                            text[max(0, m.start() - 45):m.start()]) \
+                        or AMEND_AFTER_RE.search(before):
                     # a designator inside an amendment
                     # instruction ("in subsection 22(1) by
                     # striking out ...") instructs a change to
@@ -322,19 +417,39 @@ def extract(record, kind, parent_desig, name_index, own_defs_text):
                     # in this instrument's own voice
                     pos = end
                     continue
-                if "in Township" in text[end:end + 90] or \
+                clause_start = max(
+                    text.rfind("; ", 0, m.start()),
+                    text.rfind(". ", 0, m.start()))
+                clause_ends = [i for i in
+                               (text.find("; ", end),
+                                text.find(". ", end)) if i != -1]
+                clause_end = min(clause_ends) if clause_ends \
+                    else len(text)
+                if re.search(r"in (?:projected\s+)?Township\b",
+                             text[clause_start:clause_end]) or \
                         "quarter of" in \
                         text[max(0, m.start() - 25):m.start()]:
                     # a land description ("the northwest
-                    # quarter of section 29, in Township 53")
+                    # quarter of section 29, in Township 53";
+                    # "sections 7, 18 and 29 to 33 in
+                    # projected Township 68, in Range 26")
                     # names a survey section, not a provision
                     pos = end
                     continue
                 tail = text[end:end + 110]
                 cls, target, last_ext = attribute(tail, site, last_ext,
-                                                  last_named)
+                                                  last_named,
+                                                  named_sent)
                 if cls == "internal" and pending_ext:
                     cls, target = "external", pending_ext
+                if cls == "internal" and amended_target and \
+                        any(a <= m.start() < b
+                            for a, b in quote_spans):
+                    # a bare citation inside text quoted as a
+                    # substitution into another Act is that
+                    # Act's own cross-reference, not this
+                    # instrument's
+                    cls, target = "external", amended_target
                 for lab in labels:
                     if cls == "tableword":
                         # "section 4 of Table 2 of the Appendix"
@@ -343,7 +458,8 @@ def extract(record, kind, parent_desig, name_index, own_defs_text):
                                       f"{lab} of {target}"))
                         continue
                     if "-" in lab and "." not in lab and not hyphenated \
-                            and lab not in all_labels:
+                            and lab not in all_labels \
+                            and cls in ("internal", "sched"):
                         parts = lab.split("-")
                         if len(parts) == 2 and all(
                                 p.isdigit() for p in parts):

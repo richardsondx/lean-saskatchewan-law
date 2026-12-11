@@ -1,0 +1,7 @@
+# I-9.11 body:1
+
+1 If a person applying for insurance falsely describes the property to the prejudice of
+the insurer, or misrepresents or fraudulently omits to communicate any circumstance
+that is material to be made known to the insurer in order to enable it to judge the
+risk to be undertaken, the contract is void as to any property in relation to which the
+misrepresentation or omission is material.

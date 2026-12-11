@@ -1,0 +1,20 @@
+# H-0.021 body:6
+
+6(1) Where consent is required by this Act for the collection, use or disclosure of
+personal health information, the consent:
+(a) must relate to the purpose for which the information is required;
+(b) must be informed;
+(c) must be given voluntarily; and
+(d) must not be obtained through misrepresentation, fraud or coercion.
+(2) A consent to the collection, use or disclosure of personal health information is
+informed if the individual who gives the consent is provided with the information
+that a reasonable person in the same circumstances would require in order to make
+a decision about the collection, use or disclosure of personal health information.
+(3) A consent may be given that is effective for a limited period.
+(4) Consent may be express or implied unless otherwise provided.
+(5) An express consent need not be in writing.
+(6) A trustee, other than the trustee who obtained the consent, may act in
+accordance with an express consent in writing or a record of an express consent
+having been given without verifying that the consent meets the requirements of
+subsection (1) unless the trustee who intends to act has reason to believe that the
+consent does not meet those requirements.

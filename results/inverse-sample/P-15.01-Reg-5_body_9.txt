@@ -1,0 +1,14 @@
+# P-15.01 Reg 5 body:9
+
+9(1) A conditional offer of employment to an applicant is to be conditional on the
+successful completion by an applicant of:
+(a) a medical examination administered by a qualified medical practitioner
+pursuant to the medical examination for police officers; and
+(b) subject to a medical reason that would bar an applicant from undergoing
+a job related physical test administered by the police service, of a physical test
+administered by the police service.
+(2) The results of the medical examination pursuant to clause (1)(a) are to be
+recorded on Form 4.
+(3) The results of the physical test pursuant to clause (1)(b) are to be recorded on
+Form 3.
+8 Nov 91 cP-15.01 Reg 5 s9.

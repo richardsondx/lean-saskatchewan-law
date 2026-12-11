@@ -1,0 +1,23 @@
+# c 19 (2023) body:7-1
+
+7-1(1)   No person shall:
+(a) make a false statement or provide false information to the minister, the
+Director, the ministry or any person acting on behalf of the minister or Director;
+(b) omit to state a fact that is required to be stated or that is necessary to
+make a statement not misleading in light of the circumstances in which it was
+made to the minister, the Director, the ministry or any person acting on behalf
+of the minister or Director;
+(c) resist, obstruct, hinder, interfere with or make false or misleading
+statements to an inspector or person lawfully accompanying the inspector who
+is carrying out duties pursuant to this Act or the regulations; or
+(d) contravene any provision of this Act or the regulations or an order made
+pursuant to this Act or the regulations.
+(2) Subject to subsection (3), every person who contravenes a provision of this
+Act, the regulations or an order made pursuant to this Act for which no penalty is
+otherwise provided, is guilty of an offence and liable on summary conviction to a
+fine of not more than $250,000.
+(3) If a corporation commits an offence pursuant to this Act or the regulations, any
+officer or director of the corporation who directed, authorized, assented to, acquiesced
+in or participated in the commission of the offence is guilty of the offence and liable
+on summary conviction to the penalties provided for the offence whether or not the
+corporation has been prosecuted or convicted.

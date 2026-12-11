@@ -1,0 +1,14 @@
+# C-50.2 Reg 31 body:8-4
+
+8-4(1) Subject to these regulations and unless otherwise specifically stated in
+the exploration licence, an exploration licence grants to the holder the exclusive
+right to:
+(a) search, dig, bore and drill for oil and natural gas or oil sands, as the
+case may be, within the lands covered by the exploration licence; and
+(b) win, get, recover, extract, procure, carry away, dispose of and sell the
+oil and natural gas or oil sands products found within the lands covered
+by the exploration licence.
+(2) During the term of the exploration licence, no holder of an exploration
+licence shall fail to comply with the terms and conditions:
+(a)   set out in this Part; and
+(b)   of the exploration licence.

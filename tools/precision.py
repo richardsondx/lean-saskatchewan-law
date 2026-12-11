@@ -13,7 +13,7 @@ file alone.
 import csv, json, os, random, sys
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
-SEED = 20270311
+SEED = 20270361
 N = 200
 
 def main():

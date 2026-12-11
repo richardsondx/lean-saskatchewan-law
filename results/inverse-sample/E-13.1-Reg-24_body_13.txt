@@ -1,0 +1,12 @@
+# E-13.1 Reg 24 body:13
+
+13(1) If the minister receives a request from any person for a copy of any of the
+following records and considers it appropriate and in the public interest to do so,
+the minister may, on any terms that the minister considers appropriate, provide a
+copy of the record to that person:
+(a) the names of eligible facilities for which eligible workers have made
+applications;
+(b) the number of applications that have been made by workers in each
+eligible facility;
+(c) the total number of applications that have been approved.
+(2) The names of individual applicants are not to be disclosed.

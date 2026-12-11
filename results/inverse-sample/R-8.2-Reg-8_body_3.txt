@@ -1,0 +1,18 @@
+# R-8.2 Reg 8 body:3
+
+3 If the annual reported income of a person is to be used in a year for the
+purposes of these regulations, the annual reported income is the income of the
+person for the preceding year based on:
+(a) the person’s total income as reported on line 15000 of the return of income
+for that preceding year pursuant to the Income Tax Act (Canada), minus the
+amount, if any, of the person’s deduction for the elected split-pension amount
+as reported on line 21000 of that return;
+(b) with the consent of the person or a person having authority to give
+consent on behalf of the person, information obtained directly from a
+department, ministry or agency of a government that provides income to
+the person; or
+(c) documents supplied by or on behalf of the person that are sufficient, in
+the opinion of a person designated by the deputy minister of the ministry
+for the purposes of this section, to establish the amount of the person’s
+income for that preceding year.
+69/2021 s3.

@@ -1,0 +1,5 @@
+# A-15.21 Reg 12 body:13
+
+13 The board shall establish and maintain:
+(a) a conflict of interest policy for the directors; and
+(b) a policy respecting a code of conduct for the directors.

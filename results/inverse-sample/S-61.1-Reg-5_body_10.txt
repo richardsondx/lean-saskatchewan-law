@@ -1,0 +1,12 @@
+# S-61.1 Reg 5 body:10
+
+10 The minister may exempt a student from any requirement set out in these
+regulations where, in the opinion of the minister:
+(a) one or more of the following applies:
+(i) the non-compliance is due to a factor beyond the control of the student;
+(ii) the non-compliance is with respect to a minor detail;
+(iii) the student has proposed other conditions that meet or exceed the
+conditions with respect to which there is non-compliance;
+(b) the student is mainly in compliance with the requirements of these
+regulations; and
+(c) it is not contrary to the public interest to grant the exemption.

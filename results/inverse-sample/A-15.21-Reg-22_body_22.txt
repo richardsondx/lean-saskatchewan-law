@@ -1,0 +1,16 @@
+# A-15.21 Reg 22 body:22
+
+22    Every applicant for a producer licence or a renewal of a producer licence shall:
+(a) apply to the board in the form provided by the board;
+(b) provide the board with:
+(i) an address, telephone number and any fax number or email address
+at which the applicant can be contacted;
+(ii) the following information for each production unit at which the
+applicant wishes to operate:
+(A) the legal land description for the land on which the production
+unit is located;
+(B) a site plan for the production unit; and
+(iii) any other information or material that the board may reasonably
+require;
+(c) submit to the board any fees required pursuant to a board order; and
+(d) satisfy any other criteria set out in an order of the board.

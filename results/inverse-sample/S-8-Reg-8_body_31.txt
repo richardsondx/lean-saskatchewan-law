@@ -1,0 +1,14 @@
+# S-8 Reg 8 body:31
+
+31(1) The DHS benefit will be paid to a client with respect to the month in which
+an application is made, as calculated pursuant to subsection 29(1), and thereafter
+on a monthly basis, as recalculated pursuant to subsection 29(2), while the client
+remains eligible.
+(2) Subject to subsection (3), the DHS benefit will be paid to a client only by direct
+deposit to an account of the client with a financial institution.
+(3) A program manager may approve payment directly by cheque to a client:
+(a) where the client is unable to obtain an account with a chartered bank,
+trust company or credit union; or
+(b) in other exceptional circumstances where the program manager considers
+it appropriate to do so.
+(4) A written statement of benefits will be provided to a client on request.

@@ -1,0 +1,14 @@
+# A-15.21 Reg 10 body:34
+
+34(1) The returning officer shall:
+(a) retain the following in the returning officer’s possession:
+(i) the original nominations made pursuant to clause 27(3)(a);
+(ii) the original candidate profiles submitted pursuant to clause 27(3)(c);
+(iii) the ballots; and
+(b) not destroy any nomination, candidate profile, ballot or other record
+respecting an election of directors until 35 days after the annual general
+meeting of registered producers at which the results of the election were
+declared.
+(2) If a registered producer submits a written objection to the council pursuant to
+section 34.1, the period mentioned in clause (1)(b) is extended until the challenge
+has been determined.

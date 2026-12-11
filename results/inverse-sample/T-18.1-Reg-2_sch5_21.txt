@@ -1,0 +1,3 @@
+# T-18.1 Reg 2 sch5:21
+
+21     Displaying an unauthorized licence plate             192(3)            1

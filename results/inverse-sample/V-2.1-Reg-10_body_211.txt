@@ -1,0 +1,12 @@
+# V-2.1 Reg 10 body:211
+
+211 A tow dolly being towed empty, or a combination consisting of a tow dolly and
+a towed vehicle, shall have two tail lamps that:
+(a) are located at the rear of the combination between 380 millimetres
+and 1830 millimetres above the road surface;
+(b) are positioned as far apart as practicable;
+(c) emit a red light that is visible from a distance of at least 150 metres
+to the rear;
+(d) are activated by the headlamp control of the towing vehicle.
+4 Sep 87 cV-2.1 Reg 10 s211; 19 May 2017 SR
+42/2017 s59.

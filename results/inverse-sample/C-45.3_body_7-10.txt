@@ -1,0 +1,24 @@
+# C-45.3 body:7-10
+
+7-10(1) If the bylaws provide, no investment shares of any class shall be issued
+unless the investment shares have first been offered to the persons holding
+investment shares of that class, and those persons have a pre-emptive right to acquire
+the offered investment shares in proportion to their holdings of the investment
+shares of that class, at the price and on the terms that those investment shares are
+to be offered to others.
+(2) Notwithstanding the existence of a pre-emptive right, a holder of investment
+shares has no pre-emptive right with respect to investment shares that are to be
+issued:
+(a)   for a consideration other than money;
+(b)   as a share dividend; or
+(c) pursuant to the exercise of conversion privileges, options or rights
+previously granted by SaskCentral.
+(3) Notwithstanding the existence of a pre-emptive right, a holder of investment
+shares has no pre-emptive right with respect to investment shares to be issued if:
+(a) the issue of investment shares to the holder is prohibited by this Act or
+the regulations; or
+(b) to the knowledge of the board, the offer of investment shares to a holder of
+investment shares whose recorded address is in a country other than Canada
+ought not to be made unless the appropriate authority in that country is
+provided with information in addition to that submitted to the members of
+SaskCentral at the last annual meeting.

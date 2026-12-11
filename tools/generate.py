@@ -161,6 +161,7 @@ def main():
         for alias in e.get("aliases", []):
             name_index[skrefs.norm_name(alias)] = e["designation"]
 
+    titles = {e["designation"]: e["title"] for e in entries}
     parsed, excluded = [], []
     for e in entries:
         path = os.path.join(SRC, "docs", e["file"])
@@ -171,7 +172,8 @@ def main():
             continue
         defs_text = "\n".join(s["text"] for s in rec["sections"])
         refs = skrefs.extract(rec, e["kind"], e.get("parent"),
-                              name_index, defs_text)
+                              name_index, defs_text,
+                              titles.get(e.get("parent")))
         ids = [(s["ctx"], s["label"]) for s in rec["sections"]]
         ins = {"chapter": e["designation"], "title": e["title"],
                "kind": e["kind"],

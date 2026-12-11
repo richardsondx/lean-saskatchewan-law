@@ -1,0 +1,35 @@
+# P-26.2 Reg 3 body:6-1
+
+6-1(1) On a date determined by the minister, every operator shall prepare and
+submit to the minister an annual report of the private vocational school’s operation
+for the previous reporting year.
+(2) The report submitted pursuant to subsection (1) must contain the following
+information with respect to each student enrolled in a course or program for the
+previous reporting year:
+(a) the student’s:
+(i) full name;
+(ii)   gender;
+(iii) date of birth;
+(iv) permanent address;
+(v) telephone number; and
+(vi) email address;
+(b) the courses or programs enrolled in;
+(c) the enrolment date for each course or program;
+(d) the completion or discontinuance date for each course or program;
+(e) the academic or equivalent qualifications of the student at the time of
+enrolment for each course or program;
+(f) any other information required by the minister.
+(3) In addition to the information mentioned in subsection (2), the report submitted
+pursuant to subsection (1) is to contain information respecting the number of
+students in the course or program who fall into the following categories:
+(a) students who have completed, have withdrawn or have been discontinued
+from the course or program and have not received a diploma or certificate;
+(b) students who have completed the course or program and have received
+a diploma or certificate;
+(c) students who have completed the course or program and who are employed
+in a vocation related to the course or program.
+(4)   Every operator of a private vocational school shall provide to the minister:
+(a) within 120 days after the end of the school’s fiscal year, a copy of the
+school’s financial statements for the previous fiscal year; and
+(b) any other information, in a form satisfactory to the minister, that the
+minister may request.

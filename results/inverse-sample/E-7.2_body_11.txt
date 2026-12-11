@@ -1,0 +1,64 @@
+# E-7.2 body:11
+
+11(1) On the recommendation of the director, the minister may suspend a licence
+for cause and for any period that he considers necessary.
+(2)   Where:
+(a) a person’s licence is suspended; and
+(b) in the opinion of the minister, the period between the date of suspension
+of the licence and the date of its expiry is not sufficient for the purposes of
+subsection (1);
+the minister may prescribe a further period during which the director may refuse
+pursuant to clause 10(d) to issue a licence to that person.
+(3) Without limiting the general power of suspension conferred by
+subsection (1):
+(a) the holder of a contractor’s licence, a limited contractor’s licence or a
+restricted contractor’s licence who fails to:
+(i) comply with this Act, the regulations, The Electrical Inspection
+Act, 1993, the regulations made pursuant to that Act or any municipal
+bylaw relating to the work of contractors;
+(ii) comply with the requirements of a permit issued pursuant to The
+Electrical Inspection Act, 1993;
+(iii) rectify defective electrical installations as required by an inspector
+pursuant to The Electrical Inspection Act, 1993; or
+(iv) pay any fee required by this Act, the regulations, The Electrical
+Inspection Act, 1993 or the regulations made pursuant to that Act; or
+(b) a journeyman who:
+(i) performs, or has a person under his supervision who performs,
+consistently poor work of electrical installation;
+(ii) engages in the business of a contractor, or advertises or holds himself
+out as a contractor, without holding a valid and subsisting contractor’s
+licence; or
+(iii) where he holds a restricted journeyman’s licence, performs any work
+of electrical installation other than that specified in the licence;
+may have his licence suspended.
+(4) A licence may be revoked by the director where:
+(a) the licence has been suspended twice;
+(b) the licence was issued in error;
+(c) the licensee makes a misleading or erroneous statement on a material
+point in his application for the licence;
+(d) it is a contractor’s licence, a restricted contractor’s licence or a limited
+contractor’s licence and the holder uses it for an improper or fraudulent purpose;
+(e) it is a contractor’s licence and the holder no longer holds a journeyman’s
+licence or employs at least one individual who:
+(i) has held a journeyman’s licence for two years; and
+(ii) is not employed by any licence holder, other than the holder of a
+supply house licence;
+(f) it is a restricted contractor’s licence and the holder no longer holds a
+restricted journeyman’s licence or employs at least one individual who:
+(i) holds a restricted journeyman’s licence; and
+(ii) is not employed by any licence holder, other than the holder of a
+supply house licence;
+(g) it is a contractor’s licence, restricted contractor’s licence or limited
+contractor’s licence and the holder is a journeyman who is employed by or
+commences employment with a contractor or employer;
+(h) it is a contractor’s licence, restricted contractor’s licence or limited
+contractor’s licence and the holder no longer holds a valid, prescribed guarantee
+bond;
+(i) it is a restricted contractor’s licence and the holder commences employment
+with a contractor, restricted contractor or employer;
+(j) it is an employer’s licence and the holder no longer employs at least one
+journeyman who is not employed by any other holder of a licence, other than
+the holder of a supply house licence;
+(k) it is a supply house licence and the holder fails to sell only approved
+electrical equipment.
+1988-89, c E-7.2, s 11; 1993, c E-6.3, s 39; 2020,

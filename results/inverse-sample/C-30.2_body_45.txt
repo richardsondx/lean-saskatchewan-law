@@ -1,0 +1,23 @@
+# C-30.2 body:45
+
+45(1) Subject to subsection (2) and the regulations, this Part applies to consumer
+contracts.
+(2) This Part does not apply to:
+(a) any goods, services or businesses or category of goods, services or
+businesses exempted by the regulations;
+(b) any consumer contract or category of consumer contract exempted by the
+regulations;
+(c) any of the following contracts in existence on or before October 15, 2007,
+unless that contract was extended or renewed after October 15, 2007 and
+remains in existence on the day on which this section comes into force:
+(i) a future performance contract;
+(ii) a personal development services contract;
+(iii) a remote contract;
+(iv) a travel club contract;
+(d) any personal development services contract if the supplier is:
+(i)    a non-profit corporation or a co-operative;
+(ii) a private club that is primarily owned by its members; or
+(iii) funded or run by a charitable or municipal organization or by the
+Government of Saskatchewan or any of its agencies; or
+(e) any consumer contract for which the total consideration paid by a consumer
+to enter into the contract does not exceed the prescribed amount.

@@ -1,0 +1,13 @@
+# c 33 (2021) body:12
+
+12 Subsection 47(1) of The Revenue and Financial Services Act is amended:
+(a)   by adding the following subclause after subclause (a)(vi):
+“(vii) a person required to collect and remit taxes to the minister
+pursuant to The Vapour Products Tax Act ”;
+(b)   in clause (e):
+(i)   by adding the following subclause after subclause (xi):
+“(xii) The Vapour Products Tax Act ”; and
+(ii) in the portion following subclause (xii) by striking out
+“to (xi)” and substituting “to (xii)”; and
+(c)   by adding the following subclause after subclause (g)(ix):
+“(x) a consumer or user as defined in The Vapour Products Tax Act ”.

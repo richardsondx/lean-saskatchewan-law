@@ -1,0 +1,9 @@
+# O-2 body:59.2
+
+59.2 In any prosecution of a person for an offence pursuant to this Act, the
+regulations or an order made pursuant to this Act, it is sufficient proof of the offence
+to establish, in the absence of any evidence that the offence was committed without
+the person’s knowledge, that it was committed by an employee, helper or agent of
+the person, whether or not the employee, helper or agent:
+(a) is identified; or
+(b) has been prosecuted or convicted for the offence.

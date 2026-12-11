@@ -1,0 +1,77 @@
+# C-11.1 body:87.1
+
+87.1(1)   In this section:
+(a) “reprisal” means any of the following measures taken against a city
+employee who has acted pursuant to any of clauses (2)(a) to (c):
+(i) a dismissal, layoff, suspension, demotion or transfer, discontinuation
+or elimination of a job, change of a job location, reduction in wages, change
+in hours of work or reprimand;
+(ii) any measure, other than one mentioned in subclause (i), that
+adversely affects the city employee’s employment or working conditions
+or hinders the performance of that person’s duties;
+(iii) a threat to take any of the measures mentioned in subclause (i) or (ii);
+(iv) a discriminatory action as defined in The Saskatchewan Employment
+Act;
+(b) “wrongdoing” includes any of the following committed by a council,
+member of council or city employee:
+(i) a contravention of an Act, a regulation made pursuant to an Act, an
+Act of the Parliament of Canada or a regulation made pursuant to an Act
+of the Parliament of Canada;
+(ii) a contravention of any city bylaw or policy;
+(iii) a contravention of the code of ethics, rules of conduct or procedures
+applicable to every member of council imposed by this and any other Act
+and by council;
+(iv) an act or omission that creates:
+(A) substantial and specific danger to life, health or safety of
+persons; or
+(B) a substantial and specific danger to the environment;
+(v) gross mismanagement of public funds or a public asset;
+(vi) knowingly directing or counselling someone to commit a
+contravention, an act or an omission mentioned in subclauses (i) to (v).
+(2) No person shall take or direct a reprisal against a city employee because the
+employee has, in good faith:
+(a) sought advice about making a disclosure of wrongdoing from or made a
+disclosure of wrongdoing to any of the following:
+(i) any person designated by the city in its employee code of conduct or
+otherwise to deal with the disclosure of wrongdoing;
+(ii) any person directly or indirectly responsible for supervising the
+employee;
+(iii) Repealed. 2026, c 25, s 2-11.
+(iv) any person responsible for enforcing employment standards
+or occupational health and safety standards in accordance with The
+Saskatchewan Employment Act;
+(v) any person designated by the minister pursuant to this or any Act
+with respect to a matter within that person’s power to review, audit,
+inspect or investigate;
+(vi) any person whose duties include enforcement of another Act or Act of
+the Parliament of Canada with respect to an offence within that person’s
+power to investigate;
+(vii) any member of a police or law enforcement agency with respect to
+an offence within its power to investigate;
+(a.1) brought a complaint to the Ombudsman regarding a wrongdoing,
+whether or not the Ombudsman has the power to investigate pursuant to The
+Ombudsman Act, 2012;
+(a.2) brought a complaint to the Information and Privacy Commissioner
+regarding a wrongdoing, whether or not the Information and Privacy
+Commissioner has the power to investigate pursuant to The Local Authority
+Freedom of Information and Protection of Privacy Act.
+(b) participated in a review or investigation of a wrongdoing; or
+(c) declined to participate in a wrongdoing.
+(3) Every person who contravenes subsection (2) is guilty of an offence and liable
+on summary conviction to:
+(a) in the case of an individual, a fine of not more than $10,000, or
+imprisonment for not more than 1 year, or to both;
+(b) in the case of a corporation, a fine of not more than $25,000; and
+(c) in the case of a continuing offence by an individual or a corporation, to
+a maximum daily fine of not more than $2,500 for each day or part of a day
+during which the offence continues.
+(4) A member of council who knowingly votes for a resolution authorizing any of
+the measures or actions in clause (1)(a) is subject to liability in accordance with
+clause (3)(a).
+(5) Nothing in this section shall be construed to limit any right that any city
+employee may have pursuant to this Act, any other Act or city bylaws or policies:
+(a) to disclose information about wrongdoing to a lawful authority; or
+(b) to seek protection from reprisal as a result of the disclosure.
+(6) Nothing in this section shall be construed to provide protection for a city
+employee for that person’s wrongdoing, and that person is subject to appropriate
+disciplinary action.

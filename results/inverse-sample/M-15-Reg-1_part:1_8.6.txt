@@ -1,0 +1,6 @@
+# M-15 Reg 1 part:1:8.6
+
+8.6 A producer who acquires additional total production quota during a quota
+period may use the full amount of any unused portion of the acquired total
+production quota in that quota period.
+29 Aug 86 SR 87/86 s6.

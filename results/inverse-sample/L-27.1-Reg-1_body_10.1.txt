@@ -1,0 +1,24 @@
+# L-27.1 Reg 1 body:10.1
+
+10.1(1) For the purposes of clause 28(2)(s) of the Act, personal information may
+be disclosed in accordance with an information sharing agreement entered into
+pursuant to The Freedom of Information and Protection of Privacy Regulations or
+The Health Information Protection Regulations to a party involved in delivering a
+common or integrated service as defined in those regulations for the purposes of
+assessing, planning or delivering the common or integrated service.
+(2) Notwithstanding section 11, consent to the use and disclosure of personal
+information for the purposes of receiving a common or integrated service mentioned
+in subsection (1) is not required to be in writing if:
+(a) the individual providing consent is informed of the anticipated uses and
+disclosures of the individual’s personal information; and
+(b)   either:
+(i) the person who obtains the consent records the following information
+and signs the record:
+(A) the date that consent was obtained;
+(B) the manner by which consent was obtained, whether the
+consent was obtained in person, by way of telephone or otherwise;
+(C) the anticipated uses and disclosures of personal information
+with respect to which the individual provided consent;
+(D) any restrictions on the consent that the individual provided; or
+(ii) consent to the disclosure was obtained pursuant to any other Act or
+regulation that does not require the consent to be in writing.

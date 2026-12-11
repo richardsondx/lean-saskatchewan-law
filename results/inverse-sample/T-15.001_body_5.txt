@@ -1,0 +1,17 @@
+# T-15.001 body:5
+
+5(1) If a recipient, other than a consumer, pays tax on tobacco and later sells or
+disposes of the tobacco, the recipient shall recover the tax paid from the person who
+received the tobacco.
+(2) The minister may provide a credit or refund for all or part of the tax paid by a
+recipient on tobacco where the minister is satisfied that:
+(a) the recipient paid the tax; and
+(b) one of the following circumstances has occurred:
+(i) the tobacco was exported on a permanent basis from Saskatchewan;
+(ii) the tobacco was stolen or destroyed.
+(3) The minister may refund all or part of the tax paid by a recipient on tobacco
+where the minister is satisfied that:
+(a) the recipient paid the tax; and
+(b) the tobacco was sold to prescribed persons in the prescribed circumstances.
+(4) No recipient shall recover any tax pursuant to this section, and no tax credit
+or refund may be provided pursuant to this section, on unmarked tobacco.

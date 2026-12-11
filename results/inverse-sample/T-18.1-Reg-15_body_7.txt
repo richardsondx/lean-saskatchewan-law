@@ -1,0 +1,44 @@
+# T-18.1 Reg 15 body:7
+
+7(1) A freight transporter shall issue or cause to be issued a bill of lading at the
+time the person whose goods are being hauled accepts each shipment of freight for
+transportation on a commercial vehicle.
+(2) A bill of lading mentioned in subsection (1) must contain at least the following
+information:
+(a) the name of the freight transporter;
+(b) the name of the shipper;
+(c) the name of the place where the freight was accepted for transportation;
+(d) the name of the consignee;
+(e)     the name of the place where the freight is to be delivered;
+(f) a list showing the nature of the contents of each container in the shipment
+and the gross weight of each container and its contents;
+(g) the name and business address of any other freight transporter who will
+participate in the movement of the freight to its point of delivery;
+(h)     the amount of any fuel surcharge charged.
+(3)   A bill of lading issued in accordance with subsection (1) must consist of:
+(a) an original bill of lading to be retained by the freight transporter;
+(b) a duplicate original of the bill of lading that must be kept in the possession
+of the driver of the commercial vehicle while the freight is being carried on
+the vehicle;
+(c) a duplicate original of the bill of lading that must be:
+(i) retained by the shipper if the shipper requests a copy of it; or
+(ii) delivered to the consignee.
+(4) A bill of lading must be signed both by the shipper and the freight transporter
+as being a correct itemized list of goods in the shipment and as an acceptance of all
+terms and conditions contained in it.
+(5) No person shall sign a bill of lading knowing the information contained in it
+to be false.
+(6) If a bill of lading issued by a freight transporter is produced by mechanical
+means, or by electronic means within the meaning of The Electronic Information
+and Documents Act, 2000, the mechanical or electronic signature of the shipper or
+the shipper’s duly authorized agent or representative has the same effect as the
+signature required pursuant to subsection (4).
+(7) On the demand of a peace officer, the driver of the commercial vehicle carrying
+the freight shall produce for inspection:
+(a) the duplicate original of the bills of lading in the driver’s possession for
+the freight; or
+(b) any other document respecting the freight that contains the bill of lading
+number and all the information required to be included in a bill of lading
+pursuant to subsection (2).
+4 Jly 2014 cT-18.1 Reg 15 s7; 14 May 2021 SR
+49/2021 s6.

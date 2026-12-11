@@ -1,0 +1,41 @@
+# P-6.001 body:32
+
+32(1) A member may make a transfer, in the manner and to the extent prescribed,
+of the whole of the commuted value of the member’s pension with respect to his or
+her membership in accordance with subsection (2) where:
+(a) the member terminates his or her membership in the plan, or the plan
+is terminated;
+(i) on or after January 1, 1993 or any earlier day that the plan may
+provide;
+(ii) while the member is employed in Saskatchewan; and
+(iii) before the earliest day on which the member could receive a pension
+pursuant to the plan; and
+(b) an entitlement to receive a pension has vested in the member.
+(2) The transfer mentioned in subsection (1) may be made to:
+(a) another plan that permits the transfer, if any payment from the other
+plan is a payment that would otherwise be required by this Act;
+(b) a prescribed RRSP;
+(c) an insurance company to purchase a deferred pension that is not
+commutable and that will not commence earlier than the earliest day on which
+the pension could have commenced pursuant to the plan;
+(c.1) a pooled registered pension plan within the meaning of The Pooled
+Registered Pension Plans (Saskatchewan) Act; or
+(d) any other prescribed retirement plan that is registered pursuant to the
+Income Tax Act (Canada).
+(2.1) If a member elects to make a transfer pursuant to subsection (1) to a pooled
+registered pension plan within the meaning of The Pooled Registered Pension Plans
+(Saskatchewan) Act and that member has a spouse, no transfer shall be made unless
+the member’s spouse waives his or her entitlement to a pension that complies with
+section 34 by delivering a written and signed waiver in the prescribed form to the
+administrator before the transfer.
+(3) Where the member does not elect to make a transfer pursuant to sub-
+section (1), the administrator may make a transfer of the whole of the commuted
+value of the member’s pension to an insurance company to purchase a deferred
+pension in accordance with clause (2)(c).
+(4) No transfer shall be made pursuant to subsection (3) until:
+(a) a period of 90 days after the member terminates membership in the plan
+expires; and
+(b) the administrator provides the member with written notice of his or her
+intention to make the transfer.
+(5) On making a transfer pursuant to this section, a member is not entitled to any
+further benefits with respect to his or her membership before the transfer.

@@ -1,0 +1,42 @@
+# M-36.1 Reg 1 body:12.1
+
+12.1(1) For the purposes of section 12, the amount C to be paid to the municipality
+must be calculated for the summer haul period in accordance with the following
+formula:
+C = R x D x T x N
+where:
+C is the amount of compensation;
+R is the regional rate per tonne of load per kilometre calculated in accordance
+with subsection (2);
+D is the distance hauled;
+T is the tonnes transported; and
+N is the number of times that the bulk haul is carried out during the summer
+haul period over the period of the agreement.
+(2) For the purposes of subsection (1 ), the amount R for each region must be
+calculated in accordance with the following formula:
+(
+A x B
+R =
+C   ÷ D  )
+where:
+R is the regional rate for each region;
+A is the sum of the audited total transportation services expenditures for a
+fiscal year of each rural municipality in the region averaged over two years;
+B is the percentage of road damage attributed to truck traffic on rural municipal
+roads as determined by the Ministry of Highways;
+C is the sum of annual truck vehicle-kilometres based on rural municipal truck
+traffic counts for each municipality in the region averaged over two years as
+determined by the Ministry of Highways; and
+D is the average truck payload in tonnes as determined by the Ministry of
+Highways.
+(3) For the purposes of subsection (1 ), a hauler shall provide the municipality
+with the following information:
+(a) the distance hauled in kilometres;
+(b) the amount of material transported in tonnes per bulk haul; and
+(c) the number of bulk hauls carried out.
+(4) The regional rates calculated in accordance with subsection (2) may be
+recalculated in accordance with that section on or before every second January 1
+following the coming into force of these regulations.
+(5) The minister may cause the regional rates calculated in accordance with
+subsection (2) to be made public in any manner that the minister considers
+appropriate, including publishing them on the ministry's website.

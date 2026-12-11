@@ -1,0 +1,4 @@
+# C-26.1 Reg 2 body:22
+
+22 A declaration required pursuant to subsection 5.2(2) or 16(3) of the Act must
+be in Form J.

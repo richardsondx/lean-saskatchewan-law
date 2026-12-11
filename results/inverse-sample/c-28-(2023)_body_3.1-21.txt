@@ -1,0 +1,10 @@
+# c 28 (2023) body:3.1-21
+
+3.1-21(1)   At any time during the term of the members of a commission:
+(a) the minister and the representative may make a joint request to the
+commission to amend a commission regulation; and
+(b) the commission may amend the commission regulation in accordance
+with that joint request or in any other manner that it considers appropriate.
+(2) An amending regulation made pursuant to subsection (1) may be made
+retroactive to a day not earlier than the day on which the regulation being amended
+came into force or was deemed to have come into force.

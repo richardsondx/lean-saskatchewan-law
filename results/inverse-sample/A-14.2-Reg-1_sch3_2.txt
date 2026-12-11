@@ -1,0 +1,50 @@
+# A-14.2 Reg 1 sch3:2
+
+2   INDEMNITY PAYMENTS
+(a) If the farmer’s seeded acreage is less than or equal to the farmer’s eligible
+acreage for the crop year, any indemnity payment payable to the farmer shall be
+the amount calculated as the farmer’s Aggregate Payment.
+(b) If the farmer’s seeded acreage exceeds the farmer’s eligible acreage for the crop
+year, any indemnity payment payable to the farmer shall be prorated and shall be
+the amount calculated as:
+Aggregate Payment  x  Prorata Factor
+(c) For the purpose of calculating any indemnity payment, the following terms
+have the meanings set forth below:
+(i) “Aggregate Payment” means, with respect to any crop year, the sum of
+all of the farmer’s Crop Payments for that crop year;
+(ii) “Crop Payment” means, for each eligible crop in each risk area, the
+amount, as determined by the corporation to be payable to the farmer for the
+crop year for that eligible crop in that risk area, that is calculated as:
+=       Insured Crop Acreage
+x
+Crop Payment    =              Risk Area Acreage Payment
+x
+Long Term Individual Yield
+Long Term Risk Area Yield;
+(iii) “Insured Crop Acreage” means the number of acres operated in the
+risk area by the farmer that are seeded to the eligible crop for the crop year,
+as determined by the corporation;
+(iv) “Risk Area Acreage Payment” means the projected average revenue
+loss per acre with respect to all eligible crops in the risk area for the crop year
+that is calculated as:
+Risk Area Acreage Payment          =    Risk Area Shortfall
+Risk Area Seeded Acreage;
+(v) “Risk Area Shortfall” means the sum of all of the Risk Area Crop
+Shortfalls that are calculated for all eligible crops grown in the risk area for
+the crop year;
+(vi) “Risk Area Crop Shortfall” means, for each eligible crop grown in the
+risk area, the projected revenue loss for the crop year for the risk area with
+respect to the eligible crop and is any positive or negative amount calculated as:
+= Risk Area Crop Seeded Acreage
+x
+Risk Area Crop Shortfall         =       Long Term Risk Area Yield
+x
+(70% x IMAP) - Market Price;
+(vii) “Risk Area Crop Seeded Acreage” means the total number of acres
+in the risk area that are operated by farmers and are seeded to the eligible
+crop, as determined by the corporation;
+(viii) “Market Price” means the market price for the eligible crop as
+determined by the corporation pursuant to the GRIP Agreement;
+(ix) “Risk Area Seeded Acreage” means the total number of acres in the
+risk area that are operated by farmers and are seeded to eligible crops, as
+determined by the corporation.

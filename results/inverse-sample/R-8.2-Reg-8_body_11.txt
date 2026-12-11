@@ -1,0 +1,16 @@
+# R-8.2 Reg 8 body:11
+
+11(1) In this section, “full cost of care” means the full cost of providing services
+to a resident for a month, as reasonably estimated by the operator of the special-care
+home in which the services are provided.
+(2) A resident’s monthly charge is the full cost of care if:
+(a) the resident is receiving financial assistance from a program administered
+by Indigenous and Northern Affairs Canada or by a band as defined in the
+Indian Act (Canada);
+(b) the resident is receiving Level 1 care;
+(c) the cost of the resident’s care is covered by compensation paid pursuant
+to The Workers’ Compensation Act, 2013; or
+(d) the resident is not a Canadian citizen or a permanent resident and is not
+entitled to be issued a Saskatchewan Health Services Card.
+(3)   Repealed. 4 Jne 2021 SR 69/2021 s4.
+69/2021 s4.

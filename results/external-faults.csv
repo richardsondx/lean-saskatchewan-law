@@ -1,5 +1,5 @@
 instrument,site,target
-A-3.1,body:65,"The Interpretation Act, 1995"
+A-3.1,body:64,"The Interpretation Act, 1995"
 c 3 (2021),body:2,the federal Act
 c 3 (2021),body:4,the federal Act
 A-4.1,body:2,The King’s Bench Act
@@ -8,6 +8,7 @@ A-5.4,body:26,The Regional Health Services Act
 A-8.1,body:30.2,the Bank Act (Canada)
 A-10,body:54.2,"The Agricultural Implements Amendment Act, 2017"
 c 2 (2022),body:13-9,The Animal Production Act
+A-24.1,body:2,"The Children’s Law Act, 2020"
 A-26.11,body:39,"The Archives Act, 2004"
 A-28.002,body:9,the Copyright Act (Canada)
 A-28.1,body:13,The Trade Union Act
@@ -46,15 +47,17 @@ C-11.1,body:120,the Criminal Code
 C-11.1,body:327,the Criminal Code
 C-11.2,body:4,"The Lloydminster Municipal Amalgamation Act, 1930"
 C-11.2,body:4,the Lloydminster Municipal Amalgamation Act
-C-16.001,body:16,"The Interpretation Act, 1995"
-C-21.1,body:57,"The Interpretation Act, 1995"
+C-15.1,body:29,The Highway Traffic Act
+C-15.1,body:30,"The Highway Traffic Act, 1996"
+C-16.001,body:15,"The Interpretation Act, 1995"
+C-21.1,body:56,"The Interpretation Act, 1995"
 C-27.01,body:12.1,"The Conservation Easements Amendment Act, 2010"
 C-27.01,body:13,"The Interpretation Act, 1995"
 C-27.01,body:14,"The Interpretation Act, 1995"
 C-27.01,body:15,"The Interpretation Act, 1995"
 C-29.01,body:12,the Canadian Charter of Rights and Freedoms
 C-29.01,body:15.2,The King’s Bench Act
-C-30.2,body:121,"The Interpretation Act, 1995"
+C-30.2,body:120,"The Interpretation Act, 1995"
 C-38.1,body:2,the Income Tax Act
 C-38.1,body:3,the Income Tax Act
 C-38.1,body:7,the Income Tax Act
@@ -67,7 +70,7 @@ C-39.2,body:91,the Youth Criminal Justice Act (Canada)
 C-39.2,body:97,the Corrections and Conditional Release Act (Canada)
 C-39.2,body:111,the Criminal Code
 C-42.1,body:6.1,the Judges Act (Canada)
-C-43.101,body:26,"The Interpretation Act, 1995"
+C-43.101,body:25,"The Interpretation Act, 1995"
 C-45.1,body:138,the Criminal Code
 C-45.2,body:102,the Criminal Code
 C-45.2,body:353,the Criminal Code
@@ -85,11 +88,11 @@ C-50.2,body:3,the agreement
 C-50.2,body:23,"The Oil and Gas Conservation, Stabilization and Development Act"
 C-50.2,body:23,"The Petroleum and Natural Gas Regulations, 1969"
 C-50.2,body:23.1,"The Oil and Gas Conservation, Stabilization and Development Act"
-D-2.1,body:24,"The Interpretation Act, 1995"
+D-2.1,body:23,"The Interpretation Act, 1995"
 E-0.2,body:197.4,the Canadian Charter of Rights and Freedoms
 E-0.2,body:357,The Saskatchewan Act
 E-0.2,body:370,"The Education Amendment Act, 2023"
-E-4.01,body:25,"The Interpretation Act, 1995"
+E-4.01,body:24,"The Interpretation Act, 1995"
 E-7.2,body:34,"The Electrical Inspection and Licensing Act, 1981"
 E-8.1,body:2,the Criminal Code
 E-8.1,body:24.5,"The Workers’ Compensation Act, 2013"
@@ -105,14 +108,14 @@ E-9.22,body:128,The Executions Act
 E-9.22,body:130,The Executions Act
 E-9.22,body:131,The Executions Act
 E-9.22,body:135,The Creditors’ Relief Act
-E-9.22,body:138,"The Interpretation Act, 1995"
-E-9.3,body:56,"The Interpretation Act, 1995"
+E-9.22,body:137,"The Interpretation Act, 1995"
+E-9.3,body:55,"The Interpretation Act, 1995"
 E-10.1,body:4.1,"the Constitution Act, 1982"
 E-10.22,body:2,the Criminal Code
 E-10.22,body:2,"the Constitution Act, 1982"
-E-10.22,body:105,"The Interpretation Act, 1995"
+E-10.22,body:104,"The Interpretation Act, 1995"
 E-10.3,body:7,The Married Persons’ Property Act
-E-13.1,body:37,"The Interpretation Act, 1995"
+E-13.1,body:36,"The Interpretation Act, 1995"
 F-8.001,body:20,The Farmers’ Counselling and Assistance Act
 F-8.001,body:41,The Animal Production Act
 F-8.001,body:50,The Animal Production Act
@@ -128,8 +131,9 @@ G-5.11,body:9,The Post-Secondary Graduate Tax Credit Act
 G-6,body:2,The Bills of Sale Act
 G-6,body:2,the The Bills of Sale Act
 H-0.01,body:2,The Hospital Standards Act
+H-2.2,body:2,the Indian Act (Canada)
 H-7,body:4,The Alcohol and Gaming Regulation
-H-14.1,body:4.1,"The Government Organization Consequential Amendment Act, 1988"
+H-14.1,body:4.03,"The Government Organization Consequential Amendment Act, 1988"
 H-16,body:3,"the Constitution Act, 1982"
 I-9.001,body:2,"The Business Corporations Act, 2021"
 I-9.001,body:12,"The Business Corporations Act, 2021"
@@ -146,7 +150,7 @@ L-0.2,body:5,"The Business Corporations Act, 2021"
 L-0.2,body:18,"The Business Corporations Act, 2021"
 L-3.001,body:20,The Land Contracts (Act
 L-4.1,body:94,"The Interpretation Act, 1995"
-L-10.2,body:2-29,the Criminal Code
+L-9.1,body:2,the Executive Council to whom for the time being the administration of this Act
 L-10.2,body:2-43,"the Constitution Act, 1982"
 L-11.3,body:8.1,the Canada Elections Act
 M-11.1,body:46.1,"The Meewasin Valley Authority Amendment Act, 1979"
@@ -158,11 +162,12 @@ M-26,body:16,"The Workers’ Compensation Act, 2013"
 M-26,body:16.2,the Income Tax Regulations
 M-26,body:20,the Income Tax Act (Canada)
 M-26,body:24,the Income Tax Regulations (Canada)
-M-28.1,body:10,"The Interpretation Act, 1995"
+M-28.1,body:9,"The Interpretation Act, 1995"
 M-36.1,body:147,the Criminal Code
 M-36.1,body:294,the Canada Grain Act
+N-3.1,body:20,"The Wildlife Habitat Protection (Land Designation) Amendment Act, 2010"
 N-4.001,body:286,the Criminal Code
-N-5.2,body:449,"The Interpretation Act, 1995"
+N-5.2,body:448,"The Interpretation Act, 1995"
 O-3.2,body:25,the Criminal Code
 O-3.2,body:25,The Regional Health Services Act
 O-3.2,body:40,"The Interpretation Act, 1995"
@@ -184,7 +189,7 @@ P-16.101,body:13,the federal Act
 P-16.101,body:17,the federal Act
 P-16.101,body:20,the federal Act
 P-16.101,body:58,the federal Act
-P-16.101,body:21,"The Interpretation Act, 1995"
+P-16.101,body:58,"The Interpretation Act, 1995"
 P-28.1,body:2,the Criminal Code
 P-29.2,body:6,"the Constitution Act, 1982"
 P-30.011,body:11-2,The Wascana Centre Act
@@ -193,14 +198,14 @@ P-30.3,body:11-1,"The Interpretation Act, 1995"
 P-36.3,body:2,"The Children’s Law Act, 2020"
 P-36.3,body:40.2,The Adult Guardianship and Co-decision- making Act
 P-37.1,body:77,The Dependent Adults Act
-P-38.01,body:33,"The Interpretation Act, 1995"
+P-38.01,body:32,"The Interpretation Act, 1995"
 P-43,body:22,The Teachers’ Superannuation Act
-R-9.11,body:33,"The Interpretation Act, 1995"
+R-9.11,body:32,"The Interpretation Act, 1995"
 R-13.01,body:2,the federal Act
 R-21.3,body:20,the Criminal Code
 S-0.1,body:2,the Criminal Code
 S-0.1,body:4,The Alcohol and Gaming Regulation
-S-12.1,body:35,"The Interpretation Act, 1995"
+S-12.1,body:34,"The Interpretation Act, 1995"
 S-15.1,body:2-58,the Canada Labour Code
 S-15.1,body:3-47,the Hazardous Products Act (Canada)
 S-15.1,body:3-51,the Hazardous Materials Information Review Act (Canada)
@@ -212,8 +217,9 @@ S-17.1,body:44,The Farm Security Act
 S-17.1,body:105,The Exemptions Act
 S-30.1,body:2,The Saskatchewan Mining Development Corporation Act
 S-32.2,body:11,"The Saskatchewan Pension Plan Amendment Act, 1992"
-S-32.21,body:34,"The Interpretation Act, 1995"
+S-32.21,body:33,"The Interpretation Act, 1995"
 S-35.2,body:6,The Saskatchewan Telecommunications Superannuation Act
+S-42.2,body:2,the Co-operative Credit Associations Act (Canada)
 S-42.3,body:1,the Payment Clearing and Settlement Act (Canada)
 S-46.002,body:16.2,the Criminal Code
 S-46.002,body:16.3,the Criminal Code
@@ -260,9 +266,9 @@ T-18.1,body:183,the Criminal Code
 T-18.1,body:186,the Criminal Code
 T-18.1,body:271,the Criminal Code
 T-18.1,body:281,the Criminal Code
-T-18.1,body:291,"The Interpretation Act, 1995"
+T-18.1,body:290,"The Interpretation Act, 1995"
 T-18.1,body:294,"The Interpretation Act, 1995"
-T-18.1,body:297,"The Interpretation Act, 1995"
+T-18.1,body:296,"The Interpretation Act, 1995"
 T-23.01,body:71,The Community Cablecasters Act
 T-23.01,body:71,"The Medical Radiation Technologists Act, 2006"
 V-6.011,body:6,the Criminal Code
@@ -274,9 +280,10 @@ V-7.21,body:59,"The Marriage Act, 2021"
 V-7.21,body:60,"The Marriage Act, 2021"
 V-7.21,body:65,"The Children’s Law Act, 2020"
 V-7.21,body:82,the Indian Act (Canada)
+V-7.21,body:82,the Statistics Act (Canada)
 V-7.21,body:82,the Canada Elections Act
-V-7.21,body:115,"The Interpretation Act, 1995"
-V-7.3,body:16,"The Interpretation Act, 1995"
+V-7.21,body:114,"The Interpretation Act, 1995"
+V-7.3,body:15.1,"The Interpretation Act, 1995"
 W-8.1,body:83.1,The Saskatchewan Watershed Authority Act
 W-8.1,body:102,The Saskatchewan Watershed Authority Act
 W-8.1,body:103,The Water Corporation Act
@@ -302,6 +309,7 @@ Y-3,body:11-4,the federal Act
 Y-3,body:13-6,the federal Act
 Y-3,body:14-1,the federal Act
 A-4.1 Reg 2,body:11,"The Administration of Estates Amendment Act, 2020"
+A-5.3 Reg 1,body:5,The Registered Psychologists Act
 A-8.1 Reg 2,body:23,the Act applies or any agreement
 A-8.1 Reg 5,body:5,"The Canada Saskatchewan BSE Recovery Program Regulations, 2003"
 A-14.2 Reg 1,body:4,A-14.2
@@ -375,10 +383,11 @@ C-38.1 Reg 1,body:2,"the Freehold Coal Production Tax Schedule to The Mineral Ta
 C-38.1 Reg 1,body:8.12,the Income Tax Act (Canada)
 C-41.01 Reg 1,body:12,the Interest Act (Canada)
 C-41.01 Reg 1,body:22,the Act if the borrower signs a written agreement
+C-50.101 Reg 1,body:4,The Saskatchewan Opportunities Corporation Act
 C-50.12 Reg 1,body:7,C-50.12
 C-50.2 Reg 29,body:2,The Business Corporations Act
 C-50.2 Reg 29,body:31.92,the Corruption of Foreign Public Officials Act (Canada)
-C-50.2 Reg 29,body:393,the Criminal Code
+C-50.2 Reg 29,body:31.92,the Criminal Code
 C-50.2 Reg 38,body:8,"The Freehold Production Tax Regulations, 2012"
 C-50.2 Reg 37,body:8,"The Freehold Production Tax Regulations, 2012"
 C-50.2 Reg 32,body:2,The Business Corporations Act
@@ -390,6 +399,7 @@ D-2.1 Reg 1,part:1:24,the Bank Act (Canada)
 D-12.11 Reg 1,body:17,The Industrial Development Act
 D-17 Reg 7,body:2,D-17
 E-0.01 Reg 1,body:2,"The Department of the Environment Act, 1984"
+E-0.01 Reg 5,body:5,the agreement
 E-0.2 Reg 26,body:71,"The Education Amendment Act, 2017"
 E-6.3 Reg 1,body:20,The Electrical Licensing Exemption Regulations
 E-7.3 Reg 7,body:7,"The Emergency 911 System Amendment Act, 2023"
@@ -445,6 +455,7 @@ F-19.1 Reg 11,body:7,"The Forest Resources Management Amendment Act, 2010"
 F-22.01 Reg 1,body:12,The Immigration Services Act
 F-22.01 Reg 1,body:14,The Saskatchewan Firearms Act
 F-22.01 Reg 1,body:16,The Lotteries and Gaming Saskatchewan Corporation Act
+F-22.01 Reg 1,body:16,the Act pursuant to an agreement
 F-22.1 Reg 2,body:3,F-22.1
 G-5.1 Reg 96,body:2,the Criminal Code
 G-5.1 Reg 96,body:2,the Youth Criminal Justice Act (Canada)
@@ -454,7 +465,6 @@ G-5.1 Reg 40,body:5,the Income Tax Act (Canada)
 G-5.1 Reg 40,body:6,the Income Tax Act (Canada)
 G-5.1 Reg 40,body:7,the Income Tax Act (Canada)
 G-5.1 Reg 95,body:2,The Government Organization Act
-G-5.1 Reg 80,body:17,G-5.1
 G-8.1 Reg 1,body:3,G-8.1
 G-9.1 Reg 1,body:3,The Regional Health Services Act
 H-0.021 Reg 2,body:13,the Criminal Code
@@ -533,6 +543,7 @@ P-1.1 Reg 6,body:45.1,The Building Code
 P-1.1 Reg 6,body:46.1,The Construction Code
 P-1.1 Reg 6,body:46.1,The Building Code
 P-1.1 Reg 6,body:47,The Construction Code
+P-4.3 Reg 1,body:3,the Cooperative Credit Associations Act (Canada)
 P-6.001 Reg 1,body:3,the Income Tax Act (Canada)
 P-6.001 Reg 1,body:29.2,the Income Tax Regulations (Canada)
 P-6.001 Reg 1,body:36.94,the sponsorship agreement
@@ -558,6 +569,7 @@ P-16.101 Reg 1,body:12,the Income Tax Regulations (Canada)
 P-16.101 Reg 1,body:12,the federal Act
 P-16.101 Reg 1,body:13,the federal Act
 P-16.101 Reg 1,body:14,the federal Act
+P-16.101 Reg 1,body:15,the federal Act
 P-16.101 Reg 1,body:16,the federal Act
 P-16.101 Reg 1,body:18,the federal Act
 P-16.101 Reg 1,body:21,the federal Act
@@ -592,6 +604,7 @@ P-36.3 Reg 1,body:11,the Income Tax Act (Canada)
 R-6 Reg 1,body:3,R-6
 R-6 Reg 1,body:5,R-6
 R-6 Reg 1,body:6,R-6
+R-8.01 Reg 1,body:4,the Lieutenant Governor in Council” where used in subsection 4(2) of that Act
 R-8.2 Reg 6,body:22,The Regional Health Services Act
 R-8.2 Reg 7,body:2,"The Hospital Standards Regulations, 1980"
 R-8.2 Reg 5,body:2,R-8.2
@@ -641,6 +654,9 @@ S-12.1 Reg 1,body:24,the contract
 S-12.1 Reg 1,body:25,the contract
 S-12.1 Reg 1,body:26,the contract
 S-12.1 Reg 1,body:27,the contract
+S-12.1 Reg 1,sch2:1,the contract
+S-12.1 Reg 1,sch2:11,the contract
+S-12.1 Reg 1,sch2:16,the contract
 S-12.1 Reg 2,body:4,the Indian Act (Canada)
 S-15.1 Reg 15,body:11-4,"The Saskatchewan Employment Amendment Act, 2025"
 S-15.1 Reg 6,body:3,the Explosives Act (Canada)
@@ -660,8 +676,11 @@ S-18.2 Reg 1,body:3,S-18.2
 S-29 Reg 13,body:6,the Immigration and Refugee Protection Act (Canada)
 S-32.2 Reg 1,body:13,the Income Tax Regulations (Canada)
 S-32.2 Reg 1,body:13.2,the Income Tax Regulations (Canada)
+S-33.1 Reg 1,body:7,the Income Tax Act (Canada)
 S-33.1 Reg 1,body:11,the Income Tax Act (Canada)
 S-33.1 Reg 1,body:15,The Business Corporations Act
+S-33.1 Reg 1,body:21,the Income Tax Act (Canada)
+S-33.1 Reg 1,body:22,the Income Tax Act (Canada)
 S-52 Reg 1,body:6.2,"the Constitution Act, 1982"
 S-56.01 Reg 1,body:3,S-56.01
 S-56.01 Reg 1,body:3,"The Workers’ Compensation General Regulations, 1985"
@@ -810,6 +829,7 @@ F-13.4 Reg 3,body:6,the Indian Act (Canada)
 F-13.4 Reg 7,body:2,the Income Tax Act (Canada)
 F-13.4 Reg 7,body:5,the Income Tax Act (Canada)
 F-13.4 Reg 9,body:4,the Income Tax Act (Canada)
+F-13.5,body:48,The Companies Act
 F-18.1 Reg 1,body:3,F-18.1
 F-18.1 Reg 1,body:4,F-18.1
 F-18.1 Reg 1,body:5,F-18.1
@@ -918,7 +938,9 @@ I-2.01,body:64.4,the federal Act
 I-2.01,body:64.5,the federal Act
 I-2.01,body:64.6,the federal Act
 I-2.01,body:64.7,the federal Act
+I-2.01,body:64.7,the SVAI eligibility certificate in accordance with section 8 of that Act
 I-2.01,body:64.8,the federal Act
+I-2.01,body:64.8,the SCFI eligibility certificate in accordance with section 8 of that Act
 I-2.01,body:64.8,The Saskatchewan Chemical Fertilizer Incentive Act
 I-2.01,body:65,the federal Act
 I-2.01,body:67,the federal Act
@@ -937,6 +959,7 @@ I-2.01,body:80,the federal Act
 I-2.01,body:81,the federal Act
 I-2.01,body:83,the federal Act
 I-2.01,body:87,the federal Act
+I-2.01,body:89,the federal Act
 I-2.01,body:90,the federal Act
 I-2.01,body:91,the federal Act
 I-2.01,body:92,the federal Act
@@ -960,6 +983,8 @@ L-10.1 Reg 1,body:4,"The Legal Profession Amendment Act, 2017"
 L-5.1,body:160.4,The King’s Bench Act
 L-5.1,body:173.1,The King’s Bench Act
 L-5.1 Reg 3,body:9,The Dependent Adults Act
+M-32.01,body:15,The Health Services Act
+M-32.01,body:21,The Jackfish-Murray Lake Resort Municipality Act
 M-32.01,body:37,The Noxious Weeds Act
 O-1.1 Reg 1,body:15,O-1.1
 O-1.1 Reg 1,body:22,O-1.1
@@ -967,11 +992,12 @@ O-1.1 Reg 1,body:37,O-1.1
 O-1.1 Reg 1,body:40,O-1.1
 O-1.1 Reg 1,body:44,O-1.1
 O-1.1 Reg 1,body:45,O-1.1
-O-1.1 Reg 1,body:480,O-1.1
+O-1.1 Reg 1,body:480,"The Prairie and Forest Fires Act, 1982"
 O-2 Reg 6,body:125,"The Oil and Gas Conservation Amendment Act, 2011"
 P-12.1,body:32,The Pipe Lines Act
 P-30.11,body:18,the Criminal Code
 P-31 Reg 14,body:2,"The Regulations Act, 1989"
+P-31.1,body:10-2,The Land Bank Repeal and Temporary Provisions Act
 P-31.1,body:11-1,"The Interpretation Act, 1995"
 P-31.1,body:11-10,"The Interpretation Act, 1995"
 P-31.1,body:11-15,"The Interpretation Act, 1995"
@@ -982,7 +1008,7 @@ P-31.1,body:11-22,"The Interpretation Act, 1995"
 P-31.1,body:11-23,"The Interpretation Act, 1995"
 P-34.1,body:8.2,the Customs Act (Canada)
 P-34.1,body:45,"The Provincial Sales Tax Amendment Act, 2017"
-P-4.11,body:33,"The Interpretation Act, 1995"
+P-4.11,body:32,"The Interpretation Act, 1995"
 P-42.1,body:42,"The Interpretation Act, 1995"
 P-6.001,body:73.1,"The Pension Benefits Amendment Act, 2012"
 P-6.2,body:4,the Bank Act (Canada)
@@ -1005,8 +1031,9 @@ S-15.1 Reg 10,body:22-10,the Hazardous Products Regulations
 S-15.1 Reg 10,body:22-12,the Hazardous Materials Information Review Act
 S-15.1 Reg 10,body:22-15,the Hazardous Materials Information Review Act
 S-15.1 Reg 10,body:22-15,the Hazardous Materials Information Review Regulations
+S-15.1 Reg 10,body:32-2,The Wildlfire Act
 S-50.12,body:18,"The Business Corporations Act, 2021"
-S-6.01,body:48,"The Interpretation Act, 1995"
+S-6.01,body:47,"The Interpretation Act, 1995"
 S-63.1 Reg 3,body:2,the Criminal Code
 S-63.1 Reg 3,body:4,the Criminal Code
 S-63.1 Reg 3,body:20,the Criminal Code
@@ -1061,4 +1088,3 @@ c 8 (2023),body:3-16,the Criminal Code
 c 8 (2023),body:4-1,the Criminal Code
 c 8 (2023),body:4-1,the Firearms Act (Canada)
 c 9 (2023),body:2,"the Constitution Act, 1982"
-c 9 (2023),body:4,the Saskatchewan Act

@@ -1,0 +1,6 @@
+# P-37.1 Reg 12 body:16
+
+16 An operator of a food facility must ensure that all utensils and equipment used
+in the food facility, and all surfaces in the food facility that come into contact with
+food, are entirely made from materials that are suitable for their intended purpose,
+durable, easily cleanable and free from any undesirable substance.

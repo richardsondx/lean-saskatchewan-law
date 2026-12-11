@@ -1,0 +1,11 @@
+# A-35 Reg 3 body:15.1
+
+15.1(1) For the purposes of subsection 120(2) of the Act, the maximum hourly
+benefit is the minimum wage established pursuant to Part II of The Saskatchewan
+Employment Act.
+(2) Notwithstanding subsection (1), the weekly benefit paid to the insured must
+not exceed a maximum weekly amount of $425.
+(3) The maximum hourly benefit pursuant to subsection (1) must be adjusted
+on January 1 of each year in accordance with any increase or decrease in
+the minimum wage as established pursuant to Part II of The Saskatchewan
+Employment Act that is in force as of the date of the adjustment.

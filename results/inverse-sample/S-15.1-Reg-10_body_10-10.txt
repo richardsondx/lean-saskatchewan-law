@@ -1,0 +1,20 @@
+# S-15.1 Reg 10 body:10-10
+
+10-10(1) In this section, “explosive-actuated fastening tool” means a machine
+that propels or discharges, by means of an explosive force, a fastening device to
+attach the fastening device on, affix the fastening device to or cause the fastening
+device to penetrate another object or material.
+(2) An employer or contractor shall ensure that a worker who operates
+explosive-actuated fastening tool systems is trained in and uses safe work procedures
+for any explosive-actuated fastening tool that the worker may operate, including:
+(a) the selection of the appropriate tool, accessories, fastener and power load
+for each application;
+(b) the limitations of each type of tool, fastener and power load; and
+(c) the maintenance, inspection and use of the tool.
+(3) An employer or contractor shall ensure that a worker who operates an explosive
+actuated fastening tool:
+(a) does not leave the tool or explosive charges unattended;
+(b) stores the tool and explosive charges in a locked container when not in
+use; and
+(c) uses an industrial eye or face protector that meets the requirements of
+Part 7.

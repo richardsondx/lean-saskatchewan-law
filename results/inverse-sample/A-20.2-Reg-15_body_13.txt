@@ -1,0 +1,23 @@
+# A-20.2 Reg 15 body:13
+
+13(1)     On the request of an inspector, a processor shall:
+(a) submit to an approved laboratory for testing a representative sample of
+any milk products produced at the processing establishment; and
+(b) direct the approved laboratory to provide a copy of the complete report
+from the laboratory as soon as possible after completion of the report to:
+(i) the processor who submitted the sample; and
+(ii) the inspector.
+(2) Notwithstanding subsection (1), an inspector:
+(a) may, from time to time, submit to an approved laboratory for testing a
+representative sample of the following:
+(i) milk products produced at a processing establishment;
+(ii) milk products sold or offered for sale in Saskatchewan;
+(b) shall, on submitting a sample pursuant to clause (a), notify the processor
+as soon as possible:
+(i) that testing is being conducted on one or more milk products from
+the processor’s processing establishment; and
+(ii) of the address of the approved laboratory at which the testing is
+being performed; and
+(c) shall, as soon as possible after receiving a copy of the complete report
+from the approved laboratory, provide a written copy of the complete report
+to the processor.

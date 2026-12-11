@@ -1,0 +1,20 @@
+# S-15.1 Reg 10 body:7-20
+
+7-20(1) Before using a lifeline or lanyard, a worker shall ensure that the lifeline
+or lanyard:
+(a) is free of imperfections, knots and splices, other than end terminations;
+(b) is protected by padding where the lifeline or lanyard passes over sharp
+edges; and
+(c) is protected from heat, flame or abrasive or corrosive materials during use.
+(2) Before using a vertical lifeline, a worker shall ensure that:
+(a) the lower end extends to the ground or to a safe landing; and
+(b) the lifeline is protected at the lower end to ensure that the line cannot be
+fouled by any equipment.
+(3) Before using a full-body harness, a worker shall ensure that the full-body
+harness:
+(a) is properly adjusted to fit the worker securely; and
+(b) subject to subsection 18-9(5), is attached by means of a connecting linkage
+to a fixed anchor or a lifeline.
+(4) A worker who uses a full-body harness and connecting linkage shall ensure
+that the connecting linkage is attached to a personal fall arrest system, lifeline or
+a fixed anchor.

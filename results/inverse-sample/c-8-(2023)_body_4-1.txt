@@ -1,0 +1,30 @@
+# c 8 (2023) body:4-1
+
+4-1(1)   In this Part:
+“licence” means a valid seizure agent licence issued pursuant to this Part;
+“prohibited firearm” includes any prohibited ammunition;
+“seizure agent”, subject to subsection (2), means a person, including an officer
+or constable of any police service or the Royal Canadian Mounted Police, who
+is engaged by the Crown in right of Canada, whether as an employee, agent
+or otherwise, to carry out any of the following for the purposes of enforcing a
+specified law:
+(a) the tracking of restricted firearms or prohibited firearms;
+(b) the seizure and collection of restricted firearms and prohibited
+firearms;
+(c) the storage of restricted firearms and prohibited firearms;
+(d) the destruction or deactivation of restricted firearms and
+prohibited firearms;
+“specified law” means any of the following laws:
+(a) a regulation pursuant to section 117.15 of the Criminal Code that is
+made on or after May 1, 2020 and prescribes any firearm as a prohibited
+firearm or a restricted firearm;
+(b) section 12.2 of the Firearms Act (Canada);
+(c) any other prescribed Act, regulation, order or other law of the
+Parliament of Canada.
+(2)   The following persons are not seizure agents for the purposes of this Part:
+(a) Repealed. 2026, c 2, s 11.
+(b) Repealed. 2026, c 2, s 11.
+(c) the commissioner;
+(d) any prescribed person or class of persons.
+(3) In this Part, unless otherwise provided, a reference to a seizure agent includes
+a person engaged in the business of providing seizure agents.

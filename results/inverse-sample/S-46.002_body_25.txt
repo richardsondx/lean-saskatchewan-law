@@ -1,0 +1,11 @@
+# S-46.002 body:25
+
+25 The director may disclose information obtained pursuant to this Act to a person
+employed by a government inside or outside of Canada who is assigned duties and
+responsibilities pursuant to an Act that allows for the civil forfeiture of proceeds of
+unlawful activity or instruments of unlawful activity if:
+(a) the director has entered into an agreement with that government for
+the reciprocal exchange of information relating to the civil forfeiture of the
+property; and
+(b) the director is satisfied that the information will be used only for purposes
+related to the civil forfeiture of property in that jurisdiction.

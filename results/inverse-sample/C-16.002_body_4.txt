@@ -1,0 +1,11 @@
+# C-16.002 body:4
+
+4(1) The Lieutenant Governor in Council may make regulations establishing or
+adopting a system of common business identifiers for business entities.
+(2) Subject to the approval of the Lieutenant Governor in Council, the minister
+may enter into an agreement with the Government of Canada for the purpose of:
+(a) facilitating the establishment or adoption of a system of common business
+identifiers; and
+(b) integrating or coordinating the system of common business identifiers
+established or adopted in the regulations with a system of common business
+identifiers established by the Government of Canada.

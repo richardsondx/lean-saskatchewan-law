@@ -1,0 +1,92 @@
+# E-6.01 body:261
+
+261(1) Within 3 months after polling day, each candidate’s financial agent shall
+file with the Chief Electoral Officer:
+(a)   an election expenses return for the election in the prescribed form;
+(b) subject to subsection (2), an auditor’s report with respect to the election
+expenses return; and
+(c) a solemn oath or declaration, in the prescribed form, made by the
+candidate’s financial agent with respect to the accuracy of the information in
+the election expense return.
+(2) An auditor’s report is not required with respect to an election expenses return if:
+(a) the total election expenses mentioned in clause (3)(a) are less than $1,000;
+(b) the total contributions mentioned in clause (3)(e) are less than $1,000; and
+(c)   the total net proceeds mentioned in clause (3)(h) are less than $1,000.
+(3) An election expenses return must contain, with respect to a candidate, a
+detailed statement of:
+(a) all election expenses incurred, supported by verification by independent
+commercial sources of the commercial value of goods and services used for
+election purposes;
+(b) the amount of any personal expenses and candidate campaign expenses
+paid by the candidate;
+(c) any disputed claims of which the financial agent is aware;
+(d) any unpaid claims, with respect to which an application has been, or is
+about to be, made pursuant to section 258, of which the financial agent is aware;
+(e) the amount of money and the commercial value of goods and services
+provided as a contribution during the election for the candidate’s use from
+the following:
+(i)    individuals;
+(ii)   corporations;
+(iii) trade unions;
+(iv) unincorporated organizations or associations;
+(v) any other persons or group of persons;
+(f) the number of contributors in each class mentioned in clause (e);
+(g) for each person in each class mentioned in clause (e) who made a
+contribution in excess of $250 for the candidate’s use:
+(i) the name of the person;
+(ii) the address of the person at the time the contribution was made; and
+(iii) the amount contributed by the person;
+(h)   the total of the net proceeds from the following:
+(i) the sales of tickets to or moneys paid for each dinner, rally, public
+meeting and other fund-raising function;
+(ii) collections made at any events mentioned in subclause (i) or any
+other events;
+(iii) sales of pins, buttons, flags, emblems, hats, banners, literature and
+other materials; and
+(i) copies of:
+(i) supplier documents that state the particulars of each expense;
+(ii) receipts or cancelled cheques that provide proof of payment with
+respect to the expenses;
+(iii) statements for all of the accounts mentioned in clause 236(1) (a); and
+(iv) appropriate records, including but not limited to photographs or
+written scripts, that provide proof of the content of any advertisement
+that promoted the candidacy of the candidate.
+(4) An election expenses return required by subsection (1) must be accompanied
+by a copy, certified by the candidate or the candidate’s financial agent to be a true
+copy, of every statement received by the candidate pursuant to subsections 240(6)
+and (7) respecting contributions made during the election.
+(5) An election expenses return required by subsection (1) that relates to a candidate
+who is a party to an agreement mentioned in section 260 must be accompanied by:
+(a) a copy of the agreement made by the candidate;
+(b) a copy of the statement mentioned in subsection 260(4) that includes:
+(i) supplier documents that state the particulars of each expense; and
+(ii) cancelled cheques or receipts that provide proof of payment with
+respect to the expenses; and
+(c) copies of the notice mentioned in subsection 260(5).
+(6) Within 3 months after polling day, each candidate shall file with the Chief
+Electoral Officer a solemn oath or declaration, in the prescribed form, with respect
+to the election expenses incurred by the candidate.
+(7) A financial agent shall file a supplementary election expenses return for a bill,
+charge or claim if:
+(a) by reason of the death of a creditor, the bill, charge or claim was not sent
+within the 3-month period mentioned in subsection (1); or
+(b) the Chief Electoral Officer or a judge has directed payment pursuant to
+section 258 with respect to the bill, claim or charge.
+(8) A supplementary election expenses return must be filed within one month after
+the bill, charge or claim that is the subject of the supplementary return has been
+sent to the financial agent.
+(9) If pursuant to subsection (2) an auditor’s report has not been filed with an
+election expenses return:
+(a) any supplementary expenses return must be included for the purposes of
+calculating total election expenses mentioned in clause (2)(a); and
+(b) if, as a result of the supplementary expenses return, the total election
+expenses exceed the amount mentioned in clause (2)(a), an auditor’s report
+with respect to the election expenses return and the supplementary expenses
+return must be filed within the period required by the Chief Electoral Officer.
+(10) Within 30 days after the filing of an election expenses return or a supplementary
+election expenses return, the Chief Electoral Officer shall publish a summary of the
+return, in the prescribed form:
+(a) on the Elections Saskatchewan website; or
+(b) in any other manner that the Chief Electoral Officer considers appropriate.
+(11) No financial agent shall fail to comply with this section and no candidate
+shall fail to ensure that the candidate’s financial agent complies with this section.

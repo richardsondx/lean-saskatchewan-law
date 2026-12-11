@@ -1,0 +1,15 @@
+# E-6.01 body:239
+
+239(1) No person shall make a contribution to a registered political party unless
+the contribution is paid out of moneys to which that person is beneficially entitled.
+(2) No person shall make a payment by or on behalf of a registered political party
+unless it is by or through the chief official agent of the party.
+(3) No person shall make a contribution to a candidate unless the contribution is
+paid out of moneys to which that person is beneficially entitled.
+(4) No person shall make a payment by or on behalf of a candidate unless it is by
+or through the candidate’s financial agent.
+(5) Subsections (2) to (4) do not apply to any payments made by any person if:
+(a) the payment is out of moneys to which that person is beneficially entitled;
+(b) the aggregate of the payments made by that person is $25 or less;
+(c) the liability for the payment was lawfully incurred by that person; and
+(d) no part of the payment is repayable to that person.

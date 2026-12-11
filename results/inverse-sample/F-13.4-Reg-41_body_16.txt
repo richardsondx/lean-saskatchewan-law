@@ -1,0 +1,17 @@
+# F-13.4 Reg 41 body:16
+
+16(1) Any notice of a determination or decision that is required to be given or served
+pursuant to these regulations is to be sent to the participant and every transferee
+of the participant by ordinary mail or by email or in any other manner that the
+minister considers appropriate to ensure that the participant or transferee of the
+participant receives the notice.
+(2) Every notice of a determination or decision sent by ordinary mail or by email
+pursuant to subsection (1) is deemed to have been received 5 business days after the
+date on which the minister gave or sent the notice, unless the person to whom the
+notice is given or sent establishes that, through no fault of that person, the person
+did not receive the notice or received it at a later date.
+(3) For the purposes of this section, a notice may be sent by email only if the person
+to whom the notice is to be sent:
+(a) has provided the minister with an email address; and
+(b) has agreed to receive notices at that email address.
+60/2024 s10.

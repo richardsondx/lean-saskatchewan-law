@@ -1,0 +1,201 @@
+instrument,site,target,class
+S-15.1 Reg 15,body:2-2,2-15,misread
+H-0.01,body:15,14,genuine
+C-45.3,body:22-3,1,unclear
+M-15 Reg 1,part:1:31,39.4,genuine
+R-8.01 Reg 1,body:4,120,misread
+T-18.1 Reg 2,body:14,220,misread
+C-26.1,body:82,80,genuine
+C-50.2 Reg 28,body:26,2.5,misread
+E-6.3 Reg 1,body:6.1,24,misread
+H-0.01,body:2,13,genuine
+R-8.01 Reg 1,body:4,110,misread
+S-15.1 Reg 8,body:16-1,5.3,misread
+M-15 Reg 1,part:1:8.7,part:1:8.2,missed
+H-0.01,body:2,6,genuine
+L-16.1,body:89,46,genuine
+C-45.1,body:5,87,genuine
+T-18.1 Reg 2,body:31,148,misread
+S-42.2 Reg 1,sch1:2,2.9,misread
+T-18.1 Reg 2,body:14,219,misread
+M-15 Reg 1,part:1:18,part:1:17,missed
+G-5.1 Reg 40,body:3,104,misread
+T-18.1 Reg 17,body:10,146.2,misread
+R-8.01 Reg 1,body:4,117,misread
+S-15.1 Reg 8,body:11-18,153,misread
+S-8 Reg 13,body:2-7,7,misread
+E-6.01,body:87,72.1,missed
+S-42.2 Reg 1,body:173.4,4.8,misread
+S-42.2 Reg 1,sch1:2,8.26,misread
+R-22.0001 Reg 1,sch2:30,70.1,misread
+D-2.1 Reg 1,part:1:28,part:1:27,missed
+R-8.01 Reg 1,body:4,49,misread
+S-15.1 Reg 15,body:1-3,2-20,misread
+c 9 (2022),body:1-2,2-4,missed
+E-6.3 Reg 1,body:6.1,0,misread
+E-9.21,body:2,11.1,missed
+S-42.2 Reg 1,body:173.4,4.1,misread
+L-4.1 Reg 2,body:3,8,misread
+A-35 Reg 4,sch3:2.2,146,misread
+G-5.1 Reg 40,body:3,128,misread
+T-18.1 Reg 17,body:10,146,misread
+E-10.22 Reg 2,sch9:3-1,5.3,misread
+S-42.2 Reg 1,sch1:2,2.3,misread
+P-6.2,body:81,124.3,misread
+H-3.01,body:77,117.1,misread
+D-2.1 Reg 1,part:1:15,part:1:9,missed
+R-22.01 Reg 2,body:26.72,231,misread
+c 9 (2022),body:8-1,2-4,missed
+E-10.22 Reg 2,sch9:3-1,5.1,misread
+T-18.1 Reg 2,body:30,320.14,misread
+S-64,body:47.4,38,unclear
+T-18.1 Reg 17,body:10,150.11,misread
+S-15.1 Reg 8,body:16-1,4.5,misread
+D-2.1 Reg 1,body:2,part:1:17,missed
+E-6.01,body:72,72.1,missed
+T-18.1 Reg 17,body:10,150,misread
+S-15.1 Reg 8,body:11-1,36,misread
+D-2.1 Reg 1,part:1:24,part:1:22,missed
+E-6.01,body:107,72.1,missed
+F-13.4 Reg 5,body:3,62,misread
+P-15.01,body:95,80.001,missed
+E-10.2 Reg 3,body:15,4.4.1,misread
+c 9 (2023),body:3,92,misread
+T-18.1 Reg 18,sch3:5-22,84,misread
+F-13.4 Reg 13,body:3,110,misread
+c 32 (2020),body:19.1,19,misread
+C-38.1,body:2,20,misread
+C-7.2 Reg 1,body:10,35,misread
+G-5.1 Reg 40,body:3,150,misread
+S-64,body:47.3,38,unclear
+F-8.001,body:6,8,unclear
+V-2.1 Reg 10,body:6.1,287,misread
+E-9.21,body:72,11.1,missed
+S-46.002,body:10.7,part:1:35.1,missed
+A-35 Reg 4,sch3:2.2,146.2,misread
+M-15 Reg 1,part:1:8.7,part:1:8.1,missed
+H-0.021 Reg 2,body:15,18.1,misread
+L-9.001 Reg 1,body:3,11,misread
+R-8.01 Reg 1,body:4,89,misread
+E-6.01,body:115,72.1,missed
+S-52 Reg 1,body:6.2,12,misread
+S-15.1,body:7-17,7,misread
+S-15.1 Reg 8,body:12-1,358,misread
+S-46.002,body:4,part:1:39,missed
+D-2.1 Reg 1,part:1:26,part:1:23,missed
+D-2.1 Reg 1,body:2,part:1:14,missed
+D-1.2 Reg 1,body:5,2.2,misread
+M-15 Reg 1,part:1:42,part:1:41,missed
+S-15.1 Reg 8,body:11-4,74,misread
+T-18.1 Reg 17,body:8,146.1,misread
+C-15.1,body:30,98,misread
+S-42.2 Reg 5,sch2:1,2.34,misread
+S-46.002,body:29,part:1:34,missed
+A-31.1 Reg 1,body:18,28,misread
+F-8.001,body:6,9,unclear
+C-45.1,body:232,131,genuine
+S-15.1 Reg 15,body:3-7,2-17,misread
+L-10.2,body:6-5,2,misread
+S-24.2 Reg 1,body:3,29,misread
+S-42.2 Reg 1,body:173.4,2.8,misread
+T-18.1 Reg 7,body:4,12,misread
+H-0.01,body:2,7,genuine
+T-18.1 Reg 2,body:42,150.11,misread
+R-22.0001 Reg 1,sch2:30,82.2,misread
+D-2.1 Reg 1,part:1:22,part:1:24,missed
+R-22.01 Reg 2,body:48.1,231,misread
+S-46.002,body:2,part:1:34,missed
+T-18.1 Reg 17,body:8,150,misread
+L-30.11 Reg 1,body:18,112,misread
+H-3.01,body:76,161,misread
+S-17.1 Reg 2,body:17,27.1,misread
+M-13.1,body:2,10,missed
+S-63.1,body:32.42,32,misread
+S-15.1 Reg 15,body:2-2,2-16,misread
+T-18.1 Reg 17,body:8,146.2,misread
+S-32.2 Reg 1,body:3,13.1,missed
+M-15 Reg 1,part:1:8.7,part:1:8.6,missed
+T-18.1,body:33,247.1,unclear
+H-3.01,body:76,155,misread
+P-31.1,body:10-7,11-4,misread
+M-16.1 Reg 4,body:2,248,misread
+T-18.1 Reg 18,sch3:5-25,85,misread
+S-15.1 Reg 15,body:3-7,2-12,misread
+M-16.1 Reg 4,body:2,66.1,misread
+A-35 Reg 4,sch3:2.2,153,misread
+B-5.1,body:59,33.1,misread
+A-31.1 Reg 1,body:18,24,misread
+M-15 Reg 1,part:1:16,part:1:18,missed
+S-64,body:48.2,43,unclear
+S-15.1,body:6-42,2,misread
+S-64,body:47.3,44,unclear
+S-64,body:47.5,44,unclear
+L-4.1,body:91,101,misread
+F-15.11 Reg 1,body:3.1,9.10.19,misread
+T-18.1 Reg 2,body:42,150,misread
+S-15.1 Reg 15,body:3-7,2-19,misread
+S-42.2,body:154,136.1,unclear
+P-31.1,body:10-1,6,misread
+S-15.1 Reg 15,body:1-3,2-15,misread
+S-24.2 Reg 1,body:4,29,misread
+S-2,sch1:2,18,misread
+S-64,body:47.3,41,unclear
+L-30.11 Reg 1,body:62,159,misread
+M-15 Reg 1,part:1:6,part:1:7,missed
+S-17.1 Reg 1,body:8,68,misread
+C-45.1,body:153,148,genuine
+A-35,body:41.01,320.14,misread
+S-46.002,body:10.9,part:1:35.1,missed
+A-35 Reg 4,sch3:2.2,146.1,misread
+C-45.1,body:206,58,genuine
+S-15.1 Reg 15,body:3-7,2-18,misread
+C-15.1,body:106,100,misread
+Y-3,body:2-2,18,misread
+S-24.2 Reg 1,body:7,33,misread
+T-18.1 Reg 2,body:39.1,150,misread
+A-35,body:41.01,221,misread
+A-35 Reg 4,sch3:2.2,150.1,misread
+T-18.1 Reg 2,body:39.1,146,misread
+S-32.2 Reg 1,body:13.2,13.1,missed
+S-15.1 Reg 15,body:3-7,2-13,misread
+R-8.01 Reg 1,body:4,124,misread
+S-15.1 Reg 8,body:12-1,345,misread
+S-63.1,body:31,30,missed
+W-1.1,sch2:44,201.17,misread
+C-38.01,body:8,24.1,misread
+T-18.1 Reg 18,sch3:5-23,84,misread
+H-0.01,body:2,3,genuine
+S-8 Reg 13,body:2-5,2-4,missed
+M-11.12,body:4,33,misread
+D-2.1 Reg 1,part:1:24,part:1:23,missed
+E-10.21 Reg 3,body:3,81,misread
+S-42.2 Reg 1,body:173.4,4.11,misread
+L-33.1 Reg 1,body:4,15,misread
+T-18.1 Reg 17,body:10,148,misread
+S-15.1 Reg 15,body:1-3,2-16,misread
+E-6.01,body:65,72.1,missed
+M-16.1 Reg 4,body:2,66,misread
+S-15.1,body:6-42,1,misread
+S-15.1 Reg 6,body:18,321,misread
+L-30.11 Reg 1,sch48:2,159,misread
+E-10.22 Reg 2,sch9:3-1,1.2.5,misread
+F-13.11 Reg 1,body:7.1,8100,misread
+T-2 Reg 2,body:12,19,misread
+I-2.01 Reg 2,body:6,110.6,misread
+S-15.1 Reg 8,body:11-30,183,misread
+S-15.1 Reg 15,body:1-3,2-17,misread
+S-63.1 Reg 2,body:12,273,misread
+S-15.1 Reg 8,body:2-1,7,misread
+T-18.1 Reg 2,body:31,146.1,misread
+C-45.1,body:151,27,misread
+R-8.01 Reg 1,body:4,123,misread
+T-18.1 Reg 17,body:10,150.1,misread
+M-16.1 Reg 4,body:2,127,misread
+S-15.1 Reg 8,body:14-2,307,misread
+O-2 Reg 8,sch1:7,16,misread
+E-6.01,body:73,72.1,missed
+S-15.1 Reg 8,body:15-21,128,misread
+S-64,body:47.4,44,unclear
+C-45.2 Reg 1,body:3.41,312,misread
+S-15.1 Reg 8,body:16-1,5.4,misread
+M-15 Reg 1,part:1:8.7,part:1:8.3,missed

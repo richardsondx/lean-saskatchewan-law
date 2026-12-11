@@ -1,0 +1,24 @@
+# S-15.1 body:6-35
+
+6-35(1) At any time after the parties have engaged in collective bargaining, any of
+the following may apply to the board to conduct a vote among the employees in the
+bargaining unit to determine whether a majority of employees voting are in favour
+of accepting the employer’s last offer:
+(a) the union;
+(b) the employer;
+(c) any employees of the employer in the bargaining unit if those employees
+represent at least 45% of the bargaining unit or 100 employees, whichever is
+less.
+(2) On receipt of an application pursuant to this section, the board shall direct
+that a vote be taken.
+(3) Only one vote with respect to the same dispute may be held pursuant to this
+section.
+(4) On the recommendation of a labour relations officer, a special mediator or a
+conciliation board or if the minister considers it to be in the public interest, the
+minister may require the board to order a vote on the employer’s last offer.
+(5) A vote required in accordance with subsection (4) may be in addition to a vote
+taken on an application pursuant to subsection (1).
+(6) If a majority of votes cast favour acceptance of the employer’s last offer:
+(a) a collective agreement is thereby concluded between the parties; and
+(b) the collective agreement is to consist of the terms voted on and any other
+matters agreed to by the union and the employer.

@@ -1,0 +1,43 @@
+# C-26.1 body:5.2
+
+5.2(1) In this section, an ‘endorsed declaration’ means a declaration in the
+prescribed form that is endorsed with:
+(a) a certificate of acceptance granted by the minister where required by the
+regulations; or
+(b) a waiver of the requirement to obtain security where authorized by the
+regulations.
+(2) An application pursuant to subsection 5.1(1) must be accompanied by an
+application in the prescribed manner to register an interest based on an endorsed
+declaration if an approved plan purports to:
+(a) divide a parcel into bare land units;
+(b) divide a parcel into units, some or all of which are intended for residential
+purposes; or
+(c) create conversion units.
+(3) A person may apply to the minister for a certificate of acceptance mentioned in
+clause (1)(a) by providing evidence satisfactory to the minister that the developer
+has obtained the security prescribed for the purpose of providing a remedy to owners
+if the developer:
+(a) fails to complete the common property, common facilities and services
+units described in the declaration and in the plan that creates bare land units;
+(b) fails to complete the common property, common facilities and services
+units described in the declaration and in the plan that creates units, some or
+all of which are intended for residential purposes; or
+(c) fails to complete any improvements that the developer undertakes to
+provide to the common property, common facilities and services units described
+in the declaration and in the plan that creates conversion units.
+(4) The minister may endorse a declaration with a certificate of acceptance if:
+(a) there is evidence satisfactory to the minister that the developer has
+obtained the prescribed security; and
+(b) in the minister’s opinion, the declaration adequately describes:
+(i) in the case of a plan that creates bare land units, the common property,
+common facilities and services units on the parcel that the developer
+undertakes to provide;
+(ii) in the case of a plan that creates units intended for residential
+purposes, the common property, common facilities and services units on
+the parcel that the developer undertakes to provide; or
+(iii) in the case of a plan that creates conversion units, the common
+property, common facilities and services units and any improvements
+to the common property, common facilities and services units that the
+developer undertakes to provide.
+(5) The Lieutenant Governor in Council may make regulations prescribing the
+circumstances where the security mentioned in clause (4)(a) is not required.

@@ -1,0 +1,26 @@
+# C-11.1 body:127.1
+
+127.1(1) In this section:
+(a) “levy” means a levy of taxes or requisitions that:
+(i) is authorized pursuant to this Act or another Act; and
+(ii) a city is authorized to collect pursuant to this or any other Act;
+(b) “taxing authority” includes an issuer of a requisition.
+(2) If all or any portion of a levy that has been collected remains unpaid by a city
+to another taxing authority after the time for its payment has expired:
+(a) the city is liable to pay to the other taxing authority, in addition to the
+amount of the levy unpaid, an amount as interest at a rate that, subject to the
+regulations, may be set by the other taxing authority until full payment has
+been made of the levy and the amount of interest;
+(b) any amount payable as interest pursuant to this section is deemed to
+be part of the levy in any legal action commenced to recover the levies owed;
+(c) the city shall pay any amount payable as interest pursuant to this section
+from the city’s own source of revenues; and
+(d) the city shall not pay any amount payable as interest by adjusting the
+levy collected on behalf of the other taxing authority.
+(3) Nothing in this section is to be construed as extending the time for payment of
+any levy mentioned in subsection (2) or as in any way impairing any right of distress
+or any other remedy provided for by this or any other Act for the collection of the
+levy mentioned in subsection (2).
+(4) The minister may make regulations respecting the percentage charge that
+may be set as interest by a taxing authority pursuant to this section, including
+prescribing the maximum rates that may be charged.

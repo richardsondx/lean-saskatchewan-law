@@ -1,0 +1,201 @@
+class,instrument,site,target,verdict
+internalRefs,N-3.1 Reg 3,body:8,12,right
+internalRefs,P-19,body:30,26,right
+internalRefs,S-42.3,body:40,35,right
+internalRefs,P-31.1,body:4-4,4-5,right
+internalRefs,A-35 Reg 3,sch3:89,86,right
+internalRefs,F-13.1001 Reg 1,body:6,5,right
+externalRefs,T-18.1 Reg 10,body:6,"The Traffic Safety Amendment Act, 2013",right
+internalRefs,S-8 Reg 8,body:2,37,right
+internalRefs,P-30.11,body:18,63,right
+externalRefs,E-10.22 Reg 2,sch9:2-2,E-10.22,right
+internalRefs,P-43,body:3,60.2,right
+internalRefs,T-9.1,body:18.1,18,right
+internalRefs,I-9.11,body:3-103,3-101,right
+internalRefs,A-5.4,body:5,3,right
+internalRefs,P-15.01,body:91,88,right
+externalRefs,P-37.1 Reg 11,body:22.1,P-37.1,right
+internalRefs,H-2.01,body:11,5,right
+externalRefs,C-1.1 Reg 1,body:12.1,C-1.1,right
+internalRefs,c 6 (2021),body:14-22,9-7,right
+externalRefs,L-5.1 Reg 1,body:112,L-5.1,right
+internalRefs,S-17.1,body:27.9,27.1,right
+internalRefs,A-5.3,body:32,31,right
+internalRefs,P-49.1,body:7,9,right
+internalRefs,S-17.1,body:83,77,right
+internalRefs,A-10,body:53,2,right
+internalRefs,O-5.1,body:45,22,right
+externalRefs,A-15.21 Reg 1,body:8,A-15.21,right
+internalRefs,T-9.2,body:30,7,right
+internalRefs,D-4.1,body:25.1,28,right
+internalRefs,S-33.1 Reg 1,body:8,6,right
+internalRefs,C-45.1,body:240,210,right
+internalRefs,P-30.3,body:4-13,4-12,right
+internalRefs,A-15.21 Reg 12,body:29,21,right
+internalRefs,N-3.1,body:11,8,right
+internalRefs,A-6,body:4,2,right
+externalRefs,L-30.11,body:18,E-0.2,right
+defRefs,P-30.3,body:9-5,affiliate,right
+internalRefs,J-4.2,body:25.1,24,right
+externalRefs,A-35 Reg 3,body:19,A-35,right
+internalRefs,M-10.3,body:22.1,23,right
+internalRefs,S-15.1 Reg 8,body:19-8,19-7,right
+externalRefs,T-18.1 Reg 8,body:2,T-18.1 Reg 12,right
+internalRefs,A-5.2,body:43,30,right
+internalRefs,F-22.11 Reg 1,body:66,67,right
+internalRefs,L-0.2,body:28,8,right
+externalRefs,M-36.1 Reg 1,body:58,M-36.1,right
+internalRefs,F-19.1,body:73,72.1,right
+internalRefs,c 6 (2021),body:14-3,14-7,right
+internalRefs,C-38.1,body:2,17,right
+internalRefs,C-4.12,body:31,28,right
+internalRefs,E-0.2 Reg 26,body:59,55,right
+internalRefs,E-0.2,body:203,242,right
+externalRefs,A-15.21 Reg 16,body:7,A-15.21,right
+internalRefs,S-15.1,body:2-99,2-75,right
+internalRefs,A-18.1 Reg 1,body:7,5,right
+internalRefs,E-10.22 Reg 2,sch2:1-7,1-2,right
+internalRefs,P-26.2 Reg 3,body:2-1,2-3,right
+externalRefs,A-20.2 Reg 11,body:10,"The Animal Products Amendment Act, 2002",right
+externalRefs,M-36.1,body:2,E-0.2,right
+internalRefs,C-45.2,body:255,208,right
+internalRefs,M-13.1 Reg 1,body:29,30.73,right
+internalRefs,E-10.22 Reg 2,sch8:1-2,1-4,right
+internalRefs,A-18.011 Reg 7,body:24,32,right
+internalRefs,C-45.2,body:122,464,right
+externalRefs,T-18.1 Reg 3,body:27.1,T-18.1,right
+internalRefs,A-35,body:118,135,right
+internalRefs,A-35 Reg 5,body:14,12,right
+internalRefs,D-31,body:6.3,6.2,right
+internalRefs,A-3.1,body:23,26,right
+internalRefs,O-2,body:7.2,7.34,right
+internalRefs,S-63.1 Reg 2,body:2,5,right
+internalRefs,S-52.1,body:24.1,34,right
+externalRefs,S-15.1 Reg 1,body:7,S-15.1,right
+externalRefs,S-56.01 Reg 1,body:3,S-56.01,right
+externalRefs,C-39.2 Reg 1,body:34,C-39.2,right
+internalRefs,P-23 Reg 3,body:10.1,10.16,right
+internalRefs,L-14.2,body:45,15,right
+internalRefs,L-27.1 Reg 1,body:7,5,right
+internalRefs,M-13.1,body:28.1,28,right
+internalRefs,R-22.0002,body:44,16,right
+internalRefs,F-22.01,body:49,9,right
+internalRefs,P-34.1,body:5.92,5.91,right
+internalRefs,P-14.1,body:22.1,27,right
+internalRefs,M-14.1,body:2,7,right
+internalRefs,I-9.11,body:5-54,10-11,right
+externalRefs,E-10.22 Reg 2,sch15:1-9,E-10.22,right
+internalRefs,C-41.01,body:53,44,right
+defRefs,T-14.2,body:2,manufacturer,right
+internalRefs,S-65,body:81,90,wrong
+internalRefs,L-9.02,body:10,9,right
+internalRefs,O-5.1,body:24,30,right
+internalRefs,W-13.12,body:83,63,right
+internalRefs,R-12.2,body:24.1,28,right
+internalRefs,S-15.1 Reg 11,body:28,19.1,right
+internalRefs,C-15.1,body:24,7,right
+internalRefs,c 8 (2023),body:4-22,4-21,right
+externalRefs,I-2.01,body:64.8,the SCFI eligibility certificate in accordance with section 8 of that Act,wrong
+internalRefs,A-15.21 Reg 16,body:32,27,right
+internalRefs,T-9.2,body:28,7,right
+internalRefs,C-12.01,body:6,5,right
+internalRefs,M-20.01,body:30,14.2,right
+internalRefs,O-2,body:10,15,right
+internalRefs,c 19 (2025),body:50,30,right
+internalRefs,I-9.11 Reg 1,body:5-34,5-28,right
+externalRefs,H-2.01 Reg 1,body:8,H-2.01,right
+externalRefs,S-17.1,body:9,The Farm Land Security Act,right
+internalRefs,S-46.002,body:2,7,right
+internalRefs,F-16.1 Reg 1,body:57,56,right
+internalRefs,M-17.1 Reg 6,body:2,7,right
+internalRefs,I-9.11,body:10-38,10-34,right
+externalRefs,F-22.11 Reg 2,body:14,F-22.11,right
+externalRefs,E-0.2 Reg 26,body:7,E-0.2,right
+internalRefs,c 9 (2021),body:47,7,wrong
+internalRefs,P-36.2,body:8,18.2,right
+internalRefs,R-22.01,body:52.1,48,right
+internalRefs,E-9.22,body:86,72,right
+externalRefs,N-5.2,body:403,S-15.1,right
+internalRefs,P-13.2,body:174,172,right
+internalRefs,P-49.1,body:2,3,right
+internalRefs,c 25 (2022),body:14-24,18-4,right
+internalRefs,E-13.1,body:12,13,right
+internalRefs,M-26,body:41,23,right
+internalRefs,c 23 (2020),body:43,40,right
+internalRefs,A-31.1,body:13,8,right
+internalRefs,T-15.001 Reg 1,body:6.7,6.1,right
+internalRefs,S-29,body:15.1,48,right
+internalRefs,N-4.001,body:116,136,right
+internalRefs,O-2,body:16,8.01,right
+internalRefs,R-22.01,body:50,62,right
+internalRefs,N-4.001,body:333,332,right
+internalRefs,P-6.001 Reg 1,body:36.991,36.7,right
+internalRefs,S-15.1 Reg 6,body:10,6,right
+externalRefs,E-10.22 Reg 2,sch3:1-1,E-10.22,right
+externalRefs,L-5.1 Reg 1,body:74.1,C-26.1,right
+internalRefs,M-20.01,body:14.92,14.8,right
+internalRefs,A-21.2 Reg 1,body:10,9,right
+internalRefs,C-27,body:83,79,right
+internalRefs,P-30.011,body:4-1,3-1,right
+internalRefs,P-23,body:2,8,right
+internalRefs,P-37.1,body:19.1,19.1,right
+externalRefs,P-37.1 Reg 11,body:10,P-37.1,right
+externalRefs,L-30.11 Reg 1,body:14,L-30.11,right
+internalRefs,C-11.1,body:162,131,right
+internalRefs,A-12,body:6,5,right
+internalRefs,A-28.1,body:16,18.011,right
+internalRefs,T-14.1,body:30,8,right
+internalRefs,S-15.1 Reg 8,body:11-34,11-33,right
+externalRefs,G-3.2,body:41,"The Interpretation Act, 1995",right
+internalRefs,O-2,body:7.41,7.9,right
+internalRefs,S-8 Reg 6,body:5,16,right
+internalRefs,C-45.2,body:315,124,right
+internalRefs,C-11.1,body:101,141,right
+externalRefs,M-20.1 Reg 1,body:10,M-20.1,right
+internalRefs,C-45.2 Reg 1,body:47,35,right
+externalRefs,M-36.1 Reg 1,body:44.5,M-36.1,right
+internalRefs,S-52.1,body:26.2,36,right
+internalRefs,E-10.22 Reg 2,sch7:3-8,1-11,right
+externalRefs,I-2.01,body:47,the federal Act,right
+internalRefs,D-27.1,body:26,35,right
+internalRefs,c 6 (2021),body:11-6,12-3,right
+externalRefs,I-9.11 Reg 1,body:2-9,I-9.11,right
+externalRefs,I-2.01,body:22,the federal Act,right
+internalRefs,c 6 (2021),body:2-9,2-7,right
+internalRefs,P-13.2,body:169,174,right
+internalRefs,E-6.01,body:111,117,right
+internalRefs,C-4.01,body:46,5,right
+internalRefs,A-15.21 Reg 20,body:2,3,right
+internalRefs,T-18.1,body:101,102.1,right
+internalRefs,A-35 Reg 4,body:21,20,right
+internalRefs,P-20,body:18,12,right
+internalRefs,S-17.1,body:27.2,27.4,right
+externalRefs,L-9.1,body:2,L-10.1,right
+externalRefs,C-38.1 Reg 1,body:11.2,C-38.1,right
+internalRefs,C-15.1,body:14,6,right
+internalRefs,R-22.0001,body:64,56,right
+externalRefs,A-31.1 Reg 1,body:3,A-31.1,right
+internalRefs,P-14.1,body:22.1,35,right
+internalRefs,C-45.2,body:184,182,right
+externalRefs,A-15.21 Reg 20,body:7,A-15.21,right
+internalRefs,P-13.2,body:69,24,right
+internalRefs,A-18.1,body:43,18,right
+internalRefs,S-63.1,body:31,30,right
+internalRefs,M-28.1 Reg 1,body:10,13,right
+internalRefs,E-6.3,body:34,7,right
+internalRefs,P-15.01 Reg 5,body:4,7,right
+internalRefs,C-12.01,body:39,36,right
+internalRefs,E-13.1 Reg 31,body:6,5,right
+internalRefs,S-15.1 Reg 10,body:21-6,21-5,right
+internalRefs,I-2.01,body:49,19.2,right
+internalRefs,S-35.1 Reg 1,body:5,4,right
+internalRefs,L-5.1,body:193,12,right
+internalRefs,S-0.1,body:60,38,right
+externalRefs,C-38.1,body:2,the Income Tax Act,right
+internalRefs,I-2.01,body:19.5,19.3,right
+externalRefs,c 28 (2023),body:10-28,the Indian Act (Canada),right
+externalRefs,P-1.1 Reg 6,body:2,P-1.1,right
+internalRefs,N-4.001 Reg 2,body:26,3,right
+internalRefs,W-13.1 Reg 1,body:18.4,18.1,right
+internalRefs,N-5.2,body:80,74,right
+internalRefs,T-18.1,body:287,247,right

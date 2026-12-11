@@ -1,0 +1,9 @@
+# G-3.2 body:2.1
+
+2.1(1) In this section, “safety standards agreement” means a safety standards
+agreement entered into pursuant to The Technical Safety Authority of Saskatchewan
+Act respecting this Act.
+(2) Notwithstanding any other provision of this Act or the regulations or of any
+other Act or law, this Act and the regulations are to be interpreted subject to the
+provisions of The Technical Safety Authority of Saskatchewan Act and the safety
+standards agreement.

@@ -1,0 +1,12 @@
+# V-7.21 Reg 1 body:6
+
+6(1) All registration numbers assigned by the registrar to an event must set out:
+(a) the event year, being the four-digit calendar year in which the event
+occurred;
+(b) 07, being the two-digit number that denotes Saskatchewan as the province
+where the event was registered; and
+(c) the event number, being the six-digit number assigned to the event.
+(2) The registration number must be recorded as “event year - 07 - event number”.
+(3) In each calendar year, the first event number assigned to an event must
+be “001001”.
+(4) All event numbers must be sequentially numbered.

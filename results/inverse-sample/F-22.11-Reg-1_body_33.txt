@@ -1,0 +1,17 @@
+# F-22.11 Reg 1 body:33
+
+33 Every operator of an EOR project shall file with the minister, not later than one
+month before the beginning of each taxation year, a statement in a form approved
+by the minister setting out, with respect to the project for the year, an estimate of
+the following items, together with an allocation in accordance with section 30 of the
+estimated amounts mentioned in clauses (b) and (g):
+(a) the monthly production of EOR oil to be produced from or allocated to
+the project;
+(b) the gross EOR revenues of the project;
+(c) the direct EOR operating costs of the project;
+(d) the current investment in the project;
+(e) the recovered investment of the project;
+(f) the gross EOR freehold revenues of the project;
+(g) the EOR operating income of the project;
+(h) the taxes calculated pursuant to section 31 with respect to the EOR oil to
+be produced from the project and allocated to freehold lands.

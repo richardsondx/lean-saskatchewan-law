@@ -1,0 +1,11 @@
+# P-6.001 Reg 1 body:12
+
+12 Where a plan requires interest to be paid on member contributions, additional
+voluntary contributions or optional ancillary contributions pursuant to section 30
+of the Act, the administrator of the plan shall provide with, or in the explanation
+or summary referred to in subsection 11(1), a description of the method used to
+determine the application of interest on member contributions, additional voluntary
+contributions or optional ancillary contributions and, where that method may give
+rise to a negative rate of interest, a statement of that fact.
+2 Jly 93 cP-6.001 Reg 1 s12; 11 Mar 2005 SR
+19/2005 s6.

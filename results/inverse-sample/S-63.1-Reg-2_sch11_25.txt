@@ -1,0 +1,55 @@
+# S-63.1 Reg 2 sch11:25
+
+25   Removing, covering
+up, mutilating,
+defacing or altering
+a sign required to be                           250 for individuals;
+displayed or posted     19           25(4)      500 for corporations
+TABLE 23
+The Environmental Management and Protection Act, 2010
+The provisions set out in Column 3 are the provisions of The Environmental Management
+and Protection Act, 2010 that impose the prohibitions or requirements described in
+Column 2. Sections 29, 38 and 84 of that Act provide that a contravention of those
+provisions is an offence. Those provisions in Column 3 that are marked with an asterisk
+are the provisions for which a peace officer may withdraw the specified penalty sum
+option and require the defendant to appear in court.
+Column 1        Column 2                        Column 3          Column 4
+Item Number     Description of Offence          Section           Penalty Sum in
+Dollars
+1               Discharging or allowing the
+discharge of a substance
+into the environment that
+may cause or is causing an
+adverse effect                  8(1)*             $1,500
+2               Discharging or allowing the
+discharge of a substance
+into the environment
+in excess of authorized
+amount, concentration, level
+or rate of release           8(2)*                1,500
+3               Failing to report the
+discharge or discovery of a
+substance that may cause
+or is causing an adverse
+effect                          9(1), (2), (3)*   1,000
+4               Failing to take action as
+soon as possible                10(a), (b)*       1,500
+5               Failing to provide report
+11*               1,000
+6               Failing to submit a site
+assessment when required
+by minister                     13(6)*            1,500
+7               Failing to conduct further
+investigation when required
+by minister                 13(7)*                1,500
+8               Failing to prepare corrective
+action plan                   14(1), (2)*         1,500
+9               Failing to submit corrective
+action plan                     16(1)*            1,500
+10              Failing to make changes
+to corrective action plan
+required by minister            16(2)*            1,500
+11              Failing to register notice in
+registry                        22(3)*            1,000
+12              Failing to register corrective
+action plan                    22(4)*             1,000

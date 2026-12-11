@@ -1,0 +1,55 @@
+# S-63.1 body:10
+
+10(1) When authorized by the regulations, a bylaw or a First Nation law and if
+indicated on a summons, a defendant who has been served with a summons and
+who wishes to plead guilty may deliver:
+(a) the summons; and
+(b) an amount equal to the specified penalty sum for the offence;
+to a place indicated on the summons on or before the date specified on the summons.
+(2)   A defendant who:
+(a)   has been served with an offence notice; and
+(b)   wishes to plead guilty to the charge;
+may deliver the offence notice and payment in the amount of the specified penalty
+sum to a place indicated on the offence notice on or before the date specified on the
+offence notice.
+(3) Subject to subsections (7) to (9), the recording by the clerk in the court records of
+receipt of payment of a specified penalty sum under subsection (1) or (2) constitutes:
+(a) an acceptance of a guilty plea; and
+(b) the conviction and the imposition of a fine in the amount of the specified
+penalty sum.
+(4) If a payment of the specified penalty sum is made by cheque and the cheque
+is dishonoured:
+(a) the conviction continues but the fine remains outstanding whether or
+not the plea is signed in the manner provided for on the summons or offence
+notice; and
+(b) the clerk shall give written notice to the offender that the cheque has
+been dishonoured, the conviction continues and the fine remains outstanding.
+(4.1) If a payment of the specified penalty sum is made by credit card and the
+credit card payment is disputed:
+(a) the conviction continues but the fine remains outstanding whether or
+not the plea is signed in the manner provided for on the summons or offence
+notice; and
+(b) the clerk shall give written notice to the offender that the credit card
+payment has not been made, the conviction continues and the fine remains
+outstanding.
+(5) Where written notice has been sent pursuant to clause (4)(b) or (4.1)(b) to
+an offender who had been served with a summons, a warrant of committal for
+imprisonment pursuant to section 29 with respect to the offender shall not issue
+until 15 days after the notice was sent.
+(6) Where written notice has been sent pursuant to clause (4)(b) or (4.1)(b) to an
+offender who had been served with an offence notice, the fine will be considered to
+be in default 15 days after the notice was sent.
+(7) On or before the court appearance date specified on the summons or offence
+notice, a defendant who has been convicted pursuant to subsection (3) may apply
+to a justice to strike out the conviction and enter a not guilty plea.
+(8) On an application pursuant to subsection (7), the justice may do any or all of
+the following:
+(a) adjourn the application to another date for a hearing;
+(b) on hearing the application:
+(i) allow the person to plead not guilty and set a date for trial if the
+justice is satisfied that the person did not intend to plead guilty; or
+(ii) confirm the conviction and fine.
+(9) When a time is set for a trial pursuant to clause (8)(b):
+(a) subsections 15(2) to (5) apply in the case of a summons; and
+(b) Part IV applies in the case of an offence notice.
+s 8.

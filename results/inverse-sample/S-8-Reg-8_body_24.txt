@@ -1,0 +1,11 @@
+# S-8 Reg 8 body:24
+
+24 If a client or a client’s spouse has income from farming or self-employment that
+is being calculated pursuant to subsection 38(3), the client must:
+(a) report at the beginning of each month the gross amount of all income
+from farming and self-employment for the previous month, until July of the
+calendar year that follows the first calendar year of operation of the farm or
+business from which the income is obtained; and
+(b) file a return of income pursuant to the Income Tax Act (Canada) before
+the end of June of the calendar year that follows the first calendar year of
+operation of the farm or business from which the income is obtained.

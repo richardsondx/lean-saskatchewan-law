@@ -1,0 +1,9 @@
+# E-6.01 body:148
+
+148(1) If, on the final count, the returning officer finds that two or more candidates,
+each having the largest number of votes, have the same number of votes, the
+returning officer shall declare the result to be a tie vote.
+(2) In the event that the returning office declares a result to be a tie vote, each
+of the candidates having the same number of votes, or the financial agents of
+those candidates, is entitled to request a recount or an addition pursuant to
+section 155.

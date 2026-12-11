@@ -1,0 +1,9 @@
+# C-42.1 body:20
+
+20(1) A single judge sitting in chambers may hear and dispose of an application
+or motion that is incidental to an appeal or matter pending in the court and that
+does not involve the decision of the appeal on the merits.
+(2) A single judge sitting in chambers may hear and dispose of an application for
+leave to appeal.
+(3) An order made by a judge in chambers, other than an order granting or denying
+leave to appeal, may be discharged or varied by the court.

@@ -1,0 +1,32 @@
+# C-50.2 Reg 31 body:9-3
+
+9-3(1)     The minister may issue a lease to a person who:
+(a) the minister is satisfied has complied with the requirements of this
+Part;
+(b) for petroleum, natural gas, petroleum and natural gas, oil sands or oil
+shale rights, submits a bid amount acceptable to the minister pursuant to
+subsection 10-1(7) or clause 10-2(1)(a), (d) or (f);
+(c)    submits the application fee set out in Part 1 of the Appendix; and
+(d) agrees to accept the lease and to be bound by its terms and conditions
+and by the Act and any regulations made pursuant to the Act.
+(2) The area that may be the subject of a lease for petroleum, natural gas, or
+petroleum and natural gas rights, unless otherwise approved, must be:
+(a) a minimum of one legal subdivision or 16.18 hectares, more or less, as
+described in the SaskGrid legal subdivision feature layer; and
+(b) a maximum of 12.25 surveyed sections or 3 173 hectares, more or less,
+but only if all lands in the lease are adjoining.
+(3) The area that may be the subject of a lease for oil sands or oil shale rights,
+unless otherwise approved, must be:
+(a) a minimum of one legal subdivision or 16.18 hectares, more or less, as
+described in the SaskGrid legal subdivision feature layer; and
+(b) a maximum of 36 surveyed sections or 9 324 hectares, more or less,
+in the configuration described in subsection 6-11(5) or (6), as the case may
+be, but only if all lands in the lease are adjoining.
+(4) The area that may be the subject of a lease for helium and associated gases
+rights, unless otherwise approved, must be:
+(a) a minimum of one legal subdivision or 16.18 hectares, more or less, as
+described in the SaskGrid legal subdivision feature layer; and
+(b) a maximum of 12.25 surveyed sections or 3 173 hectares, more or less,
+but only if all lands in the lease are adjoining.
+(5) The minister shall determine the area that may be the subject of a lease
+of spaces.

@@ -1,0 +1,21 @@
+# P-37.1 Reg 12 body:30
+
+30(1) Subject to section 31, a local authority may, in accordance with this section,
+provide public access to information with respect to a food facility.
+(2) Subject to subsection (3), a person may apply to obtain, and a local authority
+must provide public access to, information concerning a food facility but only with
+respect to the 3-year period before the date of the application.
+(3) A local authority may provide all or part of any information concerning a food
+facility that covers matters before the 3-year period mentioned in subsection (2) if
+the local authority:
+(a) believes public access to that information, or that part of the information,
+is in the public interest; or
+(b) receives written permission from the operator of the food facility to provide
+public access to the information or that part of the information.
+(4) An applicant for public access shall pay a fee of $30 to the local authority to
+obtain the information for each food facility to which the application relates.
+(5) Subject to section 31, the minister may provide public access to information
+with respect to a food facility.
+(6) Nothing in this section prohibits a local authority or the minister from making
+all or any part of the information concerning a food facility available to the public
+through a website or other electronic means.

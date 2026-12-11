@@ -1,0 +1,20 @@
+# P-13.2 body:139
+
+139(1) On the passing of a required subdivision bylaw pursuant to section 138,
+the municipal administrator shall apply to the Registrar of Titles:
+(a) requesting the Registrar, in accordance with section 99 of The Land Titles
+Act, 2000, to prohibit the transfer of title or the registration of any interest
+against title based on the subdivision bylaw; and
+(b) attaching a certified copy of the subdivision bylaw.
+(2) A prohibition imposed by the Registrar of Titles pursuant to subsection (1)
+constitutes notice of the required subdivision bylaw:
+(a) to all persons having any right, title, estate or interest, whether or not it
+appears on the title, in or to the land affected by the subdivision bylaw; and
+(b) to all persons subsequently dealing with that land.
+(3) After the Registrar of Titles imposes a prohibition pursuant to subsection (1),
+no person shall apply to the Registrar of Titles for registration of a transfer of title
+or for registration of an interest unless:
+(a) the council provides authorization of the registration in the prescribed
+form; or
+(b) at the request of the council, the Registrar of Titles has withdrawn the
+prohibition.

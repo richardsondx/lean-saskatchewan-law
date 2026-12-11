@@ -1,0 +1,16 @@
+# S-15.1 Reg 14 sch3:3
+
+3     Hands and             (a)   Radiation Worker 1-year dosimetry
+500
+feet                                         period
+(b)   Any other person     1 calendar year                     50
+1
+When skin is unevenly irradiated, the equivalent dose received by the skin is the average equivalent dose
+over the 1 cm2 area that received the highest equivalent dose.
+FIGURE 1
+[Clause 18(b) and subclause 19(1)(b)(iii)]
+Radiation Hazard Symbol
+REGINA, SASKATCHEWAN
+Printed under the authority of
+The King’s Printer
+Copyright©2024

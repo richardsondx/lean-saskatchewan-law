@@ -1,0 +1,27 @@
+# A-10 body:43.1
+
+43.1(1) Subject to subsection (2), every dealer who assigns a security interest taken
+with respect to any sale of an implement is deemed to be the agent of the assignee
+of the security interest for the purpose of receiving any payment with respect to
+the sale of the implement.
+(2) The dealer continues to be deemed to be the agent of the assignee unless and
+until written notice of the assignment of the security interest is given by the assignee
+to the purchaser of the implement.
+(3) A written notice mentioned in subsection (2) is required:
+(a) to be contained in a document separate and apart from the instrument
+or document containing the security interest;
+(b) to be sent by registered mail separate and apart from any other document;
+(c) to state that the dealer is not the agent of the assignee and has no authority
+to receive any payment on account of the security interest; and
+(d) to direct the purchaser to make all further payments owing on the account
+of the purchase price of the implement to the assignee or to any other person
+that may be directed by the assignee.
+(4) Notwithstanding subsection (2), where, after giving notice pursuant to that
+subsection, an assignee accepts any payment from a dealer with respect to a sale
+of an implement referred to in the notice, the dealer continues to be deemed to be
+the agent of the assignee from the date of receiving such payment and until the
+assignee gives a further written notice in accordance with subsection (2).
+(5) The provisions of this section are in addition to and not in substitution for:
+(a) the rules of common law and of equity;
+(b) section 41 of The Personal Property Security Act, 1993; and
+(c) The Choses in Action Act.

@@ -1,0 +1,13 @@
+# F-22.11 Reg 1 body:28
+
+28 A gas well must be re-evaluated to determine if it qualifies as a qualifying
+exploratory gas well as if the gas well locations that affected its qualification had
+not existed at the time the particular well was licensed if, before the gas well is
+spudded, the minister is notified by an operator that the gas well should be re-
+evaluated because each gas well location that affected that gas well’s status as a
+qualifying exploratory gas well has:
+(a) had its licence cancelled;
+(b) been drilled and subsequently abandoned;
+(c) been drilled and completed as something other than a gas well; or
+(d) been drilled and not cased into the geological system in which the expected
+producing zone or formation is situated.

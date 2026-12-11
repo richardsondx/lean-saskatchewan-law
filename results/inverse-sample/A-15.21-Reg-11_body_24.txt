@@ -1,0 +1,5 @@
+# A-15.21 Reg 11 body:24
+
+24 If, for any one fiscal year, 35% or more of the producers representing 35% or more
+of the levy for that fiscal year request a refund of levies pursuant to subsection 23(1),
+the commission shall immediately notify the council.

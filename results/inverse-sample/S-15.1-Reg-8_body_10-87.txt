@@ -1,0 +1,19 @@
+# S-15.1 Reg 8 body:10-87
+
+10-87(1) Except during a shaft-sinking operation or during an emergency that may
+endanger the health or safety of a worker, an employer or contractor shall ensure
+that no worker is transported in a conveyance that does not meet the requirements
+of section 10-35.
+(2) Subject to subsection (3), if a worker is being transported in a conveyance, the
+employer or contractor shall ensure that:
+(a) the hoist is not operated unless the doors of the conveyance are securely
+closed; and
+(b) the conveyance doors are not opened until a full stop has been made at
+the intended destination.
+(3) The requirements set out in subsection (2) do not apply if:
+(a) during a shaft inspection, other precautions are implemented that are
+effective to protect the health and safety of the worker being transported in
+the conveyance; or
+(b) the conveyance remains unintentionally stopped at a point other than at
+a shaft station and the employer or contractor shall implement an emergency
+procedure to safely remove the worker from the conveyance.

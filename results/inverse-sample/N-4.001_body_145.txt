@@ -1,0 +1,22 @@
+# N-4.001 body:145
+
+145(1) Subject to subsection (2), no person is eligible to be appointed as trustee
+where there is a material conflict of interest between the person’s role as trustee
+and the person’s role in another capacity.
+(2) A person may apply to the registrar to be approved as trustee where the person:
+(a) is appointed as trustee pursuant to a trust indenture; and
+(b) has a material conflict of interest between the person’s role as trustee and
+the person’s role in another capacity.
+(3) Where the registrar is satisfied that it is appropriate to do so, the registrar may
+approve as trustee a person who applies pursuant to subsection (2).
+(4) Unless the trustee is approved by the registrar pursuant to subsection (3),
+the trustee shall, within 90 days after becoming aware that a material conflict of
+interest exists:
+(a)   eliminate the conflict of interest; or
+(b)   resign from office.
+(5) Notwithstanding any material conflict of interest of the trustee, the trust
+indenture, any debt obligations issued under the trust indenture and a security
+interest effected by the trust indenture are valid.
+(6) Where a trustee contravenes subsection (1) or (4), an interested person may
+apply to the court for an order that the trustee be replaced, and the court may make
+any order on any terms that it considers appropriate.

@@ -1,0 +1,77 @@
+# P-6.001 Reg 1 body:13
+
+13(1) An administrator shall provide to each member, pursuant to clause 13(1)(b)
+of the Act and within 180 days after the end of each fiscal year ending on or after
+January 1, 1993, an annual statement for the fiscal year just ended containing or
+accompanied by the following information so far as is applicable respecting the
+member:
+(a) the member’s name;
+(b) the date or, if the date is not known, the month the member commenced
+employment;
+(c) the member’s designated beneficiary under the plan;
+(d) with respect to contributions that have been transferred from another plan
+and applied under a defined benefit provision and where a period of employment
+has not been credited for the purposes of determining benefits, the amount of
+pension that will be provided by the plan by those contributions;
+(e) with respect to employer contributions under a defined contribution
+provision:
+(i) the balance at the end of the fiscal year previous to that covered by
+the statement;
+(ii) the contributions made during the fiscal year covered;
+(iii) interest accrued during the fiscal year covered; and
+(iv) the rate of interest applied during the fiscal year covered or the
+manner in which interest was applied;
+(f) the items mentioned in subclauses (e)(i) to (iv) with respect to:
+(i) contributions transferred from another plan that have not been
+applied under a defined benefit provision and that are locked in;
+(ii) required member contributions;
+(iii) the total of:
+(A) contributions transferred from another plan that have not
+been applied under a defined benefit provision and that are not
+locked in; and
+(B) additional voluntary contributions; and
+(iv) optional ancillary contributions;
+(g) in the case of a defined benefit provision:
+(i) the period of employment credited for the purposes of determining
+the member’s benefits;
+(ii) assuming full vesting, the estimated annual pension accrued up to
+the end of the fiscal year covered and payable at the normal retirement
+date; and
+(iii) if the formula for determining benefits under a defined benefit
+provision provides for a reduction of the pension by an amount payable
+pursuant to the Canada Pension Plan, the Quebec Pension Plan or another
+plan, a statement to that effect;
+(g.1) in the case of an optional ancillary benefit provision:
+(i) the estimated amount of the optional ancillary contributions that the
+member may make in the fiscal year following the fiscal year to which
+the annual statement applies;
+(ii) a description of any optional ancillary benefits chosen by the member;
+(iii) a statement respecting the risks pursuant to the Income Tax Act
+(Canada) of forfeiture to the plan of optional ancillary contributions;
+(g.2) in the case of a plan to which subsection 40(5) of the Act applies, a
+statement that benefits may be reduced pursuant to subsection 40(6) of the Act;
+(g.3) in the case of a limited liability plan that has a defined benefit provision
+that is determined in accordance with section 24.1:
+(i) the best estimate funded number as set out in the actuarial valuation
+report or cost certificate most recently filed respecting the limited liability
+plan; and
+(ii) an explanation of how the best estimate funded number is used in
+determining the commuted value of benefits if the commuted value is
+transferred out of the plan; and
+(h) if the solvency ratio, as of the latest review date, is less than 1:1:
+(i) a statement that the plan’s assets are not sufficient to cover the
+liabilities accrued in respect of benefits promised, as of the latest review
+date; and
+(ii) confirmation that special payments are being made to make the
+plan solvent in accordance with the Act and these regulations or a
+statement that special payments are not required to be made pursuant to
+subsection 36.7(3), 36.8(15), 36.92(7), 36.96(16), 36.97(16), 36.98(7)
+or 36.991(7).
+(2) The annual statement may, without limiting any other effective mode of
+service, be sent by ordinary mail to the last address of the member known to the
+administrator.
+2 Jly 93 cP-6.001 Reg 1 s13; 11 Mar 2005 SR
+19/2005 s7; 5 Jly 2013 SR 47/2013 s5; 23 Oct
+2015 SR 87/2015 s4; 31 Dec 2015 SR 112/2015
+s4; 1 Sep 2017 SR 100/2017 s6; 19 Mar 2021 SR
+25/2021 s5.

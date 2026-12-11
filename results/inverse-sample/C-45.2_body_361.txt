@@ -1,0 +1,16 @@
+# C-45.2 body:361
+
+361(1) Subject to any exemptions that may be provided in the regulations, no
+credit union shall trade in its securities to members until:
+(a) the credit union has filed with the securities board any information that
+the securities board may require with respect to the proposed trade in the
+securities; and
+(b) the securities board grants the credit union written notice of its approval
+to trade the securities.
+(2) For the purposes of clause (1)(a), the securities board may require any
+information to be filed that it considers necessary, including information dealing
+with:
+(a)   a description of the securities to be offered for subscription or purchase;
+(b)   the purposes for which the securities are to be offered;
+(c)   the manner by which the securities are to be offered; and
+(d)   the most recent annual financial statement of the credit union.

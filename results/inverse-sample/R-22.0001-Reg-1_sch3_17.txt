@@ -1,0 +1,11 @@
+# R-22.0001 Reg 1 sch3:17
+
+17(1) A landlord may end a tenancy immediately by serving a notice to end the
+tenancy if rent is unpaid for a period of more than 15 days after it is due. If a tenant
+does not vacate the rental unit in response to the notice, the landlord can make an
+application to the ORT for possession of the rental unit.
+(2) If the tenant is responsible for the payment of utilities and any utility charges
+are unpaid, the landlord may treat the unpaid utility charges as unpaid rent if the
+tenant fails to make payment within 15 days after a landlord has requested that
+the tenant make payment.
+[see section 57 of the Act]

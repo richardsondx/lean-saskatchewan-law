@@ -1,0 +1,33 @@
+# S-17.1 body:15
+
+15(1)     Where:
+(a) an application for an order is made pursuant to section 11; and
+(b) a mediator’s certificate is filed pursuant to subsection 12(7) with respect
+to the application mentioned in clause (a) indicating that the mortgagee has
+not participated in mediation in good faith;
+the farmer may request that the court order supervised mandatory mediation.
+(2) On the request of the farmer pursuant to subsection (1), the court:
+(a) shall order supervised mandatory mediation; and
+(b) where it makes an order described in clause (a):
+(i) shall require both parties to mediate in good faith for a period to be
+determined by the court but not to be more than 60 days; and
+(ii) may make any additional orders that it considers necessary to effect
+good faith mediation.
+(3) Where the court has ordered supervised mandatory mediation pursuant to
+subsection (2):
+(a) the local registrar shall forward a copy of the order to the manager of
+mediation services appointed pursuant to section 8; and
+(b) the mortgagee shall not take any further proceeding with respect to the
+mortgage debt during the mediation period.
+(4) Where the manager of mediation services receives a copy of an order made
+pursuant to subsection (2), he shall designate a mediator for the purposes of this
+section.
+(5)   Where:
+(a) the mediation period determined pursuant to subsection (2) has expired;
+and
+(b) the court finds the mortgagee has not participated in the mediation in
+good faith;
+it shall adjourn the mortgagee’s application for an order pursuant to section 11 for
+an additional period of 180 days.
+(6) In determining whether or not the mortgagee participated in good faith pursuant
+to subsection (5), the court may consider the factors outlined in subsection 12(9).

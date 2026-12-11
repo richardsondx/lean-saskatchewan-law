@@ -1,0 +1,11 @@
+# I-9.11 Reg 1 body:8-13.1
+
+8-13.1 For the purposes of subsection 8-108(2) of the Act, notice is deemed to have
+been given and the written notice requirement does not apply:
+(a) if the person whose life is insured provides evidence of insurability directly
+to the insurer; or
+(b) if the person whose life is insured is a minor or dependant and:
+(i) all parents or guardians sign the application or policy; or
+(ii) the purchaser of the policy provides evidence satisfactory to the
+insurer that all parents or guardians are aware of the insurance being
+purchased.

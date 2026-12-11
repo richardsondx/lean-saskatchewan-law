@@ -1,0 +1,4 @@
+# P-26.01 body:13
+
+13 When issuing or renewing a licence, the registrar may impose any terms and
+conditions that the registrar considers appropriate on the licence.

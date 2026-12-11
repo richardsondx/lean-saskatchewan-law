@@ -1,0 +1,12 @@
+# A-5.2 Reg 1 body:25
+
+25(1) Any consent required for the purposes of these regulations must be in writing.
+(2) The minister may, for the purposes of obtaining any consent required to provide
+any service pursuant to this Part, search for any person whose consent is required.
+(3) If a person whose consent is required lacks capacity and a personal
+decision-maker has been appointed for that person:
+(a) the minister may contact the personal decision-maker to determine if the
+personal decision-maker has the authority to consent, and will consent, to the
+action for which consent is required; and
+(b) a consent given by the personal decision-maker is valid consent for the
+purposes of this Part.

@@ -1,0 +1,9 @@
+# T-22.2 Reg 1 body:19
+
+19 Tier 2 capital:
+(a) must not contain restrictive covenants or default clauses that would allow
+the holder to initiate acceleration of repayment in circumstances other than
+the insolvency, bankruptcy or winding up of the issuer; and
+(b) must be subject to straight-line amortization in the final five years before
+maturity or the effective dates governing holders’ retraction rights.
+18 Jun 99 cT-22.2 Reg 1 s19.

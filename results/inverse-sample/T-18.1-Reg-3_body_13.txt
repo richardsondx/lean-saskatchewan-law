@@ -1,0 +1,13 @@
+# T-18.1 Reg 3 body:13
+
+13 If a vehicle is to be registered with the administrator as a Class LV vehicle,
+the registration fee:
+(a) in the case of a motorcycle:
+(i) with an engine capacity of 50 cubic centimetres or less, is $34;
+(ii) other than a motorcycle described in subclause (i), is $50;
+(b) in the case of an industrial tracked vehicle, is $50;
+(c) in the case of a vehicle of a model year of 1941 or earlier, is $5;
+(d) in the case of a vehicle that operates at a gross vehicle weight
+exceeding 5 000 kilograms, other than a vehicle described in clause (a), (b)
+or (c), is the fee determined in accordance with Table 6; or
+(e) in the case of a vehicle other than one described in clauses (a) to (d), is $68.

@@ -1,0 +1,10 @@
+# R-1.3 Reg 1 body:13
+
+13(1)     The maximum amount that the Commission may pay out of the fund:
+(a) to any one claimant with respect to a claim against a brokerage is $25,000;
+or
+(b) to all claimants with respect to all claims against a brokerage is $50,000.
+(2) Where the aggregate of all claims against a brokerage exceeds $50,000, the
+Commission shall pay the claims on a pro rata basis.
+20 Dec 96 cR-1.3 Reg 1 s13.
+BROKERAGE REQUIREMENTS

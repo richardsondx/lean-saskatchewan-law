@@ -1,0 +1,150 @@
+# H-0.021 Reg 2 body:20
+
+20(1) In this section:
+“client” means an individual who has received a health service, as an in-patient
+or an out-patient, at a hospital operated by a designated trustee;
+“client information” means the name and address of a client;
+“client list” means a client list prepared in accordance with subsection (4);
+“consent to fundraising statement” means a brief statement to the effect
+that, unless a client opts out, client information may be used by the designated
+trustee for fundraising purposes or disclosed to a fundraising agency for
+fundraising purposes;
+“designated trustee” means:
+(a) the provincial health authority;
+(b) an affiliate; or
+(c) the Athabasca Health Authority;
+“eligible client” means a client who meets the criteria set out in subsection (5);
+“fundraising activity” means a fundraising activity for a health-related
+charitable purpose;
+“fundraising agency” means a registered charity as defined in the Income
+Tax Act (Canada) that:
+(a) is incorporated in Saskatchewan for the sole purpose of carrying out
+fundraising activities for the benefit of a designated trustee; and
+(b) has entered into a fundraising agreement with a designated trustee;
+“fundraising agreement” means an agreement between a designated trustee
+and a fundraising agency by which the fundraising agency is authorized to
+carry out fundraising activities on behalf of the designated trustee;
+“health-related charitable purpose” means a charitable purpose related
+to a health services facility situated in Saskatchewan or to the provision in
+Saskatchewan of a health service or program;
+“hospital” means a facility designated as a hospital pursuant to The Facility
+Designation Regulations, and includes a hospital operated by the Athabasca
+Health Authority;
+“opt out” means to inform a designated trustee or a fundraising agency, in
+accordance with subsection (10), that a client does not consent to the use or
+disclosure of the client information by the designated trustee or the fundraising
+agency for the purposes of a fundraising activity;
+“opting-out procedure” means a procedure by which a client may inform a
+designated trustee or a fundraising agency, as the case may be, that the client
+wishes to opt out;
+“personal care home” means a personal care home as defined in The Personal
+Care Homes Act;
+“preparation date” means the date on which a client list is prepared;
+“special-care home” means a facility designated as a special-care home
+pursuant to The Facility Designation Regulations.
+(2) A designated trustee may, in accordance with this section:
+(a) use client information for fundraising purposes; or
+(b) disclose client information to a fundraising agency for fundraising
+purposes.
+(3) Before using client information for fundraising purposes or disclosing client
+information to a fundraising agency, a designated trustee must:
+(a) prepare a consent to fundraising statement and post it, or otherwise make
+it available in a manner likely to come to the attention of clients, in places
+where health services are provided;
+(b) develop an opting-out procedure;
+(c) at the time of providing a health service to a client, provide the client with
+written information respecting:
+(i) the opting-out procedures of the designated trustee; and
+(ii) the fundraising agencies that are authorized to carry out fundraising
+activities on behalf of the designated trustee; and
+(d) prepare a client list in accordance with subsection (4).
+(4) A designated trustee may, from time to time, use the personal health information
+of eligible clients in the custody or control of the trustee for the purpose of preparing
+a client list that sets out:
+(a) the client information of clients who, as of the preparation date, are
+eligible clients; and
+(b) the preparation date of the client list.
+(5) A client is an eligible client if:
+(a) the client is 18 years of age or older at the date of discharge from a hospital
+or the date of receiving a health service;
+(b) the client was not a resident of a personal care home or a special-care home
+immediately before being admitted to a hospital or at the time of receiving a
+health service;
+(c) in the case of a client who was an in-patient in a hospital, the client did not
+become a resident of a personal care home or a special-care home on discharge
+from the hospital;
+(d) as of the preparation date, a period of not less than 60 days has elapsed
+since the most recent date on which the client:
+(i) was discharged from the hospital; or
+(ii) received a health service at the hospital on an out-patient basis; and
+(e) the client:
+(i) has not opted out pursuant to subsection (10); or
+(ii) has revoked a decision to opt out pursuant to subsection (11).
+(6) Subject to subsections (7) to (14), a designated trustee may:
+(a) use client information in a client list to carry out a fundraising activity; or
+(b) provide a client list to a fundraising agency with which it has entered
+into a fundraising agreement that meets the requirements of subsection (8).
+(7) A designated trustee shall not reveal any personal health information other
+than client information:
+(a) when contacting or attempting to contact a client for the purposes of a
+fundraising activity; or
+(b) when disclosing client information to a fundraising agency.
+(8)   A fundraising agreement must:
+(a) require the fundraising agency:
+(i) to provide to any client who receives a solicitation from the agency a
+simple procedure for opting out of future solicitations;
+(ii) to notify the designated trustee promptly of any opting out by a client
+that is communicated to the fundraising agency;
+(iii) to protect and secure the client information disclosed to it by the
+designated trustee by means that include, without limiting the generality
+of the foregoing:
+(A) establishing policies and procedures to maintain administrative,
+technical and physical safeguards for the client information;
+(B) appointing a person to be responsible for the client information;
+(C) ensuring that the client information is accessible only to those
+of its employees who perform fundraising activities; and
+(D) providing for the continuation of all duties imposed by the
+fundraising agreement with respect to the protection of client
+information in the custody or control of the fundraising agency
+after the expiration or termination of the fundraising agreement
+until the fundraising agency transfers the custody or control of the
+client information back to the designated trustee or to a designated
+archive; and
+(iv) to advise the designated trustee immediately on discovery if any
+client information has been compromised or any requirement of the
+agreement has been breached; and
+(b) prohibit the fundraising agency from:
+(i) soliciting a client who:
+(A) is not listed in the current client list; or
+(B) has opted out, unless the opting out has not been communicated
+to the fundraising agency; or
+(ii) using or disclosing client information for any purpose other than
+the purposes of a fundraising activity on behalf of the designated trustee
+that is authorized by the agreement.
+(9) Subject to subsections (10) to (14), a fundraising agency may, in accordance
+with the terms of a fundraising agreement with a designated trustee, use client
+information in a client list provided by the designated trustee for the purpose
+of carrying out a fundraising activity on behalf of the designated trustee.
+(10)    A client may, at any time, opt out of receiving fundraising solicitations:
+(a) by following the opting-out procedure of the designated trustee or
+fundraising agency; or
+(b) by any other means that communicates the client’s intention to opt out
+to the designated trustee or fundraising agency.
+(11) A client may, at any time, revoke the decision to opt out.
+(12) If a client’s intention to opt out is communicated to a designated trustee, the
+designated trustee shall:
+(a) promptly advise each fundraising agency with which it has entered into
+a fundraising agreement that the client has opted out; and
+(b) immediately remove the client’s name from the current client list.
+(13) If a client’s intention to opt out is communicated to a fundraising agency, the
+fundraising agency shall:
+(a) promptly advise the designated trustee with which it has entered into a
+fundraising agreement that the client has opted out; and
+(b) immediately remove the client’s name from the current client list.
+(14) A fundraising agency shall not disclose client information to any person or
+agency except:
+(a) for the purposes of carrying out a fundraising activity authorized by a
+fundraising agreement; and
+(b) in accordance with the provisions of the fundraising agreement mentioned
+in clause (a) that are required by subclause (8)(a)(iii).
+7 Jly 2023 H-0.021 Reg 2 s20.

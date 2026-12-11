@@ -1,0 +1,10 @@
+# N-5.2 body:296
+
+296    Taxes due to a municipality:
+(a) are an amount owing to the municipality;
+(b) are recoverable as a debt due to the municipality;
+(c) take priority over all claims except those of the Crown; and
+(d) are a lien against the property, if the tax is:
+(i) a property tax;
+(ii) a special tax; or
+(iii) a local improvement special assessment.

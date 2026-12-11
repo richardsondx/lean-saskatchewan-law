@@ -1,0 +1,25 @@
+# C-2.111 Reg 1 body:5-1
+
+5-1(1)   In this section, “city” means a city as defined by The Cities Act.
+(2) The following fees are payable to the Cannabis Authority respecting a cannabis
+retail store permit:
+(a) Repealed. 17 Apr 2020 SR 38/2020 s7.
+(b) a permit application fee of $2,200;
+(c) an annual permit fee, initially payable at the time of application, of:
+(i) $3,300 if the cannabis retail store is located within a city; and
+(ii) $1,650 for all other cannabis retail stores.
+(3) The following fees are payable to the Cannabis Authority respecting a wholesale
+permit:
+(a) a permit application fee of $2,200; and
+(b) an annual permit fee of $3,300, initially payable at the time of application.
+(4) The following fees are payable to the Cannabis Authority respecting a
+registration mentioned in section 3-27 of the Act and in section 3-20:
+(a) a registration application fee of $550;
+(b) an annual registration fee of $1,650, initially payable at the time of
+application.
+(5) If an applicant for a permit, registration or renewal of a permit or registration
+is refused or rejected by the Cannabis Authority, the Cannabis Authority may return
+to the applicant any fee mentioned in clause (2)(c), (3)(b) or (4)(b).
+(6) The Cannabis Authority may refund to a permit holder or registration holder
+any portion of a fee with respect to a permit or registration that is cancelled before
+its expiration.

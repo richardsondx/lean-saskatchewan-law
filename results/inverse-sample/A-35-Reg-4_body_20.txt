@@ -1,0 +1,8 @@
+# A-35 Reg 4 body:20
+
+20(1) For the purposes of section 19, the amount of the prorated premium is
+calculated on the basis of the annual premium that the owner was obligated to pay
+at the time the owner’s certificate was purchased, regardless of the date of issue of
+the owner’s certificate.
+(2) The results of any calculation made pursuant to subsection (1) are to be rounded
+as necessary.

@@ -1,0 +1,137 @@
+# I-2.01 body:64.5
+
+64.5(1)   In this section:
+(a) “eligible asset” means depreciable property of an eligible corporation that
+is included in any of the classes in Schedule II of the federal regulations for
+capital cost allowance purposes but does not include any depreciable property
+that has previously been used in Saskatchewan;
+(b) “eligible corporation” means a corporation that provides evidence
+satisfactory to the minister to establish:
+(i) that the corporation is engaging in primary steel production at a
+facility in Saskatchewan using materials that it has acquired at fair
+market value;
+(ii) that, after March 18, 2015, the corporation acquired eligible assets
+at fair market value for use in primary steel production taking place in
+Saskatchewan having a capital cost equal to at least $100 million; and
+(iii) that the corporation is in compliance with any additional conditions
+that may be prescribed in the regulations;
+(c) “eligible tax” is the amount, ET, determined in accordance with the
+following formula:
+ET = TT × AR
+where:
+TT is total tax for the taxation year of the eligible corporation; and
+AR is the average of all amounts PLR calculated in accordance with
+subsection (1.1) with respect to each product line;
+(d) “expanded productive capacity” means nameplate capacity for a
+product line as determined following the capital investment mentioned in
+subclause (b)(ii);
+(e) “initial productive capacity” means nameplate capacity for a product
+line as determined before the capital investment mentioned in subclause (b)(ii);
+(f) “nameplate capacity” means the maximum sustained output of a
+facility as measured in product tonnes for a product line over a 12-month
+period, certified by a professional engineer as defined in The Engineering and
+Geoscience Professions Act;
+(g) “primary steel production” means smelting and refining metals from
+ore, pig or scrap to produce steel in ingot or molten form, the output of which
+is then rolled, drawn or cast to produce sheet, strip or other forms of steel;
+(g.1) “product line” means a primary steel product or group of related
+primary steel products, as approved by the minister;
+(h) “rebate” means a primary steel production tax rebate granted by the
+minister pursuant to this section;
+(i) “total tax” means the amount of tax payable by the eligible corporation
+pursuant to this Act for a taxation year before the application of any deductions
+or credits pursuant to sections 60.1, 61.1, 63.2, 63.3, 63.4, 64.3, 64.4 or 67.1
+for the taxation year.
+(1.1) For the purposes of clause (1)(c), the amount PLR with respect to a product
+line is calculated in accordance with the following formula:
+PLR = EC – IC
+EC
+where:
+EC is expanded productive capacity of the eligible corporation; and
+IC is initial productive capacity of the eligible corporation.
+(2) A corporation that intends to apply for a rebate must submit to the minister
+an application on a form acceptable to the minister that provides:
+(a) evidence satisfactory to the minister that the corporation is an eligible
+corporation;
+(b) evidence satisfactory to the minister that all tax payable by the corporation
+pursuant to this Act for each taxation year in which it was an eligible
+corporation has been paid; and
+(c) any other information and records that the minister may require in order
+to determine the eligible corporation’s rebate.
+(3) An application pursuant to subsection (2) must be made within three years after
+the first taxation year for which the eligible corporation intends to claim a rebate.
+(4) Notwithstanding any of the provisions of this section:
+(a) no rebate is payable for a taxation year before 2015; and
+(b) no rebate payable to an eligible corporation for a taxation year shall
+exceed the amount of tax paid by the eligible corporation for the taxation year
+pursuant to this Act.
+(5) On receipt of an application pursuant to subsection (2), the minister may:
+(a) if the minister is satisfied that the applicant is an eligible corporation
+and has complied with this section, grant a rebate for the taxation year for
+which a rebate is claimed and each of the next four taxation years equal to
+the amount of the corporation’s rebate within the meaning of subsection (6)
+for each of those taxation years; or
+(b) if the minister is satisfied that the applicant is not entitled to a rebate,
+send a written notice of determination to the applicant setting out the
+determination that the applicant is not entitled to the rebate and the reasons
+for the determination.
+(6) Subject to subsections (7) and (7.1), the amount of an eligible corporation’s
+rebate for a taxation year is equal to:
+(a) for the first taxation year for which a rebate is claimed, 100% of eligible tax;
+(b) for the second taxation year for which a rebate is claimed, 100% of eligible
+tax;
+(c) for the third taxation year for which a rebate is claimed, 75% of eligible tax;
+(d) for the fourth taxation year for which a rebate is claimed, 50% of eligible
+tax; and
+(e) for the fifth taxation year for which a rebate is claimed, 25% of eligible tax.
+(7) For the purposes of subsection (6), the first taxation year for which a rebate
+is claimed must be within six years after completion of the capital investment
+mentioned in subclause (1)(b)(ii).
+(7.1) Corporations receiving an incentive pursuant to this section are not eligible
+to receive an incentive pursuant to section 64.6.
+(8) If, after reviewing the application and all other relevant information and
+records, the minister grants a rebate pursuant to clause (5)(a), the minister shall:
+(a) notify the eligible corporation in writing of the amount of the rebate to
+which it is entitled for the taxation year; and
+(b) pay to the eligible corporation the amount of the rebate, without interest.
+(9) The minister shall initially determine the amount of the rebate payable
+pursuant to this section to an eligible corporation for a taxation year by reference
+to the most recent assessment of tax payable by the eligible corporation for the
+taxation year pursuant to this Act.
+(10) If, after an initial determination has been made pursuant to subsection (9),
+the federal minister issues any assessment or reassessment of the amount of tax
+payable or paid by the eligible corporation for the taxation year pursuant to this Act:
+(a) the eligible corporation must submit to the minister each subsequent
+notice of assessment or notice of reassessment within three months after the
+assessment or reassessment; and
+(b) the minister may make any adjustments to the amount of the eligible
+corporation’s rebate determined pursuant to subsection (6) that may be
+necessary to reflect any subsequent assessment or reassessment issued by
+the federal minister.
+(11)   If the minister acts pursuant to subsection (10), the minister shall:
+(a) pay to the eligible corporation any additional rebate to which it is entitled
+pursuant to this section for the taxation year, without interest; or
+(b) serve a written demand on the eligible corporation for the repayment of
+the rebate or the excess amount of the rebate to which the corporation is not
+entitled for the taxation year.
+(12) If, after a rebate pursuant to this section is paid to a corporation, it is
+subsequently determined that the corporation received a rebate to which it was
+not entitled or received an amount greater than the amount of the rebate to which
+it was entitled or if a written demand is served on the corporation pursuant to
+clause (11) (b), the corporation shall:
+(a) repay the amount of the rebate or the excess amount, as the case may
+be, to the minister; and
+(b) pay interest to the minister on the amount of the rebate or the excess
+amount, as the case may be, computed pursuant to this Act as if the amount or
+excess were tax payable pursuant to this Act from the day the amount or the
+excess amount was paid to the corporation to the day it is repaid to the minister.
+(13) Notwithstanding clause (12)(b), interest is not payable by an eligible
+corporation if the amount of the rebate or the excess amount as determined pursuant
+to subsection (12) is the result of the eligible corporation claiming a deduction
+pursuant to section 111 of the federal Act with respect to a loss for a subsequent
+taxation year.
+(14) A rebate overpayment mentioned in subsection (12) is a debt due to the Crown
+in right of Saskatchewan and may be recovered:
+(a) as if it were a tax pursuant to Part III of The Revenue and Financial
+Services Act; or
+(b) in any other manner authorized by law.
