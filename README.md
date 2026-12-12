@@ -1,6 +1,10 @@
-![Saskatchewan Law in Lean](assets/banner.svg)
+<p align="center">
+  <img src="assets/banner.svg" alt="Lean Saskatchewan Law" width="880">
+</p>
 
 # Lean Saskatchewan Law
+
+[![lean](https://github.com/richardsondx/lean-saskatchewan-law/actions/workflows/lean.yml/badge.svg)](https://github.com/richardsondx/lean-saskatchewan-law/actions/workflows/lean.yml)
 
 Saskatchewan law, written in Lean 4, so a proof checker can
 check what the law says about itself and find where it
@@ -455,12 +459,16 @@ them is in [golden/](golden/) with its check at
 
 ## Branding
 
-- [assets/banner.svg](assets/banner.svg): a plain text
-  banner. The Saskatchewan copyright page bars use of the
-  provincial coat of arms on non-Government materials, so
-  no arms are drawn here and none were invented.
-- [assets/favicon.svg](assets/favicon.svg): the small
-  mark, a text monogram.
+- [assets/flag.svg](assets/flag.svg): the flag of
+  Saskatchewan at its 1:2 proportions (source: Wikimedia
+  Commons, File:Flag of Saskatchewan.svg, public domain).
+  The shield in the flag is part of the flag design. It is
+  copied here as part of the flag only.
+- [assets/banner.svg](assets/banner.svg) and
+  [assets/banner.png](assets/banner.png): the social banner,
+  1280 by 640, the flag over a clean text wordmark
+- [assets/favicon.svg](assets/favicon.svg): the small mark,
+  the flag's geometry
 
 ## License
 
