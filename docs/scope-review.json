@@ -1,0 +1,85 @@
+[
+  {
+    "id": "sk-i-2-01-reg-5",
+    "revision": "4178ca6ad027e37ec8edf9a8d6e2398a635d4bbd",
+    "instrument": "I-2.01 Reg 5",
+    "sections": {
+      "en": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "estimatedRules": null,
+    "definitionClosure": null,
+    "status": "needs-reading",
+    "evidence": {
+      "en": "Gen/regs-03.lean"
+    }
+  },
+  {
+    "id": "sk-p-37-1-reg-16",
+    "revision": "4178ca6ad027e37ec8edf9a8d6e2398a635d4bbd",
+    "instrument": "P-37.1 Reg 16",
+    "sections": {
+      "en": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "estimatedRules": null,
+    "definitionClosure": null,
+    "status": "needs-reading",
+    "evidence": {
+      "en": "Gen/regs-05.lean"
+    }
+  },
+  {
+    "id": "sk-t-20-2-reg-1",
+    "revision": "4178ca6ad027e37ec8edf9a8d6e2398a635d4bbd",
+    "instrument": "T-20.2 Reg 1",
+    "sections": {
+      "en": [
+        "1",
+        "2",
+        "3",
+        "3.1",
+        "4"
+      ]
+    },
+    "estimatedRules": null,
+    "definitionClosure": null,
+    "status": "needs-reading",
+    "evidence": {
+      "en": "Gen/regs-06.lean"
+    }
+  },
+  {
+    "id": "sk-f-8-001-reg-27",
+    "revision": "4178ca6ad027e37ec8edf9a8d6e2398a635d4bbd",
+    "instrument": "F-8.001 Reg 27",
+    "sections": {
+      "en": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ]
+    },
+    "estimatedRules": null,
+    "definitionClosure": null,
+    "status": "needs-reading",
+    "evidence": {
+      "en": "Gen/regs-03.lean"
+    }
+  }
+]
