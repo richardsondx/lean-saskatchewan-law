@@ -1,0 +1,17 @@
+[
+  {
+    "id": "sk-s-10-2",
+    "slug": "saskatchewan",
+    "repo": "lean-saskatchewan-law",
+    "code": "S-10.2",
+    "title": "S-10.2 · s. 1",
+    "anchor": "body:1",
+    "languages": [
+      "en"
+    ],
+    "file": "golden/s-10-2.json",
+    "sha256": "28112342f2125062ebae5fb69a04479ab839527dbce904bd48e4ea4d60cb6238",
+    "revision": "4178ca6ad027e37ec8edf9a8d6e2398a635d4bbd",
+    "review": "Pin catalogue and PDF identifiers. Test tables separately from cross-references."
+  }
+]
