@@ -2,7 +2,7 @@
 
 ## Registered source scope
 
-- [The Building Code Regulations, SR 124/2021, consolidated official download](https://publications.saskatchewan.ca/api/v1/products/115823/formats/131604/download). The displayed consolidation identifies amendments through SR 31/2026. Retrieved 2026-12-30. SHA-256: `d343aaba437e3c9d67edc39bbdab86a1eed33927a1cd99c6e9b6e7fa0c2330e2`. The PDF says the consolidation is not official and original enactments control legal interpretation.
+- [The Building Code Regulations, SR 124/2021, government-hosted consolidation](https://publications.saskatchewan.ca/api/v1/products/115823/formats/131604/download). The displayed consolidation identifies amendments through SR 31/2026. Retrieved 2026-12-30. SHA-256: `d343aaba437e3c9d67edc39bbdab86a1eed33927a1cd99c6e9b6e7fa0c2330e2`. The PDF says the consolidation is not official and original enactments control legal interpretation.
 - [Government of Saskatchewan: National Building, Fire, Plumbing and Energy Code Information](https://www.saskatchewan.ca/business/housing-development-construction-and-property-management/building-and-technical-standards/national-building-and-fire-code-information). This official page states the current edition and the delayed 2025 adoption.
 - [Government of Saskatchewan: Building and Technical Standards](https://www.saskatchewan.ca/business/housing-development-construction-and-property-management/building-and-technical-standards). This official page records the 2026 “Henry’s Law” change and its November 1, 2026 effective date.
 
